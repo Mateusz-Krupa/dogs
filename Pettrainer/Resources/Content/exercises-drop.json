@@ -24,6 +24,10 @@
     "pl": "Oddaj to, co już masz",
     "en": "Give back what you took"
   },
+  "safety": {
+    "pl": "Ćwicz tylko na przedmiocie przeznaczonym dla psa i oddawaj mu zawsze tę samą bezpieczną zabawkę. Rzeczy znalezionych na spacerze nigdy nie oddawaj z powrotem. Nie wyrywaj przedmiotów siłą i nie sprawdzaj, czy pies zacznie je pilnować. Jeśli pies mógł połknąć coś niebezpiecznego albo się krztusi — nie trenuj, tylko natychmiast skontaktuj się z lekarzem weterynarii. Warczenie i narastające pilnowanie przedmiotów wymagają oceny behawiorysty, a nie mocniejszej serii.",
+    "en": "Practise only with an item made for the dog and give that same safe toy back every time. Never return something the dog picked up outside. Do not prise items out and never test whether the dog will guard them. If the dog may have swallowed something dangerous, or is choking, do not train — contact your veterinarian immediately. Growling and increasing guarding need a behaviour professional's assessment, not a harder set."
+  },
   "steps": [
     {
       "ordinal": 1,
@@ -39,7 +43,7 @@
           "Daj psu nudny przedmiot",
           "Podsuń lepszy smakołyk tuż pod nos",
           "Gdy pysk się otworzy — chwal i daj smakołyk",
-          "Oddaj zabawkę z powrotem"
+          "Oddaj psu bezpieczną zabawkę z powrotem"
         ],
         "note": "Nigdy nie wyrywaj przedmiotu siłą. To, że pies oddaje dobrowolnie, jest całym sensem tego ćwiczenia.",
         "criterion": "Pies wypuszcza przedmiot z pyska."
@@ -55,7 +59,7 @@
           "Give the dog the dull item",
           "Offer the better treat right at the nose",
           "When the mouth opens, praise and pay",
-          "Give the toy straight back"
+          "Give the dog the safe toy straight back"
         ],
         "note": "Never prise the item out. The dog releasing it willingly is the entire point of this exercise.",
         "criterion": "The dog releases the item."
@@ -66,7 +70,7 @@
       "motion": "swap",
       "pl": {
         "title": "",
-        "instruction": "Oddajesz zabawkę po każdym powtórzeniu — to najważniejsza część.",
+        "instruction": "Oddajesz bezpieczną zabawkę po każdym powtórzeniu — to najważniejsza część.",
         "setup": [
           "Ten sam nudny przedmiot",
           "Smakołyki gotowe"
@@ -82,7 +86,7 @@
       },
       "en": {
         "title": "",
-        "instruction": "The toy goes back every single time — that is the important part.",
+        "instruction": "The safe toy goes back every single time — that is the important part.",
         "setup": [
           "The same dull item",
           "Treats ready"

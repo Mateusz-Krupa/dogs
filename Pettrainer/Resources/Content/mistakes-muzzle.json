@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies nie podchodzi do kagańca nawet za nagrody",
+      "why": "Może kojarzyć wcześniejsze nieprzyjemne założenie, być ostrożny wobec nowości albo niepokoić się, gdy ktoś trzyma kaganiec i podaje go w jego stronę.",
+      "fix": "Zostaw kaganiec na podłodze i zacznij od nagród obok niego, przenosząc je coraz bliżej otworu tylko wtedy, gdy pies sam to akceptuje. Jeśli strach nie ustępuje, porozmawiaj z lekarzem weterynarii o skierowaniu do certyfikowanego behawiorysty."
+    },
+    "en": {
+      "symptom": "The dog won't approach the muzzle even for treats",
+      "why": "A previous unpleasant application may still matter, the dog may be cautious about novelty, or someone holding the muzzle out toward it may be worrying.",
+      "fix": "Leave the muzzle on the floor and start with treats beside it, moving them closer to the opening only when the dog accepts that by choice. If fear persists, discuss a referral to a certified behaviour professional with your veterinarian."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies wkłada nos, ale przy klamrze lub paskach sztywnieje",
+      "why": "Najczęściej dźwięk, ruch lub napięcie paska pojawiły się szybciej, niż pies zdążył je oswoić. Może to być też dyskomfort przy dotyku okolic głowy.",
+      "fix": "Wróć do spokojnego etapu sprzed pasków. Oswajaj dźwięk klamry z dystansu, potem ćwicz sam dotyk luźnym paskiem bez napinania, a zapięcie zostaw na końcu. Przy bólu albo nagłej zmianie zachowania najpierw lekarz weterynarii; przy strachu — certyfikowany behawiorysta."
+    },
+    "en": {
+      "symptom": "The dog noses in, then stiffens at the clip or straps",
+      "why": "The sound, movement or strap tension may have arrived faster than the dog could settle with them. Discomfort around head touch may also be involved.",
+      "fix": "Return to the calm step before straps appeared. Condition the clip sound from a distance, then touch with a loose strap before tension, and fasten last. Seek your veterinarian first for pain or a sudden change in behaviour, and a certified behaviour professional for fear."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies pociera pysk o podłogę lub o łapę i próbuje zdjąć kaganiec",
+      "why": "Zwykle etap urósł zbyt szybko. Po pełnym oswojeniu odrobina pocierania bywa normalna, ale otarta skóra albo trudność z jedzeniem, piciem i dyszeniem może wskazywać na zły rozmiar, kształt lub materiał.",
+      "fix": "Zdejmij kaganiec, skoro tylko da się to zrobić spokojnie i bezpiecznie, i skończ tę próbę — ewentualne zajęcie psa czymś innym jest dozwolone tylko po to, żeby zdjąć kaganiec bez szarpaniny. Wróć do ostatniego etapu, przy którym był luz. Nie czekaj, aż pies sam „to przełknie”. Jeśli widzisz otartą skórę, ból albo pies nie może pić i jeść, skonsultuj kaganiec z lekarzem weterynarii."
+    },
+    "en": {
+      "symptom": "The dog rubs its muzzle on the floor or paw and tries to pull the muzzle off",
+      "why": "The step usually grew too fast. Some rubbing after full conditioning can be normal, but sore skin or difficulty eating, drinking and panting may indicate the wrong size, shape or material.",
+      "fix": "Take the muzzle off as soon as it can be done calmly and safely, and end this attempt — inviting the dog into a simple activity is allowed only for what you need to get the muzzle off without a tug. Return to the last step that was relaxed. Don't wait for the dog to “get over it.” If you see sore or abraded skin, pain or inability to eat and drink, have the muzzle checked by your veterinarian."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Uważam, że sam kaganiec sprawi, że spacery będą bezpieczne",
+      "why": "Kaganiec może ograniczyć ugryzienie lub zgarnianie jedzenia, ale zwykle nie zmienia emocji psa. Zmuszanie psa do mijania trudnych sytuacji w kagańcu może pogorszyć ich skojarzenie.",
+      "fix": "Utrzymuj dystans i usuwaj trudne sytuacje z treningu; poproś lekarza weterynarii o ocenę, a certyfikowanego behawiorystę o plan pracy. Ćwiczenie w aplikacji kończy się na dwóch spokojnych krokach, a nie na spacerze przez tłum."
+    },
+    "en": {
+      "symptom": "I think the muzzle alone will make our walks safe",
+      "why": "A muzzle may limit biting or scavenging, but it usually does not change how the dog feels. Forcing close encounters while muzzled can make the association worse.",
+      "fix": "Manage distance and remove hard situations from training; ask your veterinarian for an assessment and a certified behaviour professional for a plan. This app's ladder ends at two calm steps, not at passing a crowd."
+    }
+  }
+]

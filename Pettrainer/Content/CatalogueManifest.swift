@@ -20,7 +20,12 @@ struct ContentResource: Hashable {
 enum CatalogueManifest {
     /// Every exercise file, in teaching order (mirrors EXERCISE_FILES).
     static let exercises: [ContentResource] = names(
-        ["name", "sit", "look", "down", "stay", "come", "leave", "mat", "wait", "leash", "drop", "handling"],
+        ["name", "sit", "look", "down", "stay", "come", "leave", "mat", "wait", "leash", "drop", "handling",
+         "touch", "u-turn", "back-up",
+         // Batch two (2026-12-05): voluntary cooperation for care and travel.
+         "muzzle", "chin-rest",
+         // Batch three (2026-12-05): movement tricks and a flat paw target.
+         "spin", "weave", "tidy-toys", "paw-target"],
         folder: "exercises"
     )
 
@@ -34,6 +39,9 @@ enum CatalogueManifest {
     /// Troubleshooting files, keyed by exercise id (mirrors MISTAKE_FILES).
     static let mistakes: [(exerciseId: String, resource: ContentResource)] = [
         "name", "sit", "look", "down", "stay", "come", "leave", "mat", "wait", "leash", "drop", "handling",
+        "touch", "u-turn", "back-up",
+        "muzzle", "chin-rest",
+        "spin", "weave", "tidy-toys", "paw-target",
     ].map { id in
         (id, ContentResource(source: "mistakes/\(id).json", resourceName: "mistakes-\(id)"))
     }

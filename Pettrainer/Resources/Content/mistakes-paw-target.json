@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies siada lub kładzie się przy celu",
+      "why": "Etap może być dziś za trudny — na przykład dlatego, że czekanie było zbyt długie albo cel pojawił się nagle.",
+      "fix": "Nagradzaj mniejszy krok: sam ruch łapy w stronę celu. Skróć serię i zostań przy celu leżącym płasko na podłodze. Nie podnoś psu łapy, żeby „pokazać”, o co chodzi."
+    },
+    "en": {
+      "symptom": "The dog sits or lies down at the target",
+      "why": "The step may be too hard today — for instance because the wait ran long or the target appeared suddenly.",
+      "fix": "Reward a smaller step: a foot moving toward the target. Shorten the run and keep the target lying flat on the floor. Don't lift the dog's paw to “show” what you mean."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies dotyka celu nosem albo łapie go zębami",
+      "why": "Ustawienie ręki może zachęcać do kontaktu nosem zamiast łapą.",
+      "fix": "Trzymaj smakołyk niewidocznie, tuż za celem, oznacz kontakt łapy, a nagrodę podaj na sam cel. Wróć na chwilę do kroku 1. To nie upór — to czytelna odpowiedź na to, co pies widzi."
+    },
+    "en": {
+      "symptom": "The dog touches the target with its nose or grabs it with its mouth",
+      "why": "The hand position may encourage nose contact rather than paw contact.",
+      "fix": "Keep the treat hidden just behind the target, mark the paw contact, and deliver the reward onto the target itself. Go back to step 1 for a moment. That isn't stubbornness — it is a clear answer to what the dog sees."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies przekręca lub przesuwa cel łapą zamiast go dotknąć",
+      "why": "Przedmiot może być za lekki albo za mały, więc nie jest pewnym punktem oparcia; jeśli pies jest niepewny, może to też wskazywać na dyskomfort łap.",
+      "fix": "Użyj dużego, płaskiego, stabilnego i niepoślizgliwego celu leżącego bezpośrednio na podłodze, bez podwyższenia, oraz skróć serię. Nie zmniejszaj jego powierzchni. Jeśli podejrzewasz ból łap, skonsultuj się z lekarzem weterynarii."
+    },
+    "en": {
+      "symptom": "The dog spins the target around with its paw instead of touching it",
+      "why": "The object may be too light or too small to be a reliable place to rest a paw; if the dog seems unsteady it may also point to sore feet.",
+      "fix": "Use a large, flat, stable, non-slip target lying directly on the floor, without elevation, and shorten the run. Don't reduce its surface area. If you suspect foot pain, consult your veterinarian."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies stawia na celu obie przednie łapy",
+      "why": "Miejsce podania nagrody może zachęcać do postawienia obu przednich łap na celu.",
+      "fix": "Podawaj nagrodę bokiem, tak aby pies nie musiał wchodzić na cel, i nie zmieniaj ćwiczenia w stanie na celu. Oba warianty mieszczą się w kryterium: nadal liczy się dobrowolny kontakt łapy z celem."
+    },
+    "en": {
+      "symptom": "The dog places both front paws on the target",
+      "why": "The reward position may encourage placing both front paws on the target.",
+      "fix": "Deliver the reward to the side so the dog doesn't have to step up onto the target, and don't turn this into standing on it. Both versions are within the criterion: an offered paw touch is what counts."
+    }
+  }
+]

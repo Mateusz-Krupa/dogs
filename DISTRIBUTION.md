@@ -1,6 +1,14 @@
 # Building and uploading a TestFlight build
 
-Verified working end-to-end on 2026-10-22 (build 0.1.0, first upload).
+Last verified end-to-end on 2026-11-02: native **1.0.0 (9)**, signed archive,
+App Store IPA export, Apple validation/upload, processing `VALID` and internal
+beta state `IN_BETA_TESTING`. Original first upload: 2026-10-22 (0.1.0).
+
+Use a fresh subdirectory under the ignored `build-archive/` for each delivery;
+do not overwrite an older archive/export. Inspect the exported IPA's actual
+version/build and signature before upload. An upload success alone does not
+prove processing or tester access; the native `altool --build-status
+--delivery-id <delivery-uuid> --wait` command can confirm processing.
 
 ## Prerequisites
 

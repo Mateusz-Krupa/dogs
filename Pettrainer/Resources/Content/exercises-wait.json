@@ -25,6 +25,10 @@
     "pl": "Nie wyrywaj się przez próg",
     "en": "No bolting through doors"
   },
+  "safety": {
+    "pl": "To krótka, dodatkowa praktyka, z której możesz zrezygnować. Jedzenie, woda, wyjście na potrzeby i sen nie są nagradzane wykonaniem komendy ani nie są wstrzymywane. Jeśli któreś z Was zaczyna się frustrować, przerwij serię i zadbaj o potrzebę psa. Przerwana seria pozostaje nieukończona.",
+    "en": "This is brief, optional practice you may skip. Food, water, a toilet break and sleep are never earned with a cue and never withheld. If either of you gets frustrated, stop the set and meet the need. A stopped set stays unfinished."
+  },
   "steps": [
     {
       "ordinal": 1,
@@ -142,7 +146,7 @@
           "Pies zostaje — opuszczaj dalej",
           "Miska na podłodze — zwolnij słowem „koniec”"
         ],
-        "note": "Ta sama zasada co przy drzwiach: dostęp zdobywa się zostaniem, nie rzuceniem się. Jeśli czujesz frustrację, spokojnie przerwij ćwiczenie. Nie uderzaj psa ani nie strasz go miską.",
+        "note": "To tylko krótka, dodatkowa praktyka przy misce — nie warunek dostania jedzenia. Miskę podajesz psu zawsze, niezależnie od wyniku serii. Jeśli czujesz frustrację, spokojnie przerwij ćwiczenie i podaj posiłek. Nie uderzaj psa ani nie strasz go miską.",
         "criterion": "Miska dotyka podłogi, a pies nie rusza się, dopóki nie pozwolisz."
       },
       "en": {
@@ -158,7 +162,7 @@
           "The dog holds — keep lowering",
           "Bowl on the floor — release with “okay”"
         ],
-        "note": "The same rule as at the door: access is earned by staying, not by lunging. The bowl never flies forward in a moment of frustration.",
+        "note": "This is a brief extra practice at the bowl, not a condition for being fed: the bowl goes down whatever the set scored. If you feel frustration, stop the practice calmly and give the meal. The bowl never flies forward in a moment of frustration.",
         "criterion": "The bowl reaches the floor and the dog does not move until released."
       }
     }

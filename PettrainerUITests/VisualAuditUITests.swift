@@ -165,7 +165,27 @@ final class VisualAuditUITests: XCTestCase {
         attach("10-resume-partial-after-kill")
         XCTAssertTrue(tap(button(matching: ["Porzuć serię", "Abandon set"], in: app)),
                       "abandon control missing on a resumed partial set")
-        attach("11-after-abandon-fresh-set")
+        // Audit 2, asserted as behaviour instead of as a picture name: a
+        // committed abandonment must land on the catalogue and leave no live
+        // controls for the set it just closed.
+        XCTAssertTrue(app.buttons["exercise-link-sit"].waitForExistence(timeout: 6),
+                      "abandonment did not return to the catalogue")
+        XCTAssertFalse(button(matching: ["Got it", "Zaliczone"], in: app).exists,
+                       "rep controls are still offered after abandonment")
+        XCTAssertFalse(button(matching: ["Porzuć serię", "Abandon set"], in: app).exists,
+                       "the abandoned set can still be acted on")
+        attach("11-after-abandon-catalogue")
+
+        // Reopening is a fresh 0/5 set at the unchanged position, and it
+        // records — the state the old screenshot name only implied.
+        openExercise("sit", in: app)
+        expectText(["Rep 0 of 5", "Powtórzenie 0 z 5"], in: app,
+                   "the reopened set is not a fresh zero-rep set")
+        XCTAssertTrue(tap(button(matching: ["Got it", "Zaliczone"], in: app)),
+                      "the reopened set refused a new rep")
+        expectText(["Rep 1 of 5", "Powtórzenie 1 z 5"], in: app,
+                   "the rep recorded into the reopened set did not show")
+        attach("11b-reopened-set-recorded-one-rep")
 
         // Language menu copy in its own language (it is the switching surface).
         // The globe lives in the catalogue bar, so leave the exercise first.

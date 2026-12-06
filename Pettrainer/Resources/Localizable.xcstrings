@@ -1,6 +1,262 @@
 {
+  "version": "1.0",
   "sourceLanguage": "pl",
   "strings": {
+    "about.contactTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help and contact"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomoc i kontakt"
+          }
+        }
+      }
+    },
+    "about.dataBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The app stores data locally on your device: dog-profile information, sets and repetition history, exercise progress in individual environments, recorded participation in nosework and care activities, and preferences such as your chosen language."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja przechowuje dane lokalnie na Twoim urządzeniu: informacje o profilu psa, historię serii i powtórzeń, postępy ćwiczeń w poszczególnych środowiskach, odnotowaną aktywność w zabawach węchowych i pielęgnacji oraz preferencje, takie jak wybrany język."
+          }
+        }
+      }
+    },
+    "about.dataTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data in the app"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dane w aplikacji"
+          }
+        }
+      }
+    },
+    "about.externalNote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These links leave the app and you use them on purpose. You compose the email yourself in your mail app — do not attach passwords or your app database."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Te odnośniki prowadzą poza aplikację i używasz ich świadomie. Wiadomość e-mail tworzysz sam w programie pocztowym — nie dołączaj haseł ani bazy danych aplikacji."
+          }
+        }
+      }
+    },
+    "about.intro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pettrainer works without an account. Your whole training plan and every record stay on this device."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pettrainer działa bez konta. Cały plan treningu i wszystkie zapisy zostają na tym urządzeniu."
+          }
+        }
+      }
+    },
+    "about.noneBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pettrainer does not automatically send your data to the publisher. It contains no advertising, analytics tools or advertising tracking. Core features work without an internet connection, and opening this screen sends and stores nothing."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pettrainer nie wysyła automatycznie Twoich danych do wydawcy. Nie zawiera reklam, narzędzi analitycznych ani śledzenia reklamowego. Podstawowe funkcje działają bez połączenia z internetem, a otwarcie tego ekranu niczego nie wysyła ani nie zapisuje."
+          }
+        }
+      }
+    },
+    "about.noneTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the app does not do"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czego aplikacja nie robi"
+          }
+        }
+      }
+    },
+    "about.policyLink": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full privacy policy (opens in your browser)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pełna polityka prywatności (otwiera się w przeglądarce)"
+          }
+        }
+      }
+    },
+    "about.publisherLabel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publisher"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wydawca"
+          }
+        }
+      }
+    },
+    "about.removeBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To remove the app and its local data, choose Delete App in iOS. Offload App frees the space used by the app itself but keeps its documents and data. Apple's system may perform backups or handle diagnostic data depending on your settings and Apple services; the app provides no custom synchronization or backup guarantee."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aby usunąć aplikację i jej lokalne dane, wybierz w iOS Usuń aplikację (Delete App). Odinstaluj aplikację (Offload App) zwalnia miejsce zajmowane przez samą aplikację, ale zachowuje jej dokumenty i dane. System Apple może wykonywać kopie zapasowe lub obsługiwać dane diagnostyczne zależnie od Twoich ustawień; aplikacja nie zapewnia własnej synchronizacji ani gwarancji kopii zapasowej."
+          }
+        }
+      }
+    },
+    "about.removeTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage and removal"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przechowywanie i usuwanie"
+          }
+        }
+      }
+    },
+    "about.safetyBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing here diagnoses or treats. Never put off necessary or urgent veterinary help until some training in this app is finished."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta aplikacja niczego nie ocenia ani nie leczy. Koniecznej lub pilnej pomocy weterynaryjnej nie odkładaj do ukończenia jakiegokolwiek treningu tutaj."
+          }
+        }
+      }
+    },
+    "about.safetyTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What pettrainer is"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Czym jest pettrainer"
+          }
+        }
+      }
+    },
+    "about.supportLink": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publisher support page (opens in your browser)"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pomoc i kontakt wydawcy (otwiera się w przeglądarce)"
+          }
+        }
+      }
+    },
+    "about.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O aplikacji"
+          }
+        }
+      }
+    },
     "care.disclaimer": {
       "extractionState": "manual",
       "localizations": {
@@ -354,6 +610,23 @@
         }
       }
     },
+    "common.reload": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wczytaj ponownie"
+          }
+        }
+      }
+    },
     "common.retry": {
       "localizations": {
         "en": {
@@ -466,6 +739,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nie znaleziono tej pozycji."
+          }
+        }
+      }
+    },
+    "gear.basket-muzzle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basket muzzle"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaganiec koszykowy"
           }
         }
       }
@@ -602,6 +892,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Drzwi"
+          }
+        }
+      }
+    },
+    "gear.flat-target": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flat target"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Płaski cel"
           }
         }
       }
@@ -1308,6 +1615,40 @@
         }
       }
     },
+    "safety.notice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The guidance here is educational — it neither diagnoses nor treats. A sudden behaviour change, pain, intense fear or a bite needs a veterinarian and a behaviour professional."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wskazówki w tej aplikacji są edukacyjne — nie stawiają diagnozy ani nie leczą. Nagła zmiana zachowania, ból, silny strach lub pogryzienie wymagają lekarza weterynarii i behawiorysty."
+          }
+        }
+      }
+    },
+    "safety.noticeTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scope and limits"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zakres i granice"
+          }
+        }
+      }
+    },
     "session.abandon": {
       "localizations": {
         "en": {
@@ -1320,6 +1661,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Porzuć serię"
+          }
+        }
+      }
+    },
+    "session.abandonFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The set could not be abandoned. It is still open for you."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się porzucić serii. Jest nadal otwarta."
           }
         }
       }
@@ -1353,6 +1711,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · krok %2$lld/%3$lld"
+          }
+        }
+      }
+    },
+    "session.choiceFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your choice could not be saved. It is still waiting for you."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się zapisać wyboru. Wybór nadal czeka na podjęcie."
           }
         }
       }
@@ -1502,6 +1877,40 @@
         }
       }
     },
+    "session.loadFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This set could not be opened. Your saved data was not changed."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się otworzyć tej serii. Twoje zapisane dane nie zostały zmienione."
+          }
+        }
+      }
+    },
+    "session.loading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading the set…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wczytywanie serii…"
+          }
+        }
+      }
+    },
     "session.masteredHere": {
       "localizations": {
         "en": {
@@ -1614,6 +2023,40 @@
         }
       }
     },
+    "session.recordFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That repetition was not saved. The counter still shows your last saved state."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Powtórzenie nie zostało zapisane. Licznik pokazuje ostatni zapisany stan."
+          }
+        }
+      }
+    },
+    "session.reloadFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The state could not be read. Try again — nothing you already chose will be applied twice."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie udało się wczytać stanu. Spróbuj ponownie — nic, co już wybrałeś, nie zostanie zastosowane drugi raz."
+          }
+        }
+      }
+    },
     "session.repCounter": {
       "extractionState": "stale",
       "localizations": {
@@ -1644,6 +2087,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "Miejsce %1$lld z %2$lld"
+          }
+        }
+      }
+    },
+    "session.safetyTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safety"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bezpieczeństwo"
           }
         }
       }
@@ -1714,6 +2174,23 @@
         }
       }
     },
+    "session.stateReload": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your choice was saved, but the new state could not be read. Reload to see where you are now."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twój wybór został zapisany, ale nie udało się wczytać nowego stanu. Wczytaj ponownie, aby zobaczyć aktualne miejsce."
+          }
+        }
+      }
+    },
     "session.suggested": {
       "localizations": {
         "en": {
@@ -1759,6 +2236,23 @@
           "stringUnit": {
             "state": "translated",
             "value": "SPRÓBUJ TAK"
+          }
+        }
+      }
+    },
+    "session.undoFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The undo did not save. Your repetitions are unchanged."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cofnięcie nie powiodło się. Twoje powtórzenia pozostały bez zmian."
           }
         }
       }
@@ -1965,6 +2459,5 @@
         }
       }
     }
-  },
-  "version": "1.0"
+  }
 }

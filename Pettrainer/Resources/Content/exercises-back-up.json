@@ -1,0 +1,130 @@
+{
+  "id": "back-up",
+  "category": "foundation",
+  "sortOrder": 14,
+  "pose": "stand",
+  "requires": [],
+  "gear": ["treats", "mat"],
+  "names": {
+    "pl": {
+      "name": "cofnij",
+      "description": "Pies dobrowolnie robi krok do tyłu, potem dwa — na hasło. Tylnymi łapami sięga po płaską podkładkę za sobą, więc uczy się panować nad całym ciałem. Przydaje się przy drzwiach, w wąskim przejściu i wszędzie tam, gdzie potrzebujesz metra wolnej przestrzeni."
+    },
+    "en": {
+      "name": "back up",
+      "description": "The dog takes a step backwards on cue, then two — reaching back for a flat mat with their hind feet, which teaches them to control the whole body. Useful at doors, in narrow passages and anywhere you need a metre of space."
+    }
+  },
+  "tagline": {
+    "pl": "Więcej miejsca bez podnoszenia głosu",
+    "en": "More space, without the shouting"
+  },
+  "safety": {
+    "pl": "Podkładka zostaje płasko na podłodze: duża, antypoślizgowa, nigdy przesuwana pod psem ani unoszona. Nie wchodź psu w przestrzeń, nie popychaj go, nie zamykaj w rogu i nie trzymaj jedzenia nad nosem, żeby wymusić postawę — pies cofa się do celu, a nie przed naciskiem. Odsunięcie się, zamarznięcie albo frustracja kończą tę próbę: zrób przerwę i następnym razem poproś o mniej. Sztywnienie, kulawizna, ból albo nagła zmiana w ruchu do tyłu to najpierw sprawa lekarza weterynarii.",
+    "en": "The mat stays flat on the floor: large, non-slip, never slid under the dog or lifted. Do not step into the dog's space, push them, trap them in a corner or hold food over the nose to force a posture — the dog moves back toward a target, not away from pressure. Moving away, freezing or showing frustration end this attempt: take a break and ask for less next time. Stiffness, lameness, pain or a sudden change in moving backwards starts with your veterinarian."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "backUpStand",
+      "pl": {
+        "title": "",
+        "instruction": "Zachęć psa, żeby sam stanął tylnymi łapami na podkładce, i nagradzaj za stanie bez siadania; smakołyk zostawiaj nisko, między własnymi stopami.",
+        "setup": ["Cichy pokój z płaską podłogą", "Duża, antypoślizgowa podkładka z wyczuwalną krawędzią, na przykład wycieraczka kokosowa", "Podkładka leży tam, gdzie pies i tak się kręci"],
+        "reps": ["Połóż smakołyk na podkładce albo poczekaj, aż pies sam na nią stanie — nigdy nie ustawiaj mu łap ręką", "Stań naprzeciwko, tak żeby Twoje palce były tuż przed jego palcami", "Gdy pies stoi tylnymi łapami na podkładce i spojrzy w górę bez siadania — oznacz i zostaw smakołyk nisko między swoimi stopami"],
+        "note": "Możesz też po prostu łapać i nagradzać każdy naturalny krok psa do tyłu, jeśli sam się pojawia. Nie podnoś psa z siadu i nie poprawiaj mu łap ręką.",
+        "criterion": "Pies stoi tylnymi łapami na podkładce i nie siada."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Encourage the dog to stand with their hind feet on the mat by themselves and pay standing without sitting; drop the treat low, between your own feet.",
+        "setup": ["A quiet room with a flat floor", "A large non-slip mat with a feelable edge, such as a coir doormat", "The mat placed where the dog already moves"],
+        "reps": ["Put a treat on the mat, or wait for the dog to step onto it on their own — never position their legs by hand", "Stand facing them so your toes are just in front of theirs", "When the dog has hind feet on the mat and glances up without sitting — mark and drop the treat low between your feet"],
+        "note": "You can also simply capture and pay any natural step backwards if it happens on its own. Never lift the dog out of a sit or move their legs by hand.",
+        "criterion": "The dog stands with their hind feet on the mat and does not sit."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "backUpStand",
+      "pl": {
+        "title": "",
+        "instruction": "Cofnij się o kilka centymetrów i nagradzaj za utrzymanie tylnych łap na podkładce z tej odległości.",
+        "setup": ["Podkładka leży tam, gdzie stała", "Płaska podłoga, bez nacisku z boków", "Ty stoisz przodem do psa, kilka centymetrów dalej niż w kroku 1"],
+        "reps": ["Zrób jeden mały krok do tyłu", "Poczekaj, aż pies spojrzy w górę, nie siadając", "Oznacz i zostaw smakołyk nisko między swoimi stopami"],
+        "note": "Naprawdę po centymetrach. Jeśli pies siada albo odwraca się i odchodzi do podkładki, zmniejsz dystans o połowę i wróć do miejsca, w którym było łatwo.",
+        "criterion": "Pies utrzymuje tylne łapy na podkładce, gdy stoisz kilka centymetrów dalej."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Step back a few centimetres and pay for keeping the hind feet on the mat from that distance.",
+        "setup": ["The mat left where it was", "A flat floor, with no pressure from either side", "You standing facing the dog, a few centimetres further back than in step 1"],
+        "reps": ["Take one small step backwards", "Wait for the dog to glance up without sitting", "Mark and drop the treat low between your feet"],
+        "note": "Centimetres, really. If the dog sits, or turns around and walks back to the mat, halve the distance and return to where it was easy.",
+        "criterion": "The dog keeps their hind feet on the mat while you stand a few centimetres further away."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "backUpStand",
+      "pl": {
+        "title": "",
+        "instruction": "Zwiększaj dystans tak, żeby sięgając po smakołyk pies odstawiał tylną łapę — i oznacz jej powrót na podkładkę.",
+        "setup": ["Podkładka nadal pod tylnymi łapami", "Smakołyki podawane nisko, między Twoimi stopami"],
+        "reps": ["Stań odrobinę dalej i zostaw smakołyk nisko między stopami", "Poczekaj, aż pies sięgnie po niego i podniesie wzrok", "Oznacz w momencie, gdy tylna łapa wraca na podkładkę, i nagródź"],
+        "note": "Punktujemy ruch do tyłu, nie siadu ani obrotu po drodze. Jeśli łapa przestaje wracać, zmniejsz dystans: dziś łatwiej, jutro trudniej.",
+        "criterion": "Pies sam cofa tylną łapę na podkładkę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Increase the distance until reaching the treat lifts one hind foot — and mark that foot returning to the mat.",
+        "setup": ["The mat still under the hind feet", "Treats delivered low, between your feet"],
+        "reps": ["Stand slightly further away and drop the treat low between your feet", "Wait for the dog to reach it and look up", "Mark the moment the hind foot returns to the mat, and reward"],
+        "note": "The scored movement is going backwards, not the sit or the spin you may pass on the way. If the foot stops coming back, ease the distance: easy today, harder tomorrow.",
+        "criterion": "The dog brings a hind foot back onto the mat on their own."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "backUp",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «cofnij» tuż przed chwilą, w której pies i tak już cofa łapę, i nagradzaj cofnięcie po haśle.",
+        "setup": ["Ten sam łatwy dystans co w kroku 3", "Twoje własne małe cofnięcie nadal dostępne jako pomoc"],
+        "reps": ["Poczekaj, aż pies po smakołyku zacznie naturalnie cofać tylną łapę", "Tuż przed tym ruchem powiedz «cofnij» — raz", "Oznacz cofnięcie łapy na podkładkę i nagródź nisko"],
+        "note": "Hasło ma wyprzedzać ruch, który jest już przewidywalny — nie zbliżaj się do psa, żeby sprowokować go do odejścia. Jeśli cofanie znika, wróć na chwilę do kroku 3.",
+        "criterion": "Hasło, w razie potrzeby razem z Twoim krokiem do tyłu, daje jedno cofnięcie tylnej łapy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"back\" just before the moment the dog already brings the foot back, and pay the return after the cue.",
+        "setup": ["The same easy distance as in step 3", "Your own small step back still available as help"],
+        "reps": ["Wait for the dog to start bringing a hind foot back naturally after the treat", "Say \"back\" — once — just before that movement", "Mark the foot returning to the mat and reward low"],
+        "note": "The cue should lead a movement that is already predictable — don't close in on the dog to make them retreat. If the backing disappears, go briefly back to step 3.",
+        "criterion": "The cue, with your own step back if needed, produces one backward hind-foot step."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "backUp",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «cofnij» bez własnego ruchu i nagradzaj dwa cofnięcia; najpierw odbieraj je w tym samym łatwym dystansie, potem proś o dwa z rzędu.",
+        "setup": ["Podkładka nadal leży z tyłu, jako zabezpieczenie", "Stój swobodnie, bez przechylania się w stronę psa"],
+        "reps": ["Powiedz «cofnij» — raz", "Nie poruszaj się i poczekaj na ruch do tyłu", "Oznacz dwa kroki do tyłu — najpierw pojedyncze, potem dwa z rzędu — i nagródź nisko, z kieszeni albo z niskiej dłoni"],
+        "note": "Podkładka zostaje z tyłu jako zabezpieczenie: zmniejszaj ją dopiero, gdy ruch jest pewny w kilku miejscach, i nigdy nie przesuwaj jej pod psem.",
+        "criterion": "Samo «cofnij» daje dwa kroki do tyłu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"back\" without moving yourself and pay two steps back; take them at the same easy distance first, then ask for two in a row.",
+        "setup": ["The mat still lying behind, as a safety net", "Standing loosely, not leaning toward the dog"],
+        "reps": ["Say \"back\" — once", "Stay still and wait for the backward movement", "Mark two steps back — single ones first, then two in a row — and reward low, from a pocket or a low hand"],
+        "note": "The mat stays behind the dog as a safety net: shrink it only once the movement is solid in several places, and never slide it under the dog.",
+        "criterion": "The cue alone produces two backward steps."
+      }
+    }
+  ]
+}

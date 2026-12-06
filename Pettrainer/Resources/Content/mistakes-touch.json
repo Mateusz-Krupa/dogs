@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies liże, obgryza albo obskakuje dłoń",
+      "why": "Najczęściej oznacza to, że pies zaczął szukać w dłoni jedzenia albo że etap jest odrobinę za trudny — to zwykle sygnał konsternacji lub frustracji, a nie uporu.",
+      "fix": "Zrób krótką przerwę albo wróć do ostatniego miejsca, w którym pies radził sobie pewnie. Pokazuj pustą dłoń, nagradzaj z drugiej ręki, dawaj mniejsze kawałki i skróć serię. Nie odpychaj psa i nie karz go za zgadywanie."
+    },
+    "en": {
+      "symptom": "The dog licks, mouths or paws at my hand",
+      "why": "Most often the dog has started hunting food inside the hand, or the step is a little too hard — usually a sign of confusion or frustration, not stubbornness.",
+      "fix": "Take a short break, or return to the last place where the dog was confident. Show an empty palm, pay from the other hand, use smaller pieces and shorten the run. Don't push the dog away or punish guessing."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies odchodzi od dłoni",
+      "why": "Zwykle dlatego, że nagroda wylądowała tam, gdzie pies nie chce iść, albo że dłoń pojawiła się zbyt blisko pyska. Może to być też dyskomfort albo zmęczenie.",
+      "fix": "Skróć dystans, nagradzaj w miejscu, w którym pies już jest, i rób krótkie serie po kilka prób. Odejście jest informacją o etapie, a nie nieposłuszeństwem; jeśli powtarza się od razu w każdym kroku, skończ trening na dziś."
+    },
+    "en": {
+      "symptom": "The dog walks away from my hand",
+      "why": "Usually because the reward landed somewhere the dog doesn't want to go, or the hand appeared too close to their face. Discomfort or fatigue may also be behind it.",
+      "fix": "Shorten the distance, pay where the dog already is, and keep the runs to a few attempts. Walking away is information about the step, not disobedience; if it happens from the first attempt every time, end today's training."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies dotyka dłoni tylko wtedy, gdy widzi jedzenie",
+      "why": "Najprawdopodobniej nagroda zbyt długo lądowała w tej samej ręce, która była celem, więc pies patrzy na jedzenie zamiast na dłoń.",
+      "fix": "Pokaż pustą dłoń, a nagrodę podaj z drugiej ręki albo z kieszeni. Jeśli to nie wystarcza, zrób jedną krótką serię łatwiej i spróbuj ponownie."
+    },
+    "en": {
+      "symptom": "The dog only touches the palm when they can see food",
+      "why": "Most likely the reward kept landing in the same hand that is the target, so the dog watches the food instead of the palm.",
+      "fix": "Show an empty palm and give the reward from your other hand or a pocket. If that isn't enough, do one short run at the easier step and try again."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies podnosi łapę i klepie mnie po dłoni",
+      "why": "Łapa bywa szybsza niż nos — pies odkrył, że tym też kończy gest. To pomysłowy pies, nie zła wola.",
+      "fix": "Nagradzaj kontakt nosem z drugiej ręki, nisko przy własnej nodze, i nie unoś dłoni, gdy łapa drgnie. Osobne ćwiczenie z celem na łapę daje łapom zajęcie."
+    },
+    "en": {
+      "symptom": "The dog lifts a paw and bats at my hand",
+      "why": "A paw can be faster than a nose — the dog found that this also ends the gesture. That's a resourceful dog, not being deliberately difficult.",
+      "fix": "Pay nose contact from the other hand, low at your own leg, and don't lift the palm away when the paw twitches. The separate paw-target exercise gives those paws a job of their own."
+    }
+  }
+]

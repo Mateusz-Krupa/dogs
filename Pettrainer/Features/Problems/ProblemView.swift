@@ -79,6 +79,11 @@ struct ProblemView: View {
                         .font(.system(size: 15))
                         .foregroundStyle(Theme.ink)
 
+                    // Scope before action: readable on direct entry, without
+                    // opening a hub or a disclosure. The stop section stays the
+                    // first protocol section below it.
+                    SafetyNotice()
+
                     ForEach(ProblemSections.order, id: \.self) { kind in
                         sectionBlock(issue, kind)
                     }

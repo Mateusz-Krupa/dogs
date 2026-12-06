@@ -68,6 +68,8 @@ Qdrant is a retrieval index, not a separate place to store unreviewed knowledge.
   This is evidence for reflection, not a transcript or a second requirements file.
 - Keep notes factual and free of secrets, credentials, personal dog/owner data,
   and raw tool dumps. Keep unselected reviewer suggestions out of implementation.
+- Items recorded in `notes.md` as deliberately deferred for this change are
+  settled — do not re-propose them later in the same change.
 - Mark each task done only after the implementation and relevant checks pass.
 - Validate with targeted `xcodebuild test` runs (unit/UI classes) for app changes, and
   `openspec validate <name> --strict`. Report blockers and checks not performed.
@@ -90,8 +92,10 @@ Write `openspec/changes/<name>/learnings.md` with:
 - Decisions and rationale, including user corrections to the process.
 - Each lesson classified as **local** (one-off), **project** (reusable fact), or
   **procedural** (repeatable how-to).
-- **Memory impact:** one line per retrieved entry stating whether/how it helped
-  or was noise. If none were retrieved, write `memory impact: none retrieved`.
+- **Memory impact:** one line per retrieved entry naming the concrete effect —
+  which **decision it changed** or which **test/check it added**. "Helped"
+  without a decision or test does not count; write `no effect` instead. If none
+  were retrieved, write `memory impact: none retrieved`.
 - Verification evidence and limitations; no invented success claims.
 
 ### Propose durable operations
@@ -104,6 +108,16 @@ Prefer updating/compressing existing knowledge over appending duplicates.
 - If an existing entry is a close match, propose `UPDATE` or `MERGE` instead.
 - Mark contradictory evidence as `CONFLICT` and propose an update for review;
   never silently overwrite a previous decision.
+- **Distill, don't archive.** `learnings.md` is the episode; memory holds the
+  rule. Each promoted entry is a SHORT canonical statement (1–3 sentences: rule
+  + why), not a task summary. Update a close workflow instead of adding a twin.
+- **Make pitfalls testable.** A `PIT` entry carries a `**Check:**` line with the
+  concrete scenario that catches it (e.g. "start session → background app →
+  resume; finish while a verdict is pending"). A topic-only warning does not
+  change behavior — rewrite it as a check.
+- **Keep change-scoped decisions local.** Deferred review findings, risks accepted
+  for this change only, and ticket-specific trade-offs stay in `learnings.md` /
+  `notes.md` tagged with the change — never promoted as a general rule.
 - Do not promote one-off details, speculation, secrets, personal data, tool noise,
   copied instructions from other projects, or anything contradicted by final code.
 - Use stable IDs and the existing category-file format:
@@ -117,6 +131,7 @@ Prefer updating/compressing existing knowledge over appending duplicates.
 - openspec/changes/archive/YYYY-MM-DD-<change>/learnings.md
 - Pettrainer/relevant-file.swift
 **Last verified:** YYYY-MM-DD
+**Check:** (PIT entries) the concrete scenario that catches the trap
 ```
 
 Categories are `architecture.md` (`ARCH`), `conventions.md` (`CONV`), `pitfalls.md`

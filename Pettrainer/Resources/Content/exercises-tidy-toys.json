@@ -1,0 +1,258 @@
+{
+  "id": "tidy-toys",
+  "category": "advanced",
+  "sortOrder": 19,
+  "pose": "stand",
+  "requires": [
+    "drop"
+  ],
+  "gear": [
+    "treats",
+    "toy",
+    "box"
+  ],
+  "names": {
+    "pl": {
+      "name": "schowaj zabawkę",
+      "description": "Pies sam podnosi zabawkę, znosi ją krok do niskiego pudełka i wypuszcza na znane hasło. Łańcuch składa się z ruchów już znanych — nic nie jest wyrywane z pyska."
+    },
+    "en": {
+      "name": "tidy your toys",
+      "description": "The dog picks a toy up by itself, carries it one step to a low box and releases it on the cue it already knows. The chain is built from moves the dog already has — nothing is prised out of the mouth."
+    }
+  },
+  "tagline": {
+    "pl": "Zabawka sama trafia do pudełka",
+    "en": "The toy goes in by itself"
+  },
+  "safety": {
+    "pl": "Wybierz lekką zabawkę odpowiednią dla pyska psa i niskie, otwarte, stabilne pudełko — bez pokrywki, nad którą pies musiałby skakać. Nigdy nie otwieraj psu pyska na siłę, nie wyciągaj zabawki szarpiąc i nie goń psa po pokoju. Zamknięcie pyska, sztywnienie nad zabawką, warczenie lub kłapnięcie zębami kończą tę próbę: zachowaj dystans, zostaw psu jego przedmiot i skończ serię. Ból, nagła zmiana zachowania albo niechęć do zabawkowych gier to najpierw sprawa lekarza weterynarii. Eskalująca obrona zasobów albo historia pogryzienia to osobna sprawa: wymaga certyfikowanego behawiorysty, a nie trenowania dalej. Jeśli pies wybrał przedmiot niewłaściwy albo niebezpieczny, nie ćwicz tego na nim.",
+    "en": "Choose a light toy that fits the dog's mouth and a low, open, stable box — no lid the dog would have to jump over. Never pry the mouth open, never snatch the toy away, never chase the dog around the room. Clamping the mouth, stiffening over a toy, growling or a teeth-snap end this attempt: create distance, leave the dog its item and end the set. Pain, a sudden behaviour change or a new reluctance around toy games starts with your veterinarian. Escalating resource guarding or a bite history is a separate matter: it needs a certified behaviour professional, not training through it. If the dog has chosen an unsuitable or dangerous object, do not practise the trick on that object."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "toyHold",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Pokaż zabawkę i nagradzaj samo złapanie jej do pyska.",
+        "setup": [
+          "Cichy pokój",
+          "Lekka zabawka, którą pies lubi",
+          "Nagrody gotowe w ręce"
+        ],
+        "reps": [
+          "Pokaż zabawkę na wyciągnięcie pyska",
+          "Gdy pies sam chwyci zabawkę, oznacz i nagródź",
+          "Odłóż zabawkę i powtórz"
+        ],
+        "note": "Nie wciskaj zabawki w pysk ani nie trzymaj jej przy nosie, gdy pies się cofa. Jeśli pies tylko obwąchuje, zabawka może być za ciężka albo pies potrzebuje dłuższej chwili.",
+        "criterion": "Pies dobrowolnie chwyta podaną zabawkę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Show the toy and reward closing the mouth around it.",
+        "setup": [
+          "A quiet room",
+          "A light toy the dog likes",
+          "Rewards ready in your hand"
+        ],
+        "reps": [
+          "Show the toy within muzzle reach",
+          "When the dog picks it up by itself, mark and reward",
+          "Put the toy down and repeat"
+        ],
+        "note": "Don't push the toy into the mouth or hold it at the nose while the dog backs away. If it only sniffs, the toy may be too heavy or the dog needs a moment longer.",
+        "criterion": "The dog voluntarily mouths the offered toy."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "toyHold",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Połóż zabawkę na podłodze i nagradzaj samo jej podniesienie.",
+        "setup": [
+          "Zabawka leży na podłodze",
+          "Stoisz spokojnie przy zabawce",
+          "Nagroda czeka w ręce"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam chwyci zabawkę z podłogi",
+          "Oznacz podniesienie, nie odbieraj",
+          "Nagradzaj drugą ręką, zanim pies sam upuści"
+        ],
+        "note": "Trzymanie zwykle rozpada się przy odbieraniu — dlatego nagradzasz podniesienie i pozwalasz psu samemu puścić. Nie szarp za zabawkę.",
+        "criterion": "Pies sam podnosi zabawkę z podłogi i utrzymuje ją chwilę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Put the toy on the floor and reward lifting it.",
+        "setup": [
+          "The toy lies on the floor",
+          "You stand calmly beside it",
+          "The reward waits in your hand"
+        ],
+        "reps": [
+          "Wait for the dog to pick the toy up from the floor",
+          "Mark the lift — do not take it",
+          "Reward from the other hand before the dog drops it itself"
+        ],
+        "note": "Holding usually falls apart at the handover, so reward the lift and let the dog let go on its own. Never pull on the toy.",
+        "criterion": "The dog lifts the toy from the floor by itself and holds it briefly."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "boxApproach",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Najpierw bez zabawki: nagradzaj każde dobrowolne podejście do otwartego pudełka.",
+        "setup": [
+          "Niskie, otwarte pudełko stoi na podłodze",
+          "Ty stoisz spokojnie obok niego",
+          "Nagroda podawana przy pudełku"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam zbliży się do pudełka",
+          "Oznacz każdy taki ruch i nagródź przy pudełku",
+          "Nie zachęcaj ręką w środku i nie wkładaj doń smakołyków na siłę"
+        ],
+        "note": "To etap oswajania, nie punktowane wkładanie zabawki. Jeśli pies omija pudełko szerokim łukiem, skróć je lub ustaw bliżej nagród, które już lubi.",
+        "criterion": "Pies dobrowolnie podchodzi do otwartego pudełka."
+      },
+      "en": {
+        "title": "",
+        "instruction": "First without the toy: reward every voluntary approach to the open box.",
+        "setup": [
+          "A low, open box on the floor",
+          "You stand calmly beside it",
+          "The reward is delivered at the box"
+        ],
+        "reps": [
+          "Wait for the dog to come near the box by itself",
+          "Mark each approach and reward at the box",
+          "Don't lure with your hand inside it or push food in"
+        ],
+        "note": "This is a settling rung, not scored loading. If the dog goes wide around the box, lower it or place it nearer to rewards the dog already likes.",
+        "criterion": "The dog approaches the open box voluntarily."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "toyToBox",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Użyj znanego już hasła «puść», gdy pies stoi z zabawką nad otwartym pudełkiem.",
+        "setup": [
+          "Pies trzyma zabawkę nad pudełkiem",
+          "Niskie, otwarte pudełko pod zabawką",
+          "Nagroda gotowa do podania po puszczeniu"
+        ],
+        "reps": [
+          "Stań z psem nad pudełkiem",
+          "Powiedz «puść» — raz",
+          "Gdy zabawka wpadnie, nagródź hojnie; nigdy nie wyciągaj jej z pyska"
+        ],
+        "note": "To ten sam zwrot, który pies zna z ćwiczenia «puść». Jeśli pies nie puszcza, zaproponuj lepszą wartość wymiany i nie powtarzaj hasła bez końca.",
+        "criterion": "Pies wypuszcza zabawkę na hasło nad pudełkiem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Use the cue the dog already knows — \"drop it\" — while it stands over the open box with the toy.",
+        "setup": [
+          "The dog holds the toy over the box",
+          "A low, open box under the toy",
+          "The reward ready to give after the release"
+        ],
+        "reps": [
+          "Stand with the dog over the box",
+          "Say \"drop it\" — once",
+          "When the toy falls in, reward generously; never prise it from the mouth"
+        ],
+        "note": "This is the same phrase the dog learned in the drop-it exercise. If the dog won't release, offer better trade value rather than repeating the cue endlessly.",
+        "criterion": "The dog releases the toy on the known cue over the box."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "toyToBoxPoint",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Zabawka leży obok pudełka: pies podnosi ją i wypuszcza do środka, ze znanym hasłem «puść», jeśli jest jeszcze potrzebne.",
+        "setup": [
+          "Pudełko stoi obok zabawki, na tym samym poziomie",
+          "Osobne hasła na wzięcie i na puszczenie są dozwolone",
+          "Nagroda tuż po puszczeniu do pudełka"
+        ],
+        "reps": [
+          "Poczekaj na własne podniesienie zabawki",
+          "Prowadź lub poczekaj, aż pies znajdzie się nad pudełkiem",
+          "Powiedz «puść», oznacz wpadnięcie i nagródź"
+        ],
+        "note": "Krótki dystans pomaga; nie zaczynaj od drugiego końca pokoju. Jeśli pies upuszcza zabawkę przed pudełkiem, przenieś pudełko bliżej.",
+        "criterion": "Pies podnosi zabawkę przy pudełku i wypuszcza ją do środka."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The toy lies beside the box: the dog picks it up and drops it inside, with the familiar \"drop it\" still allowed if it is needed.",
+        "setup": [
+          "The box sits beside the toy at the same level",
+          "Separate pick-up and release cues are allowed",
+          "The reward follows the release into the box"
+        ],
+        "reps": [
+          "Wait for the dog to lift the toy itself",
+          "Guide or wait until the dog is over the box",
+          "Say \"drop it\", mark the fall and reward"
+        ],
+        "note": "A short distance helps; don't start at the far end of the room. If the toy lands before the box, move the box closer.",
+        "criterion": "The dog lifts the toy beside the box and drops it inside."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "toyToBoxPoint",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «schowaj», pokaż wskazujący gest, a w razie potrzeby pomóż znanym «puść».",
+        "setup": [
+          "Zabawka leży na podłodze, jeden krok od pudełka",
+          "Podejście do pudełka bez zabawki jest pewne",
+          "Znany wskazujący gest w stronę pudełka",
+          "Nagroda po zamknięciu ciągu"
+        ],
+        "reps": [
+          "Powiedz «schowaj» — raz",
+          "Pokaż wskazujący gest i poczekaj na podniesienie oraz zaniesienie zabawki",
+          "Jeśli pies sam nie wypuszcza, powiedz «puść», oznacz wpadnięcie i hojnie nagródź"
+        ],
+        "note": "Dodatkowe hasło wycofuj stopniowo. Nie zaliczaj tego powtórzenia, dopóki «puść» jest jeszcze potrzebne — gest i tak zostaje w kryterium tego szczebla.",
+        "criterion": "Hasło plus wskazujący gest dają cały ciąg na jeden krok: podnieś, zanieś, upuść."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"tidy\", show the pointing gesture and, if needed, help with the familiar \"drop it\".",
+        "setup": [
+          "The toy lies on the floor, one step from the box",
+          "The empty-box approach from step 3 is reliable",
+          "The known pointing gesture toward the box",
+          "The reward after the chain closes"
+        ],
+        "reps": [
+          "Say \"tidy\" — once",
+          "Show the pointing gesture and wait for the pick-up and carry",
+          "If the dog doesn't release by itself, say \"drop it\", mark the fall and reward generously"
+        ],
+        "note": "Fade the extra cue gradually. Don't score this repetition while \"drop it\" is still needed — the gesture stays in this rung's criterion either way.",
+        "criterion": "One cue plus the pointing gesture produces the whole one-step chain: pick up, carry, drop."
+      }
+    }
+  ]
+}

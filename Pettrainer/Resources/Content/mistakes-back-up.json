@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies siada zamiast cofać",
+      "why": "Najczęściej dystans rósł za szybko albo smakołyk lądował zbyt wysoko — siad bywa dla psa najprostszym sposobem na zatrzymanie jedzenia.",
+      "fix": "Zmniejsz dystans o połowę i nagradzaj za stanie, zostawiając smakołyk nisko między swoimi stopami. Nie podnoś psa z siadu i nie powtarzaj hasła."
+    },
+    "en": {
+      "symptom": "The dog sits instead of backing up",
+      "why": "Most often the distance grew too fast or the treat landed too high — a sit can be the dog's simplest way to keep hold of the food.",
+      "fix": "Halve the distance and pay for standing, dropping the treat low between your feet. Don't lift the dog out of the sit or repeat the cue."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies odwraca się i odchodzi do podkładki",
+      "why": "Najprawdopodobniej podkładka przestała być celem, do którego sięga się tylnymi łapami, a stała się po prostu miejscem, do którego warto dojść.",
+      "fix": "Zmniejsz dystans do minimum i oznaczaj wyłącznie ruch tylną łapą do tyłu. Dopóki ćwiczenie jest nowe, nie zawołuj psa na tę podkładkę w innym kontekście."
+    },
+    "en": {
+      "symptom": "The dog turns around and walks back to the mat",
+      "why": "Most likely the mat stopped being something the hind feet reach for and became simply a place worth going to.",
+      "fix": "Ease the distance right down and mark only the backward movement of a hind foot. While the exercise is new, don't call the dog onto that mat in any other context."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies cofa się tylko między ścianą a Tobą",
+      "why": "Korytarz i Twoja sylwetka dawały psu nacisk, przed którym pies mógł uciec wyłącznie do tyłu; to nie jest jeszcze niezależne «cofnij».",
+      "fix": "Przenieś ćwiczenie na płaską, otwartą przestrzeń z podkładką i wróć do pewnego ruchu łapą. Nie buduj tego ćwiczenia na tym, że pies nie ma gdzie pójść."
+    },
+    "en": {
+      "symptom": "The dog only backs up between a wall and me",
+      "why": "The corridor and your body gave the dog pressure they could only escape by going backwards; that is not a freestanding \"back\" yet.",
+      "fix": "Move to a flat, open floor with the mat and go back to a confident foot movement. Don't build this exercise on the dog having nowhere else to go."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies napina się, obraca lub odchodzi, gdy prosisz o ruch do tyłu",
+      "why": "Często oznacza to, że etap wyrósł za szybko albo że pies jest zmęczony. Sztywnienie, kulawizna, ból przy ruchu do tyłu lub nagła zmiana tego ruchu to osobna sprawa.",
+      "fix": "Skończ serię i wróć do kroku, w którym pies był pewny, prosząc o mniej. Przy bólu, kulawiznie albo nagłej zmianie ruchu najpierw lekarz weterynarii — nie «przeczekuj» tego większą liczbą powtórzeń."
+    },
+    "en": {
+      "symptom": "The dog stiffens, turns away or leaves when asked to move backwards",
+      "why": "This often means the step grew too fast or the dog is tired. Stiffness, lameness, pain while moving backwards, or a sudden change in that movement is a separate matter.",
+      "fix": "End the run, return to the step where the dog was confident and ask for less. With pain, lameness or a sudden change, see your veterinarian first — do not wait it out with more repetitions."
+    }
+  }
+]

@@ -10,4 +10,7 @@ enum Route: Hashable {
     /// The puppy-start hub: one entry, never a scored activity.
     case puppyStart
     case puppyGuide(guideId: String)
+    /// Privacy, data and support information. Reads configuration only, so it
+    /// stays reachable even when training storage could not open.
+    case about
 }

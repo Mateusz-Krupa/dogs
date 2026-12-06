@@ -93,6 +93,17 @@ enum ExerciseValidator {
         }
     }
 
+    /// Optional exercise-owned safety text (`safety`). Absent is compatible —
+    /// content written before this field renders exactly as before. A present
+    /// value is held to the same rule as every other owner-facing text: a
+    /// `{pl, en}` pair of non-empty strings. An explicit JSON `null` is a
+    /// mistake rather than an absence (see `JSONValue`), so it fails the record
+    /// check instead of dropping the warning silently.
+    static func parseSafety(_ value: JSONValue?, source: String, path: String) throws -> Localized<String>? {
+        guard let value else { return nil }
+        return try parseTagline(value, source: source, path: path)
+    }
+
     /// The full catalogue entry (teaching content + display fields).
     static func parseCatalogueEntry(_ value: JSONValue, source: String) throws -> CatalogueEntry {
         let record = try Checks.expectRecord(value, source: source, path: "")
@@ -108,7 +119,8 @@ enum ExerciseValidator {
             steps: try parseSteps(record["steps"], source: source),
             pose: try Checks.expectOneOf(record["pose"], Pose.self, source: source, path: "pose"),
             tagline: try parseTagline(record["tagline"], source: source, path: "tagline"),
-            gear: try Checks.expectGearList(record["gear"], source: source, path: "gear")
+            gear: try Checks.expectGearList(record["gear"], source: source, path: "gear"),
+            safety: try parseSafety(record["safety"], source: source, path: "safety")
         )
     }
 }

@@ -1,0 +1,403 @@
+{
+  "id": "muzzle",
+  "category": "foundation",
+  "sortOrder": 15,
+  "pose": "stand",
+  "requires": [],
+  "gear": [
+    "treats",
+    "basket-muzzle"
+  ],
+  "names": {
+    "pl": {
+      "name": "dobrowolny kaganiec",
+      "description": "Pies sam, krok po kroku, podchodzi do kagańca koszowego, wkłada do niego nos i spokojnie znosi go przez kilka sekund. Ćwiczenie kończy się na dwóch spokojnych krokach i nie leczy lęku ani reaktywności."
+    },
+    "en": {
+      "name": "voluntary muzzle training",
+      "description": "Step by step, the dog learns to approach a basket muzzle, put its own nose in and wear it calmly for a few seconds. The ladder ends at two calm steps; it does not treat fear or reactivity."
+    }
+  },
+  "tagline": {
+    "pl": "Nos wchodzi sam",
+    "en": "The nose goes in by itself"
+  },
+  "safety": {
+    "pl": "Koszykowy kaganiec musi pozwalać psu dyszeć, pić i przyjmować smakołyki; nie używaj takiego, który ociera, ogranicza ruch pyska lub zasłania widzenie. Odsunięcie się, sztywnienie, zamarznięcie, pocieranie pyska lub szarpanie kagańca kończą tę próbę — zdejmij go i wróć do ostatniego etapu, przy którym pies był spokojny. Nigdy nie wciskaj psu nosa i nie zapinaj kagańca po to, żeby nie mógł się uwolnić. Trening prowadzisz przy psie; kaganiec nie jest karą ani czymś, w czym zostawia się psa bez nadzoru. Otarta skóra, ból, niemożność picia lub jedzenia albo nagłe pogorszenie zachowania to najpierw sprawa lekarza weterynarii. Obrona zasobów, lęk przed dotykiem głowy lub pyska, panika przy kagańcu albo historia pogryzienia zwykle oznaczają, że ta metoda nie jest dla Was odpowiednia — skonsultuj lekarza weterynarii i certyfikowanego behawiorystę. Sam kaganiec nie zmienia emocji psa.",
+    "en": "A basket muzzle must let the dog pant, drink and take rewards; do not use one that rubs, restricts mouth movement or blocks vision. Moving away, stiffening, freezing, rubbing at the face or clawing at the muzzle all end this attempt — take it off and return to the last step where the dog was relaxed. Never push the nose in and never fasten the muzzle to stop the dog leaving. Stay with the dog during training; a muzzle is not punishment and not something to leave a dog wearing unattended. Sore skin, pain, inability to eat or drink, or a sudden behaviour change starts with your veterinarian. Resource guarding, fear of head or face touch, panic at the muzzle, or a bite history usually mean this method is not suitable for you — ask your veterinarian and a certified behaviour professional. The muzzle itself does not change how the dog feels."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "muzzleTarget",
+      "pose": "look",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Pokaż kaganiec na chwilę i nagradzaj samo spojrzenie.",
+        "setup": [
+          "Cichy pokój",
+          "Kaganiec na początku schowany za plecami",
+          "Nagrody przygotowane do rzucenia"
+        ],
+        "reps": [
+          "Spokojnie pokaż kaganiec na krótko",
+          "Gdy pies na niego spojrzy, oznacz i rzuć nagrodę z dala od niego",
+          "Schowaj kaganiec i powtórz"
+        ],
+        "note": "Jeśli pies odwraca głowę albo cofa się, pokaż kaganiec niżej i z większej odległości. Może to oznaczać, że przedmiot jest za bliski albo za dużo się porusza — nie oznacza to odmowy współpracy.",
+        "criterion": "Pies dobrowolnie patrzy na pokazany kaganiec."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Show the muzzle briefly and reward the look itself.",
+        "setup": [
+          "A quiet room",
+          "The muzzle starts hidden behind your back",
+          "Rewards ready to toss"
+        ],
+        "reps": [
+          "Show the muzzle calmly for a moment",
+          "When the dog looks at it, mark and toss a treat away from the muzzle",
+          "Hide it again and repeat"
+        ],
+        "note": "If the dog turns its head away or steps back, show the muzzle lower and farther off. That may mean the object is too close or moving too much — it does not mean the dog is refusing to cooperate.",
+        "criterion": "The dog voluntarily looks at the muzzle you show."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "muzzleTarget",
+      "pose": "sniff",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Połóż kaganiec na podłodze i nagradzaj podejście do otworu.",
+        "setup": [
+          "Cichy pokój",
+          "Kaganiec stabilnie leży na podłodze",
+          "Nagrody leżą przy otworze i tuż przy jego brzegu"
+        ],
+        "reps": [
+          "Rozłóż nagrody wokół otworu kagańca",
+          "Połóż smakołyk tuż przy jego brzegu",
+          "Gdy pies sam dotknie otworu nosem, oznacz i nagródź"
+        ],
+        "note": "Nie podawaj kagańca w stronę pyska ani nie przesuwaj go, gdy pies się cofa. Jeśli rezygnuje, wróć do nagród leżących tylko obok otworu i daj mu więcej czasu.",
+        "criterion": "Pies sam podchodzi do leżącego kagańca i dotyka jego otworu nosem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Put the muzzle on the floor and reward approaching the opening.",
+        "setup": [
+          "A quiet room",
+          "The muzzle lying stably on the floor",
+          "Treats around the opening and right at its edge"
+        ],
+        "reps": [
+          "Scatter treats around the muzzle opening",
+          "Place one treat right at its edge",
+          "When the dog touches the opening with its nose, mark and reward"
+        ],
+        "note": "Don't offer the muzzle into the face or slide it closer when the dog backs off. If it gives up, return to treats only beside the opening and give it more time.",
+        "criterion": "The dog approaches the floor muzzle on its own and touches its opening with the nose."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "muzzleApproach",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Trzymaj rozpięty koszyk nieruchomo, a smakołyk umieść nieco głębiej, w wejściu.",
+        "setup": [
+          "Koszykowy kaganiec pozwala dyszeć, pić i przyjmować smakołyki",
+          "Trzymasz go nieruchomo na wysokości nosa",
+          "Pies swobodnie stoi"
+        ],
+        "reps": [
+          "Umieść smakołyk nieco głębiej w otworze",
+          "Poczekaj, aż pies sam włoży nos",
+          "Oznacz i pozwól mu samemu cofnąć nos"
+        ],
+        "note": "Nie przysuwaj kagańca do pyska. Jeśli pies nie może swobodnie dyszeć, pić albo wziąć nagrody, przerwij i skonsultuj rozmiar, kształt lub materiał z lekarzem weterynarii.",
+        "criterion": "Pies wkłada nos w nieruchomy, rozpięty koszyk i sam go wyciąga."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Hold the unfastened basket still and place the treat a little deeper, at the entry.",
+        "setup": [
+          "The basket muzzle lets the dog pant, drink and take treats",
+          "You hold it still at nose height",
+          "The dog stands freely"
+        ],
+        "reps": [
+          "Put the treat a little deeper in the opening",
+          "Wait for the dog to put its nose in by itself",
+          "Mark and let the dog pull its nose out on its own"
+        ],
+        "note": "Don't push the muzzle into the dog. If it cannot pant, drink or take the reward freely, stop and consult your veterinarian about the size, shape or material.",
+        "criterion": "The dog puts its nose into the still, unfastened basket and takes it out again."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Pokaż pusty kaganiec i nagródź dopiero po tym, jak pies sam włoży do niego nos.",
+        "setup": [
+          "Cichy pokój",
+          "Kaganiec pusty i nieruchomy",
+          "Nagrodę podajesz przez tylny otwór kagańca"
+        ],
+        "reps": [
+          "Pokaż pusty koszyk",
+          "Czekaj na własną inicjatywę psa",
+          "Gdy włoży nos, oznacz i podaj nagrodę przez tylny otwór"
+        ],
+        "note": "Od tego etapu jedzenie nie jest już przynętą w środku. Jeśli pies tylko wącha i odchodzi, wróć na chwilę do kroku 3 i skróć serię.",
+        "criterion": "Pies sam wkłada nos do pokazanego pustego kagańca — na razie bez mierzenia czasu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Show the empty muzzle and reward only after the dog puts its nose in by itself.",
+        "setup": [
+          "A quiet room",
+          "The muzzle empty and still",
+          "You deliver the reward through the muzzle's rear opening"
+        ],
+        "reps": [
+          "Show the empty basket",
+          "Wait for the dog's own idea",
+          "When its nose goes in, mark and deliver the reward through the rear opening"
+        ],
+        "note": "From this rung food is no longer bait inside the muzzle. If the dog only sniffs and leaves, return briefly to step 3 and shorten the run.",
+        "criterion": "The dog puts its nose into the shown empty muzzle on its own — no time measured yet."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Gdy pies sam trzyma nos w kagańcu, odmierz jedną sekundę.",
+        "setup": [
+          "Pies już chętnie wkłada nos do pustego koszyka",
+          "Nagrodę podajesz przez tylny otwór kagańca",
+          "Ty stoisz spokojnie i nie przysuwasz rąk"
+        ],
+        "reps": [
+          "Pokaż pusty koszyk i poczekaj, aż pies sam włoży nos",
+          "Gdy nos jest w środku, policz spokojnie do jednego i podaj nagrodę przez tylny otwór",
+          "Kończ serię, gdy pies nadal sam wciąga nos"
+        ],
+        "note": "Odliczanie zaczynasz w chwili kontaktu. Jedna sekunda to górna granica etapu, nie wyzwanie do przetrzymania: jeśli nos wyjdzie przed oznaczeniem, następna próba może być krótsza.",
+        "criterion": "Pies trzyma nos w kagańcu przez jedną sekundę i sam decyduje o wycofaniu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "When the dog keeps its nose in the muzzle by choice, hold for one second.",
+        "setup": [
+          "The dog already puts its nose into the empty basket willingly",
+          "You deliver the reward through the muzzle's rear opening",
+          "You stand calmly and do not move your hands in"
+        ],
+        "reps": [
+          "Show the empty basket and wait for the dog to put its nose in",
+          "Once the nose is in, count one and post the reward through the rear opening",
+          "End the set while the dog is still offering its own nose"
+        ],
+        "note": "Start the count at contact. One second is the ceiling of this step, not a challenge to endure: if the nose comes out before the marker, make the next attempt shorter.",
+        "criterion": "The dog keeps its nose in the muzzle for one second and decides when to withdraw."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Wydłuż spokojne trzymanie nosa w kagańcu do trzech sekund.",
+        "setup": [
+          "Kilka pewnych prób trwających jedną sekundę",
+          "Nagroda nadal dostępna przez tylny otwór",
+          "Pies może sam cofnąć nos"
+        ],
+        "reps": [
+          "Pokaż pusty koszyk i poczekaj, aż pies sam włoży nos",
+          "Gdy nos jest w środku, licz do trzech, podając nagrody w małych porcjach",
+          "Przy pierwszym dyskomforcie rozepnij próbę i skończ ją — nie dokańczaj odliczania"
+        ],
+        "note": "Trzy sekundy wprowadź dopiero po powtarzalnej jednej sekundzie. Jeśli pies się denerwuje, skróć czas — nie powtarzaj tej samej długości wbrew jego odpowiedzi.",
+        "criterion": "Pies trzyma nos w kagańcu przez trzy sekundy i pozostaje spokojny."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Extend the calm hold to three seconds.",
+        "setup": [
+          "Several reliable one-second trials",
+          "The reward remains available through the rear opening",
+          "The dog can pull its nose out freely"
+        ],
+        "reps": [
+          "Show the empty basket and wait for the dog to put its nose in",
+          "Once the nose is in, count three while posting small amounts of reward",
+          "At the first discomfort, undo and end this attempt — don't finish the count first"
+        ],
+        "note": "Introduce three seconds only after one second repeats reliably. If the dog worries, shorten the time — don't repeat the same duration against its answer.",
+        "criterion": "The dog keeps its nose in the muzzle for three seconds and stays relaxed."
+      }
+    },
+    {
+      "ordinal": 7,
+      "motion": "muzzleStrap",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Oswój dźwięk klamry i luźny dotyk pasków, nie zapinając ich.",
+        "setup": [
+          "Pies sam trzyma nos w nieruchomym koszyku",
+          "Paski rozwarte i luźne",
+          "Zacznij z dystansu, na jaki pies pozwala"
+        ],
+        "reps": [
+          "Zepnij klamrę daleko od psa i nagródź spokojną reakcję",
+          "Gdy pies trzyma nos w środku, dotknij luźnym paskiem okolicy za uchem, zabierz rękę i nagródź",
+          "Na koniec przełóż luźny pasek za ucho i pozwól mu opaść — bez napinania i bez żadnego zapięcia"
+        ],
+        "note": "Nie otaczaj szyi ani nie napinaj pasków, jeśli pies nie jest jeszcze pewny. Dźwięk i dotyk mogą na razie pozostać osobnymi próbami.",
+        "criterion": "Pies trzyma nos w kagańcu i pozostaje spokojny, gdy klamra brzmi z dystansu i gdy luźny pasek dotyka go za uchem — nic nie jest zapięte."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Introduce the clip sound and the loose strap touch without fastening.",
+        "setup": [
+          "The dog keeps its nose in the still basket by itself",
+          "The straps are open and loose",
+          "Start at a distance the dog allows"
+        ],
+        "reps": [
+          "Fasten the clip far from the dog and reward a calm reaction",
+          "When the dog's nose is in, touch the area behind the ear with a loose strap, take your hand away and reward",
+          "Then slip a loose strap behind the ear and let it fall off — no tension, nothing fastened"
+        ],
+        "note": "Do not loop straps around the neck or tension them while the dog is unsure. Sound and touch may remain separate trials for now.",
+        "criterion": "The dog keeps its nose in the muzzle and stays relaxed while the clip sounds at a distance and a loose strap touches behind its ears — nothing is fastened."
+      }
+    },
+    {
+      "ordinal": 8,
+      "motion": "muzzleFastened",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zepnij paski na sekundę i od razu je rozepnij.",
+        "setup": [
+          "Pies spokojnie przyjmuje dotyk pasków",
+          "Pies sam utrzymuje nos w koszyku",
+          "Nagroda dostępna przez tylny otwór"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam włoży nos i przestanie go cofać",
+          "Delikatnie zepnij paski, policz do jednego i natychmiast je rozepnij",
+          "Oznacz spokojną reakcję i nagródź"
+        ],
+        "note": "To ćwiczenie decyzji, nie rekord czasu. Jeśli pies wycofa nos, zanim zdążysz odpiąć, ten etap nie jest jeszcze gotowy. Przy panice i szarpaniu kagańca najpierw rozepnij i skończ serię, a dalszy trening skonsultuj z lekarzem weterynarii i certyfikowanym behawiorystą.",
+        "criterion": "Pies pozwala zapiąć i natychmiast rozpiąć paski przy dobrowolnie włożonym nosie i pozostaje spokojny."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Fasten the straps for one second, then undo them right away.",
+        "setup": [
+          "The dog accepts the strap touch while relaxed",
+          "The dog keeps its nose in the basket by choice",
+          "The reward is available through the rear opening"
+        ],
+        "reps": [
+          "Wait for the dog to place its nose in and stop withdrawing it",
+          "Fasten the straps gently, count one and undo them at once",
+          "Mark the calm reaction and reward"
+        ],
+        "note": "This is a decision exercise, not a time trial. If the nose comes out before you can undo the straps, this step is not ready yet. If the dog panics and claws at the muzzle, first undo it and end the set, then discuss further training with your veterinarian and a certified behaviour professional.",
+        "criterion": "The dog allows the straps to be fastened and immediately unfastened with its nose placed voluntarily, and stays calm."
+      }
+    },
+    {
+      "ordinal": 9,
+      "motion": "muzzleFastened",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zostaw zapięty kaganiec na trzy sekundy.",
+        "setup": [
+          "Kilka spokojnych zapięć i natychmiastowych odpięć",
+          "Pies sam trzyma nos w koszyku",
+          "Ty nie odchodzisz i nie zostawiasz psa"
+        ],
+        "reps": [
+          "Poczekaj na nos włożony dobrowolnie",
+          "Zepnij paski i policz do trzech",
+          "Rozepnij i nagródź, gdy pies nadal jest spokojny"
+        ],
+        "note": "Trzy sekundy to górna granica noszenia w miejscu, a nie koniec drabiny: dalej idziesz dopiero wtedy, gdy ten etap wychodzi spokojnie. Nie zostawiaj psa w kagańcu bez nadzoru.",
+        "criterion": "Pies nosi zapięty kaganiec przez trzy sekundy, pozostaje spokojny i sam daje go zdjąć."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Leave the muzzle fastened for three seconds.",
+        "setup": [
+          "Several calm fasten-and-release repetitions",
+          "The dog keeps its nose in the basket by itself",
+          "You stay present and do not walk away"
+        ],
+        "reps": [
+          "Wait for the dog to put its nose in by itself",
+          "Fasten the straps and count three",
+          "Undo and reward while the dog is still relaxed"
+        ],
+        "note": "Three seconds is the ceiling for wearing it standing still, not the end of the ladder: move on only once this rung goes calmly. Never leave the dog wearing the muzzle unsupervised.",
+        "criterion": "The dog wears the fastened muzzle for three seconds, stays relaxed and allows you to remove it."
+      }
+    },
+    {
+      "ordinal": 10,
+      "motion": "muzzleWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Cofnij się o dwa kroki, tak żeby pies w zapiętym kagańcu ruszył za Tobą.",
+        "setup": [
+          "Znajome miejsce o płaskim podłożu",
+          "Pies pewnie znosi trzy sekundy z kroku 9",
+          "Najpierw przećwicz jeden krok bez zapinanego kagańca"
+        ],
+        "reps": [
+          "Bez zapinania odejdź o krok — gdy pies ruszy za Tobą, oznacz i nagródź",
+          "Zepnij kaganiec i cofnij się o dwa kroki, nagradzając przez tylny otwór",
+          "Zatrzymaj się, rozepnij i nagródź"
+        ],
+        "note": "Zawsze cofasz się od psa, nigdy nie ciągniesz go za kaganiec. Jeśli nie rusza, wróć do kroku 9. Dwa kroki nie oznaczają, że kaganiec nadaje się do dłuższego noszenia ani do mijania tego, co psa przerasta; pamiętaj też, że widok psa w kagańcu bywa dla ludzi mylącym sygnałem.",
+        "criterion": "Pies robi dwa spokojne kroki za Tobą w zapiętym kagańcu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Step back two paces so the dog follows you wearing the fastened muzzle.",
+        "setup": [
+          "A familiar place with flat footing",
+          "The dog handles three seconds from step 9 reliably",
+          "Practise one step first, with the muzzle unfastened"
+        ],
+        "reps": [
+          "Without fastening, step one pace back — when the dog follows, mark and reward",
+          "Fasten the muzzle and step back two paces, posting rewards through the rear opening",
+          "Stop, undo the straps and reward"
+        ],
+        "note": "You always move away from the dog, never tug it toward you by the muzzle. If the dog won't move, return to step 9. Two steps do not mean the muzzle is ready for longer wear or for passing something overwhelming, and remember that people often read a muzzled dog the wrong way.",
+        "criterion": "The dog takes two calm steps after you wearing the fastened muzzle."
+      }
+    }
+  ]
+}

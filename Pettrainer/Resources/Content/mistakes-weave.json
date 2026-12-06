@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies obchodzi moje nogi szerokim łukiem",
+      "why": "Nogi mogły być za wąsko rozstawione, nagroda mogła być niewidoczna albo wcześniejsze przejście było dla psa za ciasne.",
+      "fix": "Rozstaw stopy szerzej niż szerokość psa, zostaw je nieruchome i przeciągnij trasę ręką bliżej siebie. Wróć do jednego przejścia przez środek, zanim ponownie złożysz całą figurę."
+    },
+    "en": {
+      "symptom": "The dog goes wide around my legs",
+      "why": "The legs may have been too close together, the treat may not have been visible, or the earlier passage may have been too tight for this dog.",
+      "fix": "Plant your feet wider than the dog's own width, keep them in place, and draw the path with your hand closer to you. Go back to one simple passage before assembling the whole shape again."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies wchodzi między nogi, ale zatrzymuje się w połowie",
+      "why": "Pies mógł dotrzeć do momentu, w którym druga strona nie jest jeszcze jasna, albo nagroda pojawiła się za późno.",
+      "fix": "Podziel figurę na dwie połowy i ćwicz je osobno przy nodze, którą pies już zna. Nagradzaj w miejscu, w którym kończy się połowa."
+    },
+    "en": {
+      "symptom": "The dog starts between my legs and stops halfway",
+      "why": "It may have reached a moment where the other side is still unclear, or the reward may have come too late.",
+      "fix": "Split the figure into two halves and practise each at the leg the dog already handles. Reward at the place where the half ends."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies skacze przez nogę albo zahacza o nią łapą",
+      "why": "Trasa mogła być zbyt szybka albo odległość między stopami za mała jak na tego psa.",
+      "fix": "Zwolnij i poszerz rozstaw. Jeśli uginasz kolano, rób to wyłącznie po to, by zwiększyć prześwit; nie zamykaj drogi psu."
+    },
+    "en": {
+      "symptom": "The dog hops over my leg or bumps a foot into it",
+      "why": "The route may have been too fast, or the distance between your feet too small for this dog.",
+      "fix": "Slow down and widen your stance. If you bend your knee, do so only to increase clearance; do not block the dog's route."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies unika jednej strony albo nie chce wchodzić między nogi",
+      "why": "Skręt może być za szybki albo zbyt ciasny. Jeśli pies wygląda niepewnie, może to też wskazywać na dyskomfort, którego ta figura nie powinna pogłębiać.",
+      "fix": "Wróć do jednego przejścia i zwiększ odstęp nóg. Ćwicz na podłodze o dobrej przyczepności. Potknięcia, sztywnienie albo niechęć do ruchu to przerwanie ćwiczenia i rozmowa z lekarzem weterynarii przed powrotem; warczenie lub historia pogryzienia wymaga certyfikowanego behawiorysty."
+    },
+    "en": {
+      "symptom": "The dog avoids one side or won't come between my legs",
+      "why": "The turn may be too fast or too tight. If the dog seems unsteady, it may also point to discomfort this figure should not deepen.",
+      "fix": "Go back to one passage and widen your stance. Practise on a floor with good grip. Stumbling, stiffness or reluctance to move means stopping and talking with your veterinarian before returning; growling or a bite history needs a certified behaviour professional."
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies zawraca tylko wtedy, gdy widzi jedzenie",
+      "why": "Najczęściej dlatego, że nagroda zbyt długo była w tej samej ręce, która prowadziła łuk — ręka z jedzeniem stała się celem.",
+      "fix": "Prowadź pustą ręką, a jedzenie trzymaj bez ruchu przy biodrze drugiej ręki. Wróć o krok wstecz, gdy pies zaczyna liczyć na widok smakołyku."
+    },
+    "en": {
+      "symptom": "The dog only turns when they can see food",
+      "why": "Mostly because the reward kept coming from the same hand that traced the arc, so the food hand became the target.",
+      "fix": "Lead with an empty hand and keep the food hand still at your other hip. Drop back a step when the dog starts banking on seeing a treat."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies mija mnie i biegnie dalej",
+      "why": "Zwykle zwrot był ćwiczony za rzadko w spokojnych miejscach albo pojawił się zbyt późno — pies może być już zbyt blisko tego, co go niepokoi.",
+      "fix": "Wróć do domu i do ćwierci obrotu; buduj powtórki w spokojnych miejscach. Używaj zwrotu wcześniej, zanim pies całkiem się zatrzyma, i nie licz, że zastąpi on po prostu odejście z sytuacji."
+    },
+    "en": {
+      "symptom": "The dog runs past me and keeps going",
+      "why": "Usually the turn had too few repetitions in easy places, or it arrived too late — the dog may already be too close to the thing that worries them.",
+      "fix": "Go back home and to the quarter turn; build repetitions in easy places. Use the turn earlier, before the dog freezes solid, and don't expect it to replace simply leaving the situation."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Smycz plącze mi się wokół nóg",
+      "why": "Najczęściej łuk jest za ciasny i pies ma za mało miejsca na obrót, więc wchodzi w smycz zamiast ją minąć.",
+      "fix": "Zrób krok do tyłu, daj psu więcej przestrzeni i prowadź szerszy łuk. Zwrot po łuku jest spokojniejszy dla psa i dla Ciebie."
+    },
+    "en": {
+      "symptom": "The lead keeps tangling around my legs",
+      "why": "Most often the arc is too tight and there is too little room to turn, so the dog steps into the lead instead of around it.",
+      "fix": "Take a step back, give the dog more space and trace a wider arc. A rounded turn is easier on the dog and on the owner."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "W domu hasło działa, na spacerze nie",
+      "why": "Najczęściej tam, gdzie jest trudno, zwrot był ćwiczony za rzadko — albo pies jest już zbyt blisko tego, co go niepokoi, żeby w ogóle móc się obrócić. Powodem może być też ból lub nowa niechęć do ruchu, zwłaszcza jeśli było inaczej jeszcze tydzień temu.",
+      "fix": "Nie powtarzaj hasła i nie szarp smyczą: obróć się i odejdź, a gdy pies ruszy — nagródź hojnie. Ćwicz dalej w spokojnych miejscach. Jeśli pies regularnie nie jest w stanie się obrócić, skonsultuj to najpierw z lekarzem weterynarii, a potem z certyfikowanym behawiorystą — to znak, że sytuacje są za trudne, żeby radzić sobie z nimi samemu."
+    },
+    "en": {
+      "symptom": "The cue works at home and not on a walk",
+      "why": "Mostly because the turn had too few repetitions where things are hard — or the dog is already too close to what worries them to be able to turn at all. Pain or a new reluctance to move may also be the reason, especially if it worked until recently.",
+      "fix": "Don't repeat the cue or jerk the lead: turn and walk off, and pay generously the moment the dog moves. Keep training in easy places. If the dog regularly cannot turn at all, take it to your veterinarian first and then to a certified behaviour professional — that's a sign the situations are too hard to handle alone."
+    }
+  }
+]

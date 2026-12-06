@@ -9,13 +9,13 @@ import Foundation
 enum ContentChecksums {
     static let sha256: [String: String] = [
         "behaviour/alone.json":
-            "193acf85fb42e2603d4454945d80024d2ff57129bea263761c53c438aed90de7",
+            "fb470298b85b8d1707fb86495433e984bf7b6abc07a65dea53c9f49dc9fb5b38",
         "behaviour/bark-door.json":
             "72b97b0f77d877899b0003441e389ae31f11da38f2f863bc2f55733a065a1119",
         "behaviour/bark-window.json":
             "80717b6ebb94230010c68a71f968071d42d5796e308d2183a3e465ff554006f8",
         "behaviour/bolting.json":
-            "9c38b96ee5c4be1363a20df74eb5eda1350705cbff28ecfc3c7b00ceb25ebb40",
+            "55426ef63b6a2f4907776c672ab1c6536676b98fee132dad20878e13d9a74ac9",
         "behaviour/jumping.json":
             "e24870a52eb61b19edaba3b8c2b1070cab1b88cd06a8a7c849f2c52ff06c690d",
         "behaviour/nipping.json":
@@ -29,19 +29,19 @@ enum ContentChecksums {
         "behaviour/fear-withdrawal.json":
             "b31e29e4754bd5954d941507d3ae9343cc6905503b3638533d7ceece954deac4",
         "behaviour/bed.json":
-            "df9d21d9bb90d5346969d376436a0f62f5d10e9bfd1a94186fd8be3e0f340e5b",
+            "766c2e1a37b6c5df5da26761a546ffd3ce4ee995ee08e9474f0bf2e24b3e3efb",
         "behaviour/reactivity.json":
-            "8fa6eff631fe51dfdb542c551ab612bd80a3fe2923da473cb43cdc1c98faf089",
+            "d58bfaf486ed3158b4775863e736bd65c99b5937d9acfc72474e6c4adfcc7aa3",
         "behaviour/stealing.json":
             "2d34be846917004b1dc077ef8ebacc04d2ae103fd817fdbb9d3f8149b1fc719b",
         "behaviour/traffic.json":
-            "a90257586196a86e4e633c29ae99e5152a3b300e427b52c64ef92c45683717ac",
+            "17eca6e99c3b8f900aee88ee126e8cd6ae46d2a768f7a02148c3a467da2ac641",
         "care/care-paw-rinse.json":
             "b856428e641b61e1806643b0283f3674d542880f213e87e8af2e7fb97acb99f7",
         "care/care-nails.json":
-            "df21184738b817c8a6f9379de169397227aebcc690ea54421117986992217a08",
+            "6dbd4e68ec752fefefcdcfecf6b6fcdf918d3d63498bcf2b6cfd6ec94c2af634",
         "care/care-coat.json":
-            "13691d692cd173c8854b85f9de6cdb542272da55a31639cb0af4eb7f436037bb",
+            "3701236f046194e84375f7c1e4901c8827a8ff2f68f732f8aaaffcf6aa22e9a7",
         "care/care-checks.json":
             "eb42b94a42ac23d68c3dac35daddfcba6d390f50c934e82dc57ece5169f99f05",
         "care/care-teeth.json":
@@ -52,52 +52,88 @@ enum ContentChecksums {
             "4d327bf0a127a935ea4436e8e7fbf3caca2d30972dfb4c7fdb076cc27219b176",
         "environments.json":
             "2dca9138de1f5fa19d6bad2e08e8df34996e40743a8d424ca78ec5289b9b54bb",
+        "exercises/back-up.json":
+            "f2daf06318906429de2aec737c9ed6f3331e18fa78670b44c6b351838da7ba8e",
+        "exercises/chin-rest.json":
+            "442768e144add7e96431b575212a76d2b0d9a96dfb49170cbf15cef132bfb5c3",
         "exercises/come.json":
             "0f3fad32abad482ebabe9037e34b83fe9f36014e4940b744eded2fa2ac5d700a",
+        "exercises/paw-target.json":
+            "958a3e05ac4200c846ce226b8b04286a4220f79ef96a6c684cf8dabe03314c35",
+        "exercises/spin.json":
+            "b12ee1a713e8eaf9b7c6fe85e76152b0dcb09533bf60834ccfa1bf18d09c2992",
         "exercises/down.json":
             "08ba829bca3c7e0f333703fda72a07adee34958aa880289cac085cfbf342cb2f",
         "exercises/drop.json":
-            "12243f2cbca7693c4dbc7b8e0d0e58415f4e47daa878272133787da5691dda3e",
+            "dec6d0ca231ebba8018922ae857763f051f395551102531eaed5439b1f36c51e",
         "exercises/handling.json":
-            "3c5377d808b5aac508b41d845f4602ae523562f3ead90e4c768ac7ac216c4c4c",
+            "2c3eef6e42700f1404bf2d1efb6a93478a6c22737ae6529e50a983fc5d061704",
         "exercises/leash.json":
             "44b6218cce6485da82323511aaa2780e50f6f1a67f3ad3c0de2e68df910b9a1b",
         "exercises/leave.json":
             "bd7796bbb85b2740b5c38f8b024b095720996a80125184188f981360f5c76dcd",
+        "exercises/tidy-toys.json":
+            "677bc5458c4e0334f8eb4da30df73f68b6f5a2bccc2369fe7d72fbda41a4ed99",
+        "exercises/weave.json":
+            "4025a91f091583e10db6416703275b8424ef6f779db7477c4c85251b402ce7df",
         "exercises/look.json":
             "7d2bf5117fed4f5e20d617a608f806f4a8bace070a65cb3e8ac11322e93a78a5",
         "exercises/mat.json":
             "ae69716e84d96ee0aeb5e48bc509f2325f4df38989002d3bc9fccde8d6bfbd56",
+        "exercises/muzzle.json":
+            "9d4d49d1c4eaa5c3beec6f41786dfc86714cfe39a6f942c6d51c3089d18bcaae",
         "exercises/name.json":
             "271f25dcf1c4519862433de4cba98ec0d7dac76dbe3577530d87ccd8e2f73b93",
         "exercises/sit.json":
             "8fb01c03e91e44533904d35aba5b10f73a89432e83bcdc9df49fcfe137717bb2",
         "exercises/stay.json":
             "e1d1418554ffc7231099ea8ff8a5d11d4abfe757b758ad470e243522c7492aae",
+        "exercises/touch.json":
+            "01b330f1d182dea34b9c5b00aa88c50896c59e66acee02bf186aceb94620d806",
+        "exercises/u-turn.json":
+            "ecaf515825c7a1aa092f46f8b5101320681c2a3980475abd643dc22dda2908a5",
         "exercises/wait.json":
-            "13a3cd818c918af4340a062b568b267c30c8d4ad06fbcdf0999c5aa4b54f027c",
+            "3858dcb491fbab349c20fb465103a4daf7a945876b3f1c062b8d4f01d277145c",
+        "mistakes/back-up.json":
+            "bc4781a133f1ea1eca280db97a950fed8ff99b7b7d19937cb4410f40f650384f",
+        "mistakes/chin-rest.json":
+            "5a76cfe39859adebf91a6d3d0862a18dc8e639abb30b276c540df167b52f39d2",
         "mistakes/come.json":
             "cc60b0037661a7274878c86682bf7ecb534b38f860c90e5ed352d86a2a1b124c",
+        "mistakes/paw-target.json":
+            "0b9a9026d685539f6981dabf363105499f930851802a9f5768a9a7e142c4d076",
+        "mistakes/spin.json":
+            "66036bb7432ce58cfb8ce2f3ddeae5b81e31857b97d16b10d6f60ab2a5f48b18",
         "mistakes/down.json":
             "29ac6d47660ce69a67eed2cde79914b48a5441990816b554c325bf2a73d2e831",
         "mistakes/drop.json":
-            "f59a00a200bb790421c53e2441987f3037ebe9fc5d80e88a7054c1e86fe28460",
+            "ab5277e65114c766bbb6cbf4a9827665b1ffba39c855c9a1695d0c7b1b2a145a",
         "mistakes/handling.json":
             "7b38cbc4f76121ef9697e8a8121a771a4b273c46802f71643f57ac9d8ff98b83",
         "mistakes/leash.json":
             "a52b02d751f539dc175cb731e8632e0543b433bab55ff80f66ff103b32f0ba13",
         "mistakes/leave.json":
             "137e41445ba647febbf1513444906862bf6241d422767ee25ebce74548409a54",
+        "mistakes/tidy-toys.json":
+            "70b2ca0dcd1e254f5647145bb8e72878a5ee446c28b2bdc18ed8ed5dfaf567cd",
+        "mistakes/weave.json":
+            "d932a7480b1e3612f8b6123fa61b9ea221a0ceed430238a29299e0a87daa4245",
         "mistakes/look.json":
             "f22cb48d467d3c25cb64585ca08501815677f1516e7e22a7fb5fadf01a3840a7",
         "mistakes/mat.json":
             "7845b273f8f09964206a2fd82d86a355165ecb548a26a1fc5f5eda996fede8cf",
+        "mistakes/muzzle.json":
+            "aedf36f03c594b98278b8e0b05074e0210812d8f876469feb7b9e9afb721cde4",
         "mistakes/name.json":
             "77964e8cf583916b3f6144aa01259a74378ad3211cd848bc840ab21ba3a05e57",
         "mistakes/sit.json":
             "dd09618712075dfa0996020d7e2ad354d151a8f85eb03d5d7bb0c45c6c564603",
         "mistakes/stay.json":
             "599ba7a0714306f4d1fdfdcfb103bbea99daf644c05fb3caa7166b644e57ad2c",
+        "mistakes/touch.json":
+            "dd0e055bf74630355e737ccee5e4819b8110aecc7b1f914f50ea46f5f1bf2783",
+        "mistakes/u-turn.json":
+            "efb4391504feb04df1ff8742c99d31d9cf2c6f05a884eb1b0f38b961bd581a3e",
         "mistakes/wait.json":
             "42ae7a8bfe29f944db331bfc22164dc7c454c0119673b149ee2ed017015daf11",
         "nosework/cups.json":

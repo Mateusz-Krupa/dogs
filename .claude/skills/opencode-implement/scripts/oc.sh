@@ -2,7 +2,7 @@
 # oc.sh — worktree-isolated opencode runs for pettrainer.
 #
 # prepare <name>                      make a worktree mirroring the current tree, commit a baseline
-# run     <name> <prompt-file> [model|-] [variant]
+# run     <name> <prompt-file> [model|-] [variant]   (agent: OC_AGENT, default "build")
 # summary <name>                      tool calls, messages, tokens; flags truncation and stash use
 # diff    <name> [git-diff args...]   what the run changed, against the baseline
 # apply   <name>                      put that diff onto the main working tree
@@ -16,6 +16,10 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(cd "$SCRIPT_DIR/../../../.." && pwd)"
 CACHE="${OC_CACHE:-$HOME/.cache/pettrainer-opencode}"
 DEFAULT_MODEL="${OC_MODEL:-swissquant-local/vision-flash}"
+# Implementation runs need an agent allowed to edit the app. `.opencode/opencode.json`
+# sets `default_agent: planner`, whose edit permission is `openspec/**` only, so an
+# explicitly named build agent is required or the run writes nothing at all.
+AGENT="${OC_AGENT:-build}"
 START_GAP="${OC_START_GAP:-5}"
 START_MAX="${OC_START_MAX:-30}"
 
@@ -104,7 +108,7 @@ cmd_run() {
 
   ( take_start_lock; sleep "$START_GAP" )
 
-  ( cd "$wt" && opencode run --auto --format json -m "$model" < "$prompt" > "$log" 2> "$err" ) &
+  ( cd "$wt" && opencode run --auto --agent "$AGENT" --format json -m "$model" < "$prompt" > "$log" 2> "$err" ) &
   local pid=$!
   echo "started (pid $pid)"
 

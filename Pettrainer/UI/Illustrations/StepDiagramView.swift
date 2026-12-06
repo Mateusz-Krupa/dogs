@@ -35,6 +35,23 @@ enum LureStages {
         "name": Boundary(lureUntil: 0, handUntil: 0),
         "stay": Boundary(lureUntil: 0, handUntil: 0),
         "wait": Boundary(lureUntil: 0, handUntil: 0),
+        // The half turn fades its food early: the arc is the dog's route, so it
+        // keeps being drawn after the treat is gone.
+        "u-turn": Boundary(lureUntil: 2, handUntil: 4),
+        // The muzzle ladder stops drawing food at rung 4, where the copy stops
+        // preloading the basket; rungs 4+ have no guiding hand either, so the
+        // food fade and the guide fade meet at the same boundary.
+        "muzzle": Boundary(lureUntil: 3, handUntil: 3),
+        // Chin rung 1 is food-guided, rung 2 keeps the empty guiding hand, and
+        // from rung 3 only the still support palm is offered.
+        "chin-rest": Boundary(lureUntil: 1, handUntil: 2),
+        // Spin keeps its food until the empty-hand rungs and its guide until the cue
+        // takes over; the arc is the dog’s own route, so it keeps being drawn.
+        "spin": Boundary(lureUntil: 4, handUntil: 8),
+        // Weave keeps the route too, and its last rung still shows the small signal.
+        "weave": Boundary(lureUntil: 4, handUntil: 6),
+        // tidy-toys and paw-target are absent on purpose: neither ladder ever places
+        // food as a guide, so there is nothing to fade.
     ]
 
     static func stage(exerciseId: String, stepOrdinal: Int) -> DiagramStage {
@@ -52,6 +69,10 @@ enum MotionByExercise {
         "name": .hold, "sit": .up, "look": .up, "down": .down, "stay": .hold,
         "come": .away, "leave": .refuse, "drop": .swap, "wait": .hold,
         "leash": .away, "mat": .down, "handling": .contact,
+        "touch": .noseTouch, "u-turn": .halfTurn, "back-up": .backUpStand,
+        "muzzle": .muzzleTarget, "chin-rest": .chinRest,
+        "spin": .spinLeftPartial, "weave": .weavePass, "tidy-toys": .toyHold,
+        "paw-target": .pawTarget,
     ]
 
     static func motion(forExerciseId id: String) -> StepMotion? { values[id] }
@@ -69,19 +90,81 @@ struct StepDiagramView: View {
 
     var body: some View {
         let marks = StepDiagramMarks.marks[motion] ?? StepDiagramMarks.MotionMarks()
-        let verbal = stage == .verbal
-        let spoke = sound ?? verbal
-        let showDot = marks.from != nil
-            && (StepDiagramMarks.foodDots.contains(motion) ? !verbal
-                : StepDiagramMarks.objectDots.contains(motion))
-        let showArrow = marks.curve != nil
-            && !(StepDiagramMarks.lureArrows.contains(motion) && verbal)
+        // Every stage-dependent decision comes from `StepDiagramMarks`, so the
+        // contract tests assert the same values the canvas receives.
+        let paint = StepDiagramMarks.dotPaint(motion, stage: stage)
+        let spoke = StepDiagramMarks.spoke(sound: sound, stage: stage)
+        let showArrow = StepDiagramMarks.showsArrow(motion, stage: stage)
+        let showDot = marks.from != nil && paint != .none
 
         GlyphCanvas(size: size) { context in
             if motion == .toss {
                 // The mat: a toss always lands somewhere, and the target must
                 // be visible even when the step is practised standing on it.
                 context.fill(context.svg("M 12 76 L 92 76 L 92 83 L 12 83 Z"), color, opacity: 0.24)
+            }
+            if StepDiagramMarks.drawsMuzzle(motion) {
+                // The basket muzzle is a tool the copy never removes, so no
+                // stage fades it away. Where it sits follows the rung: on the
+                // floor when the dog meets it there (rung 2, sniffing), held at
+                // nose height otherwise. It is drawn as an open cage with two
+                // bars — never as a closed mouth, never over the eyes.
+                let basket = StepDiagramMarks.muzzleBasketPosition(forPose: pose)
+                context.fill(context.svg(basket.outline), accent, opacity: 0.26)
+                context.stroke(context.svg(basket.barA), accent, width: 2, opacity: 0.7)
+                context.stroke(context.svg(basket.barB), accent, width: 2, opacity: 0.7)
+                if StepDiagramMarks.muzzleStrapsVisible(motion) {
+                    if StepDiagramMarks.muzzleStrapsFastened(motion) {
+                        // One continuous loop behind the head: fastened, and
+                        // still nothing that holds the mouth shut.
+                        context.stroke(context.svg("M 82 38 Q 70 26 60 34 Q 56 40 64 46"),
+                                       accent, width: 3)
+                    } else {
+                        // Rung 7: offered and loose, ending in mid-air with a
+                        // visible gap, so the picture cannot read as fastened.
+                        context.stroke(context.svg("M 82 38 Q 74 30 68 33"), accent,
+                                       width: 3, dash: [5, 4])
+                    }
+                }
+            }
+            if StepDiagramMarks.drawsStationaryLegs(motion) {
+                // The handler’s two planted legs and the wide gap between them: the
+                // shape the dog learns to read. No torso, and no closing foot that
+                // could read as a trap.
+                context.fill(context.svg("M 30 18 L 37 18 L 37 78 L 30 78 Z"), color, opacity: 0.5)
+                context.fill(context.svg("M 52 18 L 59 18 L 59 78 L 52 78 Z"), color, opacity: 0.5)
+            }
+            if StepDiagramMarks.drawsBox(motion) {
+                // The low open box: open top, no lid, wide enough to aim at.
+                context.fill(context.svg("M 16 66 L 44 66 L 40 80 L 20 80 Z"), accent, opacity: 0.26)
+                context.stroke(context.svg("M 16 66 L 44 66"), accent, width: 3)
+            }
+            if StepDiagramMarks.drawsToy(motion) {
+                // In the mouth on the two holding rungs, on the floor beside the box
+                // from the first carrying rung on. The settling rung draws no toy at
+                // all, because that rung is practised without one.
+                context.fill(context.circle(StepDiagramMarks.drawsHeldToy(motion) ? 92 : 66,
+                                             StepDiagramMarks.drawsHeldToy(motion) ? 40 : 60,
+                                             5), accent, opacity: 0.9)
+            }
+            if StepDiagramMarks.drawsPawTarget(motion) {
+                // Wide, thin and flat on the ground line: a floor target, never a
+                // platform the dog has to climb.
+                context.fill(context.roundedRect(x: 54, y: 77, w: 42, h: 5, radius: 2.5),
+                             accent, opacity: 0.3)
+            }
+            if StepDiagramMarks.drawsSupportPalm(motion) {
+                // The support palm: a flat, open hand the dog chooses to rest
+                // on. Permanent, never a grip, never closing over the muzzle.
+                context.fill(context.roundedRect(x: 70, y: 56, w: 26, h: 5, radius: 2.5),
+                             accent, opacity: 0.3)
+                context.fill(context.circle(70, 58.5, 2.6), accent, opacity: 0.3)
+            }
+            if StepDiagramMarks.drawsFloorTarget(motion) {
+                // The flat mat the hind feet rest on and step back onto: behind
+                // the dog, low, and here for every stage — backing up is the
+                // target, not the food, so nothing fades it away.
+                context.fill(context.svg("M 6 78 L 46 78 L 46 84 L 6 84 Z"), accent, opacity: 0.24)
             }
             DogPoseGlyph.draw(&context, pose: pose, color: color, accent: accent)
 
@@ -127,18 +210,20 @@ struct StepDiagramView: View {
             }
 
             if showDot, let from = marks.from {
-                switch motion {
-                case .contact: // The hand that lands on the dog, not food.
+                switch paint {
+                case .hand: // The hand that lands on the dog, not food.
                     context.fill(context.circle(from.0, from.1, 5), accent)
                 case .bowl:
                     context.fill(context.circle(from.0, from.1, 6.5), .treat)
-                case .up, .down, .draw, .away, .leg, .swap, .toss where stage == .lure:
+                case .treat:
                     context.fill(context.circle(from.0, from.1, 5.5), .treat)
-                default:
+                case .hollow:
                     // Same place, same gesture — the ring is simply no longer
                     // filled. A dashed ring reads as scribble at 64px; a solid
                     // one still reads.
                     context.stroke(context.circle(from.0, from.1, 5.5), accent, width: 3)
+                case .none:
+                    break // unreachable: `showDot` already excluded it
                 }
             }
         }

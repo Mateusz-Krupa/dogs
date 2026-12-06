@@ -17,7 +17,7 @@
   },
   "urgent": {
     "pl": "Jeśli pies już wybiegł na drogę, najpierw zabezpiecz wyjście bramką lub drugimi drzwiami i skonsultuj się z behawiorystą. Lokalizator GPS może pomóc odnaleźć psa, ale nie zapobiega ucieczce. Trening jest dodatkiem do zabezpieczeń, a nie ich zamiennikiem.",
-    "en": "Has an escape onto a road already happened? Physical security first — gate, second door, GPS — then a behaviourist. The training below supplements the security, it does not replace it."
+    "en": "Has an escape onto a road already happened? Physical security first — a gate or a second door — then a behaviour professional. A GPS tracker can help you find a dog that is already loose; it does not stop an escape and never replaces a barrier. The training below supplements the security, it does not replace it."
   },
   "avoid": {
     "pl": [
@@ -36,13 +36,13 @@
       "Przez każde drzwi przechodzisz pierwszy. Zawsze, bez wyjątków — nawet w wyjątkowy dzień.",
       "Bramka przy wejściu do mieszkania; na klatce — pies wyprowadzany przed wynoszeniem czegokolwiek.",
       "Pies ma dobrze dopasowaną obrożę lub szelki na smyczy trzymanej w ręce, a między psem a otwieranymi drzwiami stoi bariera fizyczna — bramka albo drugie drzwi.",
-      "Jeśli pies kiedykolwiek wypadł na ulicę: zabezpiecz fizycznie — podwójna bramka, ogrodzenie, adresówka i GPS. Trening idzie po zabezpieczeniu, nie zamiast niego."
+      "Jeśli pies kiedykolwiek wypadł na ulicę: zabezpiecz fizycznie — podwójna bramka, ogrodzenie, adresówka. Lokalizator GPS pomaga psa odnaleźć, ale nie trzyma go w domu i nie zastąpi bariery. Trening idzie po zabezpieczeniu, nie zamiast niego."
     ],
     "en": [
       "You go through every door first. Always, with no exceptions for special occasions.",
       "A gate at the flat's entrance; on the stairwell, the dog leaves before anything else is carried out.",
       "The dog wears a well-fitted collar or harness on a lead held in your hand, with a physical barrier — a gate or a second door — between dog and the door you open.",
-      "If the dog has ever made it onto a road: physical security first — double gate, fencing, ID and GPS. Training comes after security, not instead of it."
+      "If the dog has ever made it onto a road: physical security first — double gate, fencing, ID. A GPS tracker helps you find the dog; it does not keep the dog in and never replaces a barrier. Training comes after security, not instead of it."
     ]
   },
   "work": {

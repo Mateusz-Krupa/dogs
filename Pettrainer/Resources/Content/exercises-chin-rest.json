@@ -1,0 +1,252 @@
+{
+  "id": "chin-rest",
+  "category": "foundation",
+  "sortOrder": 16,
+  "pose": "stand",
+  "requires": [],
+  "gear": [
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "oparcie brody",
+      "description": "Pies sam, na krótko, opiera brodę na Twojej otwartej dłoni. Gest bywa przydatny przy przygotowaniach do pielęgnacji, ale sam w sobie nie jest zgodą na żadną czynność."
+    },
+    "en": {
+      "name": "chin rest",
+      "description": "The dog rests their chin briefly on your open palm of their own accord. It can help prepare for care routines, but by itself it grants consent to nothing."
+    }
+  },
+  "tagline": {
+    "pl": "Kontakt, nie trzymanie",
+    "en": "Contact, not restraint"
+  },
+  "safety": {
+    "pl": "Oparcie brody jest dobrowolne: uniesienie jej, odsunięcie, sztywnienie albo zamarznięcie kończą tę próbę. Nie chwytaj za głowę i nie wykorzystuj podanej brody do oglądania pyska ani do siłowej pielęgnacji; zamarznięcie nie jest sukcesem. Ten gest sam w sobie nie daje zgody na żadną czynność. Nieświeży oddech, ślinienie, ślina z krwią, zmiana jedzenia na miękkie, czerwone lub spuchnięte dziąsła albo pocieranie pyska mogą wskazywać na problem z pyskiem — tu najpierw lekarz weterynarii. Warczenie, kłapnięcie zębami albo historia pogryzienia wymagają certyfikowanego behawiorysty.",
+    "en": "The chin rest is voluntary: lifting the chin, moving away, stiffening or freezing end this attempt. Do not grip the head or use an offered chin to inspect the mouth or force care; freezing is not success. The gesture by itself grants consent to nothing. Bad breath, drooling, blood-stained saliva, a change toward soft food, red or swollen gums or pawing at the mouth can point to a mouth problem — start with your veterinarian. Growling, a teeth-snap or a bite history needs a certified behaviour professional."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "chinRest",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Opuszczając smakołyk, zaprowadź brodę psa na swoją otwartą dłoń.",
+        "setup": [
+          "Cichy pokój",
+          "Jedna otwarta dłoń leży płasko, wnętrzem do góry, tuż pod poziomem brody i zostaje nieruchomo",
+          "Smakołyk w drugiej ręce, trzymany nisko, tuż pod nosem"
+        ],
+        "reps": [
+          "Prowadź smakołyk powoli w dół, w stronę nieruchomej dłoni",
+          "Gdy broda dotknie dłoni, oznacz i nagródź",
+          "Zwolnij ręce prowadzącą, zanim pies zacznie łapać zębami powietrze"
+        ],
+        "note": "Nie unoś dłoni do brody i nie chwytaj głowy. Jeśli pies nie sięga kontaktu, smakołyk może być za wysoko albo dłoń stoi za blisko pyska.",
+        "criterion": "Pies na chwilę opiera brodę o otwartą dłoń."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Lower the treat to guide the dog's chin onto your open palm.",
+        "setup": [
+          "A quiet room",
+          "One open palm lies flat, face up, just below chin level, and stays still",
+          "The treat is in your other hand, held low just under the nose"
+        ],
+        "reps": [
+          "Move the treat slowly downward toward the still palm",
+          "When the chin touches the palm, mark and reward",
+          "Slow the guiding hand before the dog starts snapping at air"
+        ],
+        "note": "Don't lift your hand into the chin or grip the head. If the dog doesn't reach, the treat may be too high or the palm too close to its muzzle.",
+        "criterion": "The dog briefly rests its chin on your open palm."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "chinRest",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Powtórz ten sam ruch pustą ręką prowadzącą, a nagrodę podaj z kieszeni lub z dłoni trzymanej pod brodą.",
+        "setup": [
+          "Nieruchoma dłoń pod brodą leży otwarta, wnętrzem do góry",
+          "Ręka prowadząca jest pusta — bez jedzenia",
+          "Nagroda czeka w kieszeni albo w dłoni trzymanej pod brodą"
+        ],
+        "reps": [
+          "Pustą ręką prowadzącą zatocz ten sam łagodny ruch w dół",
+          "Gdy broda dotknie nieruchomej dłoni, oznacz",
+          "Nagródź z kieszeni albo z dłoni trzymanej pod brodą"
+        ],
+        "note": "Prowadzenie bez jedzenia bywa trudniejsze, niż wygląda. Jeśli pies tylko obwąchuje rękę, wróć na chwilę do kroku 1 — nie dociskaj mu głowy.",
+        "criterion": "Pies opiera brodę na nieruchomej dłoni, gdy pusta ręka prowadząca wykonuje ten sam ruch."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Repeat the same movement with an empty guiding hand and pay from a pocket or the supporting palm.",
+        "setup": [
+          "The support palm lies open and still below the chin",
+          "The guiding hand is empty — no food in it",
+          "The reward waits in a pocket or in the supporting palm"
+        ],
+        "reps": [
+          "Trace the same gentle downward movement with the empty guiding hand",
+          "When the chin touches the still palm, mark",
+          "Reward from your pocket or the supporting palm"
+        ],
+        "note": "Guiding without food can be harder than it looks. If the dog only sniffs the hand, return briefly to step 1 — don't push its head down.",
+        "criterion": "The dog rests its chin on the still palm while the empty guiding hand makes the same movement."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "chinRest",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Podaj otwartą dłoń nieruchomo i poczekaj na własny ruch psa.",
+        "setup": [
+          "Pies stoi lub siedzi swobodnie",
+          "Dłoń otwarta i nieruchoma, tuż pod brodą",
+          "Drugą ręką nie wykonuj żadnego ruchu"
+        ],
+        "reps": [
+          "Podaj nieruchomą dłoń",
+          "Poczekaj, aż pies sam opuści brodę",
+          "Oznacz kontakt i nagródź z kieszeni lub drugiej ręki"
+        ],
+        "note": "Tu kończy się prowadzenie. Jeśli pies podnosi brodę przed oznaczeniem, dłoń była najpewniej podana za wysoko albo za blisko pyska.",
+        "criterion": "Pies kładzie brodę na nieruchomo podanej dłoni."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Present the open palm without moving and wait for the dog's own response.",
+        "setup": [
+          "The dog stands or sits freely",
+          "Your palm is open and still, just below its chin",
+          "Your other hand makes no movement"
+        ],
+        "reps": [
+          "Present the still palm",
+          "Wait for the dog to lower its chin",
+          "Mark the contact and reward from a pocket or your other hand"
+        ],
+        "note": "This is where guidance ends. If the chin lifts before the mark, the palm was most likely too high or too close to the muzzle.",
+        "criterion": "The dog places its chin on the still presented palm."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "chinRest",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Pozwól psu zatrzymać brodę na dłoni przez jedną sekundę — bez głaskania i dotykania pyska.",
+        "setup": [
+          "Pies pewnie opiera brodę na sam widok dłoni",
+          "Twoja druga ręka pozostaje z dala od pyska",
+          "Stój swobodnie, bez pochylania się nad psem"
+        ],
+        "reps": [
+          "Podaj nieruchomą dłoń i poczekaj, aż pies sam na niej położy brodę",
+          "Gdy broda dotknie dłoni, policz w głowie do jednego",
+          "Oznacz kontakt i zabierz dłoń przed nagrodą"
+        ],
+        "note": "Zabranie dłoni jest częścią ćwiczenia. Nie wykorzystuj tej sekundy na obejrzenie zębów ani na przesunięcie głowy — to osobna praca.",
+        "criterion": "Pies trzyma brodę na dłoni przez jedną sekundę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Let the dog keep its chin on your palm for one second — without stroking or touching the mouth.",
+        "setup": [
+          "The dog places its chin confidently when the palm appears",
+          "Your other hand stays away from the muzzle",
+          "You stand loosely, not leaning over the dog"
+        ],
+        "reps": [
+          "Present the still palm and wait for the dog to rest its chin on it",
+          "Once the chin makes contact, count one in your head",
+          "Mark the contact and remove your hand before the reward"
+        ],
+        "note": "Removing the hand is part of the exercise. Don't use this second to inspect teeth or move the head — that is separate work.",
+        "criterion": "The dog keeps its chin on your palm for one second."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "chinRest",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «broda», odczekaj chwilę i podaj dłoń.",
+        "setup": [
+          "Cichy pokój",
+          "Nieruchoma dłoń znajduje się w zasięgu psa",
+          "Nagroda przygotowana z dala od prowadzącej ręki"
+        ],
+        "reps": [
+          "Powiedz «broda» — raz",
+          "Odczekaj sekundę",
+          "Podaj nieruchomą dłoń, a gdy pies sam położy na niej brodę, nagródź jedną sekundę kontaktu"
+        ],
+        "note": "Hasło ma wyprzedzać gest. Brak odpowiedzi nie jest nieposłuszeństwem: w kolejnej próbie podaj dłoń szybciej albo wróć do kroku 4.",
+        "criterion": "Hasło «broda» plus podanie dłoni dają jedną sekundę kontaktu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"chin\", wait briefly, then present your palm.",
+        "setup": [
+          "A quiet room",
+          "The still palm is within the dog's reach",
+          "The reward is ready away from the presenting hand"
+        ],
+        "reps": [
+          "Say \"chin\" — once",
+          "Wait one second",
+          "Present the still palm, and when the dog rests its chin on it, reward one second of contact"
+        ],
+        "note": "The cue should precede the gesture. No answer is not disobedience: on the next attempt present the palm sooner, or return to step 4.",
+        "criterion": "The cue \"chin\" plus the palm presentation produces one second of contact."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "chinRest",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Wydłuż kontakt po haśle do dwóch sekund.",
+        "setup": [
+          "Jednosekundowa odpowiedź jest powtarzalna",
+          "Dłoń podajesz spokojnie i nieruchomo",
+          "Druga ręka nie zbliża się do pyska"
+        ],
+        "reps": [
+          "Powiedz «broda»",
+          "Podaj nieruchomą dłoń i poczekaj, aż pies sam na niej położy brodę",
+          "Gdy broda dotknie dłoni, policz do dwóch, oznacz i zabierz dłoń przed nagrodą"
+        ],
+        "note": "Nie wprowadzaj jeszcze mycia zębów ani badania pyska. Ten gest uczy wyłącznie oparcia brody i nie jest zgodą na nic więcej.",
+        "criterion": "Hasło «broda» plus podanie dłoni dają dwie sekundy kontaktu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Extend the cued contact to two seconds.",
+        "setup": [
+          "The one-second answer repeats reliably",
+          "You present the palm calmly and without movement",
+          "Your other hand stays away from the muzzle"
+        ],
+        "reps": [
+          "Say \"chin\"",
+          "Present the still palm and wait for the dog to rest its chin on it",
+          "Once the chin makes contact, count two, mark and remove your hand before the reward"
+        ],
+        "note": "Don't introduce tooth brushing or a mouth exam yet. This gesture teaches only resting the chin and grants consent to nothing else.",
+        "criterion": "The cue \"chin\" plus the palm presentation produces two seconds of contact."
+      }
+    }
+  ]
+}

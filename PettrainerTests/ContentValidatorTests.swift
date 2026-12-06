@@ -82,6 +82,56 @@ final class ContentValidatorTests: XCTestCase {
         }
     }
 
+
+    // MARK: optional exercise-owned safety (accepted absent, never half-written)
+
+    private func entryWith(_ tail: String) throws -> JSONValue {
+        try json("""
+        {"id":"x","category":"foundation","sortOrder":1,"requires":[],
+         "pose":"sit","gear":["treats"],
+         "names":{"pl":{"name":"x","description":"d"},"en":{"name":"x","description":"d"}},
+         "tagline":{"pl":"t","en":"t"},
+         "steps":[{"ordinal":1,"pl":{"instruction":"i","criterion":"c"},
+                   "en":{"instruction":"i","criterion":"c"}}]\(tail)}
+        """)
+    }
+
+    func testEntryWithoutSafetyStillParses() throws {
+        // The compatibility rule: exercises written before the field are untouched.
+        let entry = try ExerciseValidator.parseCatalogueEntry(
+            entryWith(""), source: "exercises/x.json")
+        XCTAssertNil(entry.safety)
+    }
+
+    func testCompleteSafetyPairParses() throws {
+        let entry = try ExerciseValidator.parseCatalogueEntry(
+            entryWith(#","safety":{"pl":"Uwaga","en":"Watch out"}"#), source: "exercises/x.json")
+        XCTAssertEqual(entry.safety?.pl, "Uwaga")
+        XCTAssertEqual(entry.safety?.en, "Watch out")
+    }
+
+    func testMalformedSafetyFailsRatherThanDroppingTheWarning() {
+        // Ordinary escaped strings: a `#"…"#` raw literal ends at the first
+        // `"#` pair, which is how a missing closing quote once produced a JSON
+        // parse error instead of the validator error under test.
+        let cases: [(String, String)] = [
+            // An explicit null is a half-edit, not an absence.
+            (",\"safety\":null", "safety must be an object"),
+            (",\"safety\":\"tekst\"", "safety must be an object"),
+            (",\"safety\":{\"pl\":\"jest\",\"en\":\"\"}", "safety.en must be a non-empty string"),
+            (",\"safety\":{\"pl\":\"  \",\"en\":\"text\"}", "safety.pl must be a non-empty string"),
+            (",\"safety\":{\"pl\":\"jest\"}", "safety.en must be a string"),
+            (",\"safety\":{\"en\":\"text\"}", "safety.pl must be a string"),
+            (",\"safety\":{\"pl\":1,\"en\":\"text\"}", "safety.pl must be a string"),
+        ]
+        for (tail, expected) in cases {
+            XCTAssertThrowsError(try ExerciseValidator.parseCatalogueEntry(
+                entryWith(tail), source: "exercises/x.json"), tail) { error in
+                XCTAssertEqual("\(error)", "exercises/x.json: \(expected)", tail)
+            }
+        }
+    }
+
     // MARK: environments
 
     private let rung = """
@@ -219,8 +269,7 @@ final class ContentValidatorTests: XCTestCase {
         }
     }
 
-    func testPracticesProblemsNameBothSidesOfABrokenLink() throws {
-        func makeIssue(id: String, practices: [String]) throws -> BehaviourIssue {
+    func testPracticesProblemsNameBothSidesOfABrokenLink() throws {        func makeIssue(id: String, practices: [String]) throws -> BehaviourIssue {
             let practicesJSON = practices.map { "\"\($0)\"" }.joined(separator: ",")
             let card = """
             {"id":"\(id)","sortOrder":1,

@@ -6,18 +6,103 @@ import SwiftUI
 /// (the dock lives in `SetDockView.swift`).
 struct SetView: View {
     @EnvironmentObject private var model: AppModel
+    /// Root-stack pop injected by `RootView`. A committed abandonment has to
+    /// land on the catalogue even when the exercise was pushed from a care,
+    /// guide or problem screen, which `dismiss()` cannot promise.
+    @Environment(\.popToRoot) private var popToRoot
     let exerciseId: String
-    @State private var session: SetModel?
+    @State private var stage: Stage = .loading
+
+    /// The three load states the recovery contract names. A failed load is
+    /// never a blank screen with no way out (audit 3): it carries the localized
+    /// retry and back actions, and its error payload is for developers only.
+    enum Stage {
+        case loading
+        case ready(SetModel)
+        case failed(SessionLoadFailure)
+    }
+
+    /// Developer-facing reason for a failed load; the UI shows localized copy.
+    struct SessionLoadFailure: Equatable {
+        var detail: String
+    }
 
     var body: some View {
         Group {
-            if let session {
-                SetContentView(session: session)
-            } else {
-                Color.clear
-                    .task { session = model.makeSessionModel(exerciseId: exerciseId) }
+            switch stage {
+            case .loading:
+                LoadingState()
+                    .task { load() }
+            case .ready(let session):
+                SetContentView(session: session) { popToRoot() }
+            case .failed:
+                LoadFailedState(onRetry: load)
             }
         }
+        .background(Theme.ground)
+    }
+
+    /// Runs the normal factory: an existing partial or choice-pending set is
+    /// resumed, never reset. Retrying after a failure is the same call, so a
+    /// successful retry cannot duplicate a session or apply a choice twice.
+    private func load() {
+        do {
+            stage = .ready(try model.makeSessionModel(exerciseId: exerciseId))
+        } catch {
+            stage = .failed(SessionLoadFailure(detail: String(describing: error)))
+        }
+    }
+}
+
+/// The load-failure screen. No training controls exist here, so a failed read
+/// can never be answered with a rep that belongs to an unknown position.
+private struct LoadFailedState: View {
+    @Environment(\.dismiss) private var dismiss
+    let onRetry: () -> Void
+
+    var body: some View {
+        VStack(spacing: 14) {
+            Spacer()
+            Text("session.loadFailed")
+                .font(.system(size: 17, weight: .semibold))
+                .multilineTextAlignment(.center)
+                .foregroundStyle(Theme.ink)
+                .padding(.horizontal, 30)
+                .accessibilityIdentifier("session-load-error")
+            Button(action: onRetry) {
+                Text("common.retry")
+                    .font(.system(size: 16, weight: .bold))
+                    .foregroundStyle(.white)
+                    .padding(.horizontal, 28)
+                    .padding(.vertical, 12)
+                    .background(Theme.green)
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
+            }
+            .accessibilityIdentifier("session-load-retry")
+            Button(action: { dismiss() }) {
+                Text("common.back")
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(Theme.muted)
+                    .frame(minHeight: 44)
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("session-load-back")
+            Spacer()
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Theme.ground)
+    }
+}
+
+private struct LoadingState: View {
+    var body: some View {
+        VStack(spacing: 12) {
+            Spacer()
+            ProgressView()
+                .accessibilityLabel(Text("session.loading"))
+            Spacer()
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Theme.ground)
     }
 }
@@ -26,6 +111,8 @@ struct SetView: View {
 /// whole screen when the repository commits.
 private struct SetContentView: View {
     @ObservedObject var session: SetModel
+    /// Called after an abandonment transaction committed.
+    let onAbandoned: () -> Void
 
     private var copy: StepCopy { ContentLocale.stepCopy(session.currentStep) }
 
@@ -38,7 +125,21 @@ private struct SetContentView: View {
                     if let placeChange = session.placeChange {
                         placeNote(placeChange)
                     }
+                    // Safety first: the exercise-owned warning from content JSON
+                    // and the shared scope line sit above the instruction on
+                    // every step, including a set resumed at any position.
+                    if let safety = session.entry.safety {
+                        ExerciseSafetyCard(text: ContentLocale.value(safety))
+                    }
+                    SafetyNotice()
                     card
+                    // Test-only seam (task 6.3): an accessibility pass is worthless
+                    // unless it can show the content size it asked for is the one the
+                    // process resolved. The probe is invisible to an owner: it exists
+                    // only when the launcher explicitly asks for it.
+                    if ProcessInfo.processInfo.environment["PETTRAINER_TEST_CONTENT_SIZE"] == "1" {
+                        ContentSizeProbeView()
+                    }
                     if let setup = copy.setup, !setup.isEmpty {
                         bullets(listLabel("session.setup"), setup, numbered: false)
                     }
@@ -56,7 +157,7 @@ private struct SetContentView: View {
                 .padding(.top, 8)
                 .padding(.bottom, 24)
             }
-            SetDockView(session: session)
+            SetDockView(session: session, onAbandoned: onAbandoned)
                 .background(Theme.ground)
                 .overlay(alignment: .top) { Divider() }
         }

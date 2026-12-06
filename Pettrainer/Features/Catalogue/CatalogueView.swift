@@ -33,6 +33,16 @@ struct CatalogueView: View {
         }
         .background(Theme.ground)
         .toolbar {
+            // About sits next to the menu, never inside it: the globe menu is
+            // the language switch and nothing else (owner decision).
+            ToolbarItem(placement: .primaryAction) {
+                NavigationLink(value: Route.about) {
+                    Image(systemName: "info.circle")
+                        .foregroundStyle(Theme.green)
+                }
+                .accessibilityLabel(Text("about.title"))
+                .accessibilityIdentifier("about-link")
+            }
             ToolbarItem(placement: .primaryAction) {
                 Menu {
                     Picker(selection: $model.language) {

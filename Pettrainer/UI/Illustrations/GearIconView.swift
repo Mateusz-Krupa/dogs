@@ -68,6 +68,17 @@ struct GearIconView: View {
             stroked("M 20 6 L 8 20")
             outlined(22, 24, 4)
             outlined(7, 24, 4)
+        case .flatTarget: // a low, wide board lying on the ground: nothing to climb
+            stroked("M 5 19 L 27 19 L 25 24 L 7 24 Z")
+            stroked("M 3 27 L 29 27", opacity: 0.5)
+            stroked("M 12 19 L 12 24", opacity: 0.5)
+            stroked("M 20 19 L 20 24", opacity: 0.5)
+        case .basketMuzzle: // an open cage with a strap each side: panting stays possible
+            stroked("M 8 9 L 24 9 L 21 24 L 11 24 Z")
+            stroked("M 13 9 L 12.5 24", opacity: 0.6)
+            stroked("M 19 9 L 18.5 24", opacity: 0.6)
+            stroked("M 8 12 Q 3 13 4 18")
+            stroked("M 24 12 Q 29 13 28 18")
         case .bowl:
             stroked("M 5 14 L 27 14 L 23 25 L 9 25 Z")
             stroked("M 5 14 Q 16 10 27 14")

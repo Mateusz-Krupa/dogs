@@ -1,0 +1,179 @@
+{
+  "id": "paw-target",
+  "category": "advanced",
+  "sortOrder": 20,
+  "pose": "stand",
+  "requires": [],
+  "gear": [
+    "treats",
+    "flat-target"
+  ],
+  "names": {
+    "pl": {
+      "name": "dotknij celu łapą",
+      "description": "Pies sam, bez podpowiedzi, przenosi przednią łapę na duży, płaski i niemożliwy do pośliźnięcia cel leżący na podłodze. Ćwiczenie kończy się na jednym kroku dystansu — bez unoszenia łapy i bez stanie na podwyższeniu."
+    },
+    "en": {
+      "name": "paw target",
+      "description": "The dog moves a front paw onto a large, flat, non-slip target lying on the floor, offered without help. The ladder stops at one step of distance — no lifted limb and no standing on an elevated platform."
+    }
+  },
+  "tagline": {
+    "pl": "Łapa sama trafia na cel",
+    "en": "A paw, offered by itself"
+  },
+  "safety": {
+    "pl": "Cel leży płasko na podłodze: duży, stabilny i niepoślizgliwy, bez żadnego podwyższenia. Nie podnoś psu łapy, nie wsuwaj celu pod nią i nie przytrzymuj kończyny. Przy kulawiznie, bólu łapy albo nagłej niechęci do obciążania kończyny przerwij i skonsultuj lekarza weterynarii. Oznaki niezrozumienia — siadanie, kładzenie się, cofanie — oznaczają, że etap jest dziś za trudny, a nie że pies odmawia. Odsunięcie się, siadanie, kładzenie albo cofanie kończą tę próbę — bez naciskania.",
+    "en": "The target lies flat on the floor: large, stable and non-slip, with no elevation at all. Do not lift the dog's paw, slide the target under it, or hold the leg. For lameness, foot pain or a sudden reluctance to load a leg, stop and consult your veterinarian. Signs that the dog doesn't understand — sitting, lying down, stepping back — mean the step is too hard today, not that the dog is refusing. Moving away, sitting, lying down or stepping back all end this attempt — no pressure."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "pawTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Trzymaj cel nieruchomo na podłodze, ze smakołykiem tuż za nim, i czekaj bez wskazywania.",
+        "setup": [
+          "Duży, płaski, stabilny i niepoślizgliwy cel leżący na podłodze",
+          "Smakołyk schowany tuż za celem, niewidoczny dla psa",
+          "Małe smakołyki, które pies szybko zjada"
+        ],
+        "reps": [
+          "Patrz na cel i czekaj bez ruchu ręką",
+          "Oznacz najmniejszy ruch przedniej łapy w stronę celu oraz kontakt z celem",
+          "Podaj smakołyk na sam cel, aby pies patrzył na niego, a nie na Twoją rękę"
+        ],
+        "note": "Na początku nagradzaj nawet ruch łapy w stronę celu, bez dotknięcia. Nie podnoś łapy, nie wsuwaj celu pod nią i nie pukaj w niego. Dowolna przednia łapa jest dobra.",
+        "criterion": "Pies sam dotyka łapą celu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Hold the target still on the floor, with a treat just behind it, and wait without pointing.",
+        "setup": [
+          "A large, flat, stable and non-slip target lying on the floor",
+          "The treat held just behind the target, out of the dog's view",
+          "Small treats the dog can eat quickly"
+        ],
+        "reps": [
+          "Look at the target and wait without moving your hand",
+          "Mark the smallest movement of a front paw toward the target, and any contact with it",
+          "Deliver the treat onto the target itself, so the dog watches the target rather than your hand"
+        ],
+        "note": "At first, reward even a foot movement toward the target without contact. Don't lift the paw, slide the target under it, or knock on it. Either front paw is fine.",
+        "criterion": "The dog touches the target with a paw by itself."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "pawTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przenieś cel w inne miejsce i czekaj, aż pies sam do niego sięgnie.",
+        "setup": [
+          "Cel leży płasko na podłodze, bezpośrednio na niej",
+          "Ręka z nagrodą spokojnie opuszczona w dół",
+          "Nagroda podawana na sam cel"
+        ],
+        "reps": [
+          "Postaw ten sam cel kilka kroków dalej lub z boku",
+          "Nie wskazuj, nie potrząsaj nim i nie wsuwaj pod łapę",
+          "Oznacz sięgnięcie łapą i podaj nagrodę na cel"
+        ],
+        "note": "Jeśli pies obwąchuje, ale nie sięga, poczekaj dłużej i nagradzaj mniejszy krok — ruch łapy w jego stronę. Nie zmniejszaj powierzchni celu i nie zmieniaj go na wyżej podniesiony przedmiot.",
+        "criterion": "Pies dotyka łapą celu przeniesionego w inne miejsce."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Move the target to a different spot and wait for the dog to reach it by itself.",
+        "setup": [
+          "The target lies flat on the floor, directly on it",
+          "The hand with the reward rests calmly downward",
+          "The reward is delivered onto the target"
+        ],
+        "reps": [
+          "Place the same target a little to one side or a few steps away",
+          "Don't point at it, shake it, or slide it under the paw",
+          "Mark the reach with a paw and put the reward on the target"
+        ],
+        "note": "If the dog sniffs but doesn't reach, wait longer and reward a smaller step — a foot moving toward it. Don't make the target smaller and don't swap in anything raised off the floor.",
+        "criterion": "The dog touches the target with a paw after it has been moved."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "pawTargetPointed",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Dodaj wskazanie i hasło «łapa».",
+        "setup": [
+          "Kilka prób ze spokojnym czekaniem",
+          "Najpierw wskazujący palec na cel, potem oznaczenie",
+          "Nagroda podawana na sam cel"
+        ],
+        "reps": [
+          "Wskaż cel",
+          "Powiedz «łapa» — raz",
+          "Oznacz kontakt łapy z celem i podaj nagrodę na cel"
+        ],
+        "note": "Hasło dochodzi dopiero teraz, gdy pies sam oferuje zachowanie. Wskazanie pozostaje częścią tego ćwiczenia.",
+        "criterion": "Wskazanie plus hasło «łapa» dają jedno dotknięcie celu łapą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Add the point and the cue \"paw\".",
+        "setup": [
+          "Several trials with the calm wait",
+          "Point at the target first, then mark the contact",
+          "The reward delivered onto the target"
+        ],
+        "reps": [
+          "Point at the target",
+          "Say \"paw\" — once",
+          "Mark the paw touching the target and put the reward on the target"
+        ],
+        "note": "The cue arrives only now that the dog offers the behaviour. The point stays part of this exercise.",
+        "criterion": "The point plus the cue \"paw\" produces one paw contact."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "pawTargetPointed",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Ten sam gest, tylko mniejszy — pies stoi krok od celu.",
+        "setup": [
+          "Kilka pewnych prób ze wskazaniem na sam cel",
+          "Pies stoi krok od celu",
+          "Nagroda podawana na cel"
+        ],
+        "reps": [
+          "Powiedz «łapa» i wskaż mniejszym gestem",
+          "Poczekaj bez dotykania psa i bez trzymania celu",
+          "Oznacz kontakt łapy z celem i podaj nagrodę na cel"
+        ],
+        "note": "Wskazanie zostaje w kryterium na stałe. Jeśli pies siada, cofa się lub kładzie, następnym razem skróć dystans; nie jest to odmowa współpracy.",
+        "criterion": "Hasło «łapa» plus mniejszy gest dają jedno dotknięcie celu z kroku."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The same gesture, smaller — the dog stands a step from the target.",
+        "setup": [
+          "Several reliable trials with the point at the target",
+          "The dog stands one step from the target",
+          "The reward is delivered onto the target"
+        ],
+        "reps": [
+          "Say \"paw\" and point with a smaller gesture",
+          "Wait without touching the dog or holding the target",
+          "Mark the paw touching the target and put the reward on the target"
+        ],
+        "note": "The point stays in the criterion permanently. If the dog sits, steps back or lies down, shorten the distance next time; that is not refusing to cooperate.",
+        "criterion": "The cue \"paw\" plus a smaller gesture produces one paw touch from one step away."
+      }
+    }
+  ]
+}

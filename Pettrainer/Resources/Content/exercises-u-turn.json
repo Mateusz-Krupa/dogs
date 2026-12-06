@@ -1,0 +1,134 @@
+{
+  "id": "u-turn",
+  "category": "foundation",
+  "sortOrder": 13,
+  "pose": "come",
+  "requires": [],
+  "gear": ["treats", "lead"],
+  "names": {
+    "pl": {
+      "name": "zawróć ze mną",
+      "description": "Wspólny zwrot: mówisz hasło, obracasz się i odchodzisz w drugą stronę, a pies zawraca razem z Tobą. To sposób, żeby spokojnie zwiększyć dystans do tego, co trudne, bez szarpania smyczy i bez stania z tym twarzą w twarz."
+    },
+    "en": {
+      "name": "turn with me",
+      "description": "A shared turn: you give the cue, turn and walk off the other way, and the dog comes around with you. It is a calm way to make distance from something hard without a lead-yank or standing face to face with it."
+    }
+  },
+  "tagline": {
+    "pl": "Odejść od tego, co trudne",
+    "en": "Leave what is too hard"
+  },
+  "safety": {
+    "pl": "To ćwiczenie służy do odchodzenia od trudnej sytuacji, a nie do przeprowadzania psa obok tego, czego się boi. Smycz zostaje luźna: nie ciągnij psa przez zwrot i nie zawracaj go siłą. Odsunięcie się, zamarznięcie albo wyraźny distress kończą tę próbę — wtedy odejdź w drugą stronę bez ćwiczenia. Tempo dobieraj do psa i podłoża: swobodne, dla szczeniąt oraz starszych i chorych psów wystarczy spokojny krok, nie bieg. Zwrot sam z siebie nie zmienia tego, co pies czuje. Ból albo nagła zmiana zachowania to najpierw lekarz weterynarii. Warczenie, kłapnięcie zębami albo historia pogryzienia oraz eskalująca obrona zasobów to osobna sprawa: wymaga certyfikowanego behawiorysty.",
+    "en": "This exercise is for leaving a hard situation, not for walking a dog past the thing they are afraid of. The lead stays slack: never haul the dog through the turn or force them around. Moving away, freezing or clear distress end this attempt — in that case just leave the other way, without training. Match the pace to the dog and the ground: comfortable, and for puppies and for older or unwell dogs a calm walk is enough, not a run. Turning does not by itself change how the dog feels. Pain or a sudden behaviour change starts with your veterinarian. Growling, a teeth-snap or a bite history, and escalating resource guarding, are a separate matter: they need a certified behaviour professional."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "halfTurn",
+      "pose": "stand",
+      "pl": {
+        "title": "",
+        "instruction": "Przeprowadź dłoń z jedzeniem wokół własnego ciała tak, żeby pies zawrócił o ćwierć obrotu, i nagródź go przy nodze.",
+        "setup": ["Dom albo spokojny, znajomy teren", "Pies na zwykłej smyczy, smycz luźna", "Ty stoisz stabilnie i nie robisz nagłych ruchów"],
+        "reps": ["Zatrzymaj się i stań prosto", "Przesuń dłoń z jedzeniem wokół siebie, pies zostaje po zewnętrznej stronie", "Oznacz zwrot i nagródź przy swojej nodze"],
+        "note": "Jeśli pies siada, mija rękę albo smycz robi się napięta, zmniejsz łuk: poproś o mniej niż przed chwilą.",
+        "criterion": "Pies dobrowolnie zawraca o ćwierć obrotu za dłonią z jedzeniem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Move the food hand around your own body until the dog turns a quarter of the way, then pay them at your side.",
+        "setup": ["Home or a quiet, familiar patch of ground", "The dog on a regular lead, the lead slack", "You standing steadily, no sudden moves"],
+        "reps": ["Stop and stand up straight", "Move the food hand around yourself with the dog on the outside", "Mark the turn and reward at your leg"],
+        "note": "If the dog sits, misses the hand or the lead goes tight, shrink the arc: ask for less than you just did.",
+        "criterion": "The dog turns a quarter of the way on their own, following the food hand."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "halfTurn",
+      "pose": "stand",
+      "pl": {
+        "title": "",
+        "instruction": "Rozszerz ten sam łuk do połowy obrotu i nagradzaj w nowym kierunku.",
+        "setup": ["Dom albo spokojny, znajomy teren", "Pies na luźnej smyczy"],
+        "reps": ["Stań stabilnie i pokaż dłoń z jedzeniem", "Prowadź ją wokół siebie, aż pies zawróci o połowę obrotu", "Oznacz i nagródź przy nodze, w nowym kierunku"],
+        "note": "Nie skręcaj gwałtownie w biodrach i nie przycinaj dłonią powietrza przed nosem psa — to ma być łuk, nie zamach.",
+        "criterion": "Pies zawraca o połowę obrotu i patrzy w nowym kierunku."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Grow the same arc into a half turn and pay in the new direction.",
+        "setup": ["Home or a quiet, familiar patch of ground", "The dog on a slack lead"],
+        "reps": ["Stand steadily and show the food hand", "Lead it around you until the dog comes halfway round", "Mark and reward at your leg in the new direction"],
+        "note": "Don't snap your hips around or chop the hand through the air in front of the muzzle — this is an arc, not a swat.",
+        "criterion": "The dog turns halfway and looks in the new direction."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "halfTurn",
+      "pose": "stand",
+      "pl": {
+        "title": "",
+        "instruction": "Prowadź pustą dłonią, a nagrodę podaj z drugiej ręki.",
+        "setup": ["Spokojne, znajome miejsce", "Ręka z jedzeniem zostaje bez ruchu nisko przy Twoim biodrze"],
+        "reps": ["Wyciągnij pustą dłoń i zatocz nią łuk wokół siebie", "Oznacz połowę obrotu", "Nagródź z drugiej ręki przy nodze"],
+        "note": "Jeśli pies śledzi rękę z jedzeniem, zatrzymaj ją bez ruchu przy biodrze i wróć na chwilę do kroku, w którym prowadziło jedzenie.",
+        "criterion": "Połowa obrotu za pustym gestem, nagroda z drugiej ręki."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Lead with an empty hand and give the reward from the other one.",
+        "setup": ["A quiet, familiar place", "The food hand held dead still, low at your own hip"],
+        "reps": ["Hold out the empty hand and trace the arc around you", "Mark the half turn", "Reward from the other hand at your leg"],
+        "note": "If the dog tracks the food hand instead, keep that hand dead still at your hip and go back briefly to the step where the leading hand held food.",
+        "criterion": "A half turn to an empty gesture, paid from the other hand."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "halfTurn",
+      "pose": "stand",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «zmiana» i pokaż gest zwrotu; nagródź, gdy pies zawróci.",
+        "setup": ["Spokojne, znajome miejsce", "Smycz luźna"],
+        "reps": ["Powiedz «zmiana» — raz", "Zatocz pustą dłonią łuk wokół siebie", "Oznacz zwrot i nagródź przy nodze"],
+        "note": "Hasło pada zawsze przed gestem i tylko raz, żeby pies miał szansę odpowiedzieć najpierw na nie.",
+        "criterion": "Hasło plus gest dają połowę obrotu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"turn\" and show the turn gesture; reward when the dog comes around.",
+        "setup": ["A quiet, familiar place", "The lead slack"],
+        "reps": ["Say \"turn\" — once", "Trace the arc around you with an empty hand", "Mark the turn and reward at your leg"],
+        "note": "The cue always comes before the gesture, and only once, so the dog gets a chance to answer it first.",
+        "criterion": "The cue plus the gesture produce a half turn."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "halfTurn",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «zmiana», obróć się razem z psem, odejdź dwa kroki w nowym kierunku, zatrzymaj się i nagródź przy nodze.",
+        "setup": ["Znajome miejsce z wolną przestrzenią", "Zwykła smycz o stałej długości, bez smyczy automatycznej"],
+        "reps": ["Powiedz «zmiana»", "Obróć się w tę samą stronę i zrób dwa kroki", "Zatrzymaj się, gdy pies jest przy Twojej nodze, oznacz i nagródź"],
+        "note": "Najpierw dużo spokojnych powtórzeń w domu i w ogrodzie. Na spacerze używaj zwrotu, żeby odejść od tego, co trudne, a nie po to, żeby sprawdzić, czy pies zadziała przy czymś strasznym. Jeśli pies nie rusza z miejsca, wróć do pustego gestu.",
+        "criterion": "Hasło i Twoje obrócenie się dają połowę obrotu plus dwa kroki w nowym kierunku z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"turn\", turn with the dog, walk two steps the new way, stop and pay at your side.",
+        "setup": ["A familiar place with room to move", "A regular fixed-length lead, not a retractable one"],
+        "reps": ["Say \"turn\"", "Turn the same way and take two steps", "Stop when the dog is at your leg, mark and reward"],
+        "note": "Do the calm repetitions at home and in the garden first. On a walk the turn is for leaving something hard, not for testing whether the dog performs next to something frightening. If the dog won't move, go back to the empty gesture.",
+        "criterion": "The cue plus your own turn produce a half turn and two steps in the new direction with a slack lead."
+      }
+    }
+  ]
+}

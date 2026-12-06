@@ -64,6 +64,11 @@ enum GearId: String, CaseIterable {
     case dogToothpaste = "dog-toothpaste"
     case dogShampoo = "dog-shampoo"
     case styptic
+    /// The one tool batch two adds: a basket the dog can pant, drink and be
+    /// rewarded through, never a closed mouth.
+    case basketMuzzle = "basket-muzzle"
+    /// The paw ladder’s tool: a large, flat, non-slip surface lying on the floor.
+    case flatTarget = "flat-target"
 }
 
 /// What a step diagram draws (port of `MOTION_IDS` in `schema/checks.ts`).
@@ -88,4 +93,32 @@ enum StepMotion: String, CaseIterable {
     case door // a door, and the gap being opened
     case bowl // a food bowl lowered, lifted back when the dog moves
     case toss // a treat tossed in an arc onto the mat
+    case noseTouch // the muzzle meets a still, open palm: a hand target, not food
+    case halfTurn // the dog rotates around the handler and ends facing the new way
+    case backUpStand // standing with hind feet on a flat floor mat; no travel, no lure
+    case backUp // one or two steps backwards while the hind feet look for that mat
+    // Muzzle ladder: the basket is a permanent object mark, so none of these
+    // four is in a dot set. Only `muzzleApproach` carries food, and only while the
+    // copy still places a treat at the opening.
+    case muzzleTarget // the basket shown or held still; the dog decides about its nose
+    case muzzleApproach // basket at the opening, with a treat dot at its rim
+    case muzzleStrap // fastened basket plus a loose, unfastened strap
+    case muzzleFastened // basket worn, one closed strap loop behind the head
+    case muzzleWalk // fastened basket; the handler steps back and the dog follows
+    case chinRest // open support palm under the chin, with a guiding hand above it
+    // Trick ladder. Left and right are the dog’s own sides, and the partial arcs are
+    // separate ids: a rung that scores a fragment must not draw a closed circle.
+    case spinLeftPartial // an open arc to the dog’s left, deliberately not a full circle
+    case spinRightPartial // the same open arc to the dog’s right
+    case spinLeft // one closed circle to the dog’s left
+    case spinRight // one closed circle to the dog’s right
+    case weavePass // one straight passage between two planted legs
+    case weaveAround // through the middle and out around one leg, back to the middle
+    case weaveEight // the whole figure of eight around both planted legs
+    case boxApproach // the open box alone: the dog goes there with nothing in its mouth
+    case toyHold // a toy held in the mouth, never taken from it
+    case toyToBox // toy, low open box, and the short route between them
+    case toyToBoxPoint // the same route with the owner’s pointing hand still there
+    case pawTarget // a paw meeting a flat target on the floor: no lure, no platform
+    case pawTargetPointed // that target plus the pointing hand the criterion keeps
 }

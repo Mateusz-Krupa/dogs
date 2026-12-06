@@ -60,6 +60,18 @@ final class AppModel: ObservableObject {
             fatalError("pettrainer content failed to load: \(error)")
         }
         openStorage()
+        #if DEBUG
+        // UI tests run out of process, so a recovery screen is armed through the
+        // launch environment (the same channel as `PETTRAINER_DB_NAME`) and never
+        // through stored state. One fault per launch keeps it one-shot, and
+        // `SessionFaultLaunch` accepts it only for an explicitly isolated
+        // `uitest-*.sqlite` file, so a stray `PETTRAINER_FAULT` can never inject
+        // against the owner's own progress database (final review F-2).
+        if let fault = SessionFaultLaunch.fault(databaseURLOverride: testDatabaseURL,
+                                                environment: ProcessInfo.processInfo.environment) {
+            armedSessionFaults.insert(fault)
+        }
+        #endif
     }
 
     /// The locale the whole SwiftUI tree should render in (nil = the
@@ -100,6 +112,29 @@ final class AppModel: ObservableObject {
         openStorage()
     }
 
+    // MARK: Test seams
+
+    #if DEBUG
+    /// One-shot storage faults for the session recovery branches (audits 2–3,
+    /// reviewer R-1). Unit tests arm them here; UI tests arm one through the
+    /// `PETTRAINER_FAULT` launch environment. The app itself never arms
+    /// anything, and a Release build contains no fault path at all.
+    private var armedSessionFaults: Set<SessionFault> = []
+
+    /// Test seam: makes the next occurrence of `fault` fail once.
+    func armSessionFaultForTests(_ fault: SessionFault) {
+        armedSessionFaults.insert(fault)
+    }
+
+    /// Throws `InjectedSessionFault` and forgets the fault, so the owner's
+    /// explicit retry afterwards reaches the real repository.
+    func fireSessionFaultIfArmed(_ fault: SessionFault) throws {
+        guard armedSessionFaults.contains(fault) else { return }
+        armedSessionFaults.remove(fault)
+        throw InjectedSessionFault(fault: fault)
+    }
+    #endif
+
     private func openStorage() {
         do {
             let db = try AppDatabase.open(url: testDatabaseURL ?? AppDatabase.defaultURL(),
@@ -123,6 +158,7 @@ final class AppModel: ObservableObject {
         }
     }
 
+
     func reload() throws {
         guard let progress, let nosework, let care else { return }
         positions = try progress.allPositions(dogId: dogId)
@@ -143,16 +179,27 @@ final class AppModel: ObservableObject {
 
     // MARK: Session flows
 
-    func makeSessionModel(exerciseId: String) -> SetModel? {
-        guard let progress, let sessions,
-              let entry = content.exercise(id: exerciseId) else { return nil }
-        let position = (try? progress.position(dogId: dogId, exerciseId: exerciseId,
-                                               startingEnvironmentId: startingEnvironmentId))
-            ?? Position(stepOrdinal: 1, environmentId: startingEnvironmentId)
+    /// Opens the set screen's model. Every failure is thrown, never swallowed:
+    /// a blank exercise screen with no way back is audit 3. In particular a
+    /// failed persisted-position read propagates *before* `resumableSet` is
+    /// reached (reviewer R-1) — substituting step 1 or the starting environment
+    /// after a failed read would display instructions for a position the owner
+    /// does not hold, or seed a set in that fabricated context. Initialising a
+    /// never-opened exercise stays inside `ProgressRepository.position`, where
+    /// the lazy seed is the legitimate policy.
+    func makeSessionModel(exerciseId: String) throws -> SetModel {
+        guard let progress, let sessions else { throw SessionFactoryError.storageUnavailable }
+        guard let entry = content.exercise(id: exerciseId) else {
+            throw SessionFactoryError.exerciseUnavailable(exerciseId)
+        }
+        #if DEBUG
+        try fireSessionFaultIfArmed(.positionRead)
+        #endif
+        let position = try progress.position(dogId: dogId, exerciseId: exerciseId,
+                                             startingEnvironmentId: startingEnvironmentId)
         let stepId = ContentSeeder.stepId(exerciseId: exerciseId, ordinal: position.stepOrdinal)
-        guard let stored = try? sessions.resumableSet(
-            dogId: dogId, exerciseId: exerciseId,
-            environmentId: position.environmentId, stepId: stepId) else { return nil }
+        let stored = try sessions.resumableSet(dogId: dogId, exerciseId: exerciseId,
+                                               environmentId: position.environmentId, stepId: stepId)
         return SetModel(entry: entry, position: position, stored: stored,
                         dogId: dogId, model: self, progress: progress, sessions: sessions)
     }
@@ -196,7 +243,11 @@ final class AppModel: ObservableObject {
         return true
     }
 
-    func recordChoiceApplied() {
-        try? reload()
+    /// Republishes the catalogue after a committed owner choice. A failed
+    /// re-read throws instead of vanishing: the choice itself is already
+    /// durable, so the set screen turns this into a visible reload-recovery
+    /// state rather than replaying the choice (audit 3, task 3.4).
+    func recordChoiceApplied() throws {
+        try reload()
     }
 }

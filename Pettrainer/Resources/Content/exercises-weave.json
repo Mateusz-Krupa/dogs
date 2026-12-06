@@ -1,0 +1,252 @@
+{
+  "id": "weave",
+  "category": "advanced",
+  "sortOrder": 18,
+  "pose": "stand",
+  "requires": [],
+  "gear": [
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "slalom między nogami",
+      "description": "Pies obchodzi Cię ósemką wokół dwóch nieruchomych nóg. Stopy zostają w miejscu, nogi są szeroko rozstawione, a całą figurę prowadzisz ręką — nigdy nie obracasz psa."
+    },
+    "en": {
+      "name": "leg weave",
+      "description": "The dog weaves a figure of eight around your two stationary legs. Your feet stay planted, your legs stay wide, and the shape is led by your hand — never by twisting the dog."
+    }
+  },
+  "tagline": {
+    "pl": "Ósemka wokół nieruchomych nóg",
+    "en": "A figure eight, feet planted"
+  },
+  "safety": {
+    "pl": "Stopy stoją w miejscu, nogi rozstawione szerzej niż barki psa, a podłoga jest niepoślizgliwa. Zanim zaczniesz, upewnij się, że pies nie ma bólu stawów ani problemu zdrowotnego, które taki skręt mógłby pogorszyć — Battersea wprost radzi wtedy wybrać inny trik. Jeśli pies nie mieści się swobodnie między nogami, wybierz inny trik. Nie zakładaj nogi na psa, nie zgniataj go i nie obracaj siłą. Zgubiona trasa albo wahanie bez innych objawów kończą tę próbę: zatrzymaj się i następnym razem rozstaw nogi szerzej. Potknięcie, sztywnienie albo niechęć do ruchu kończą tę próbę: przerwij ćwiczenie i porozmawiaj z lekarzem weterynarii przed powrotem do niego.",
+    "en": "Your feet stay planted, your legs wider than the dog's shoulders, and the floor is not slippery. Before you start, make sure the dog has no joint pain or medical problem that this twisting movement could worsen — Battersea says plainly to pick another trick in that case. If the dog cannot fit comfortably between your legs, choose another trick. Never hook a leg over the dog, lean on it, or turn it by force. A lost route or a hesitation, with no other signs, ends this attempt: stop and widen your stance next time. Stumbling, stiffness or reluctance to move end this attempt: stop the exercise and talk with your veterinarian before returning to it."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "weavePass",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Nogi szeroko rozstawione i nieruchome, pies przechodzi raz między nimi.",
+        "setup": [
+          "Niepoślizgliwa podłoga",
+          "Stopy w miejscu, nogi rozstawione szerzej, niż jest szeroki pies",
+          "Nagroda w każdej dłoni"
+        ],
+        "reps": [
+          "Stań przodem do psa",
+          "Przełóż dłoń ze smakołykiem za jedną nogę i prowadź psa przez prześwit",
+          "Oznacz i nagródź, gdy pies swobodnie wyjdzie za Tobą"
+        ],
+        "note": "Pierwsze przejście bywa niezdarne. Nie prostuj nóg i nie łap psa nogą. Trzymaj stopy cały czas w miejscu — to pies chodzi, nie Ty.",
+        "criterion": "Pies raz przechodzi między Twoimi nieruchomymi nogami."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Legs wide and planted; the dog makes one comfortable passage between them.",
+        "setup": [
+          "A non-slip floor",
+          "Feet planted, legs wider than the dog is broad",
+          "A treat in each hand"
+        ],
+        "reps": [
+          "Stand facing the dog",
+          "Bring the treat hand behind one leg and guide the dog through the gap",
+          "Mark and reward when the dog emerges comfortably behind you"
+        ],
+        "note": "The first passage is often clumsy. Don't straighten your legs or catch the dog with one. Keep both feet in place the whole time — the dog moves, not you.",
+        "criterion": "The dog passes once between your stationary legs."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "weaveAround",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Teraz wyprowadź psa na zewnątrz jednej nogi i wróć z nim na środek.",
+        "setup": [
+          "Ta sama szeroka postawa",
+          "Nagroda w drugiej dłoni czeka przy nodze",
+          "Pies swobodnie stoi z przodu"
+        ],
+        "reps": [
+          "Prowadź psa między nogami",
+          "Wyprowadź go dookoła tej samej nogi na zewnątrz",
+          "Wróć z psem na pozycję środkową i nagródź"
+        ],
+        "note": "Pół ósemki, nie pełna figura. Jeśli pies gubi trasę, powtórz poprzedni krok i nagradzaj częściej.",
+        "criterion": "Pies obchodzi jedną nogę i wraca przed Ciebie."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Bring the dog through, then out around one leg and back to the middle.",
+        "setup": [
+          "The same wide stance",
+          "The reward in the other hand waits at the leg",
+          "The dog stands freely in front of you"
+        ],
+        "reps": [
+          "Lure the dog between your legs",
+          "Lead it around the outside of that same leg",
+          "Return the dog to the middle position and reward"
+        ],
+        "note": "Half a figure, not the whole shape. If the dog loses the route, repeat the previous rung and reward more often.",
+        "criterion": "The dog circles one leg and returns to the front."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "weaveAround",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Powtórz tę samą trasę przy drugiej nodze.",
+        "setup": [
+          "Nogi wciąż szeroko i nieruchomo",
+          "Nagroda w drugiej dłoni",
+          "Start jak w kroku 2"
+        ],
+        "reps": [
+          "Prowadź psa między nogami",
+          "Wyprowadź go dookoła drugiej nogi",
+          "Wróć na środek i nagródź"
+        ],
+        "note": "Zacznij od tej strony, na której pies idzie pewniej, i nie przyspieszaj. Jeśli pies unika drugiej strony, daj jej osobne, krótkie podejścia; przy objawach dyskomfortu skonsultuj lekarza weterynarii.",
+        "criterion": "Pies obchodzi drugą nogę i wraca przed Ciebie."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Repeat the same route at the other leg.",
+        "setup": [
+          "Legs still wide and still",
+          "The reward in the other hand",
+          "The same start as step 2"
+        ],
+        "reps": [
+          "Lure the dog between your legs",
+          "Lead it around the outside of the other leg",
+          "Return to the middle and reward"
+        ],
+        "note": "Start on the side the dog handles confidently and don't speed up. If the dog avoids the other side, give it separate short approaches; for signs of discomfort consult your veterinarian.",
+        "criterion": "The dog circles the other leg and returns to the front."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "weaveEight",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Złóż całą nieruchomą ósemkę, mając jedzenie w dłoni.",
+        "setup": [
+          "Kilka spokojnych połówek trasy",
+          "Stopy w tym samym miejscu od początku do końca",
+          "Nagroda zostaje na koniec pełnego kształtu"
+        ],
+        "reps": [
+          "Po obejściu pierwszej nogi przeprowadź psa ponownie przez środek",
+          "Następnie wokół drugiej nogi i z powrotem przed siebie",
+          "Oznacz i nagródź po zamknięciu ósemki"
+        ],
+        "note": "Battersea: nagradzaj dopiero po zamknięciu całej figury. Nie obracaj psa ręką ani nie wymuszaj tempa.",
+        "criterion": "Pies robi jedną pełną nieruchomą ósemkę za przynętą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Assemble the whole stationary figure of eight with food in hand.",
+        "setup": [
+          "Several calm half-routes",
+          "Feet in the same place from start to finish",
+          "The reward stays until the end of the full shape"
+        ],
+        "reps": [
+          "After circling the first leg, guide the dog through the middle again",
+          "Then around the second leg and back in front of you",
+          "Mark and reward when the figure eight is complete"
+        ],
+        "note": "Battersea: hold the reward until the whole figure is closed. Do not turn the dog by hand or force the pace.",
+        "criterion": "The dog completes one full stationary figure eight with food guidance."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "weaveEight",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Wykonaj całą ósemkę za pustym gestem, a nagrodę podaj z drugiej ręki.",
+        "setup": [
+          "Pusta dłoń prowadząca",
+          "Nagroda w dłoni czekającej z boku",
+          "Postawa bez zmian"
+        ],
+        "reps": [
+          "Najpierw stopniowo zmniejszaj znany gest, nagradzając za całą figurę",
+          "Pustą dłonią zatocz tę samą trasę",
+          "Oznacz zamkniętą figurę i nagródź drugą ręką, poza nogami"
+        ],
+        "note": "Bez jedzenia prowadzenie bywa mniej czytelne. Zamiast powtarzać w nieskończoność, zrób kilka spokojnych podejść z jedzeniem i przerwij.",
+        "criterion": "Pies robi jedną ósemkę za pustym gestem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Complete the whole figure to an empty gesture and pay from the other hand.",
+        "setup": [
+          "The guiding hand is empty",
+          "The reward is in the waiting hand at the side",
+          "The stance unchanged"
+        ],
+        "reps": [
+          "First reduce the familiar gesture gradually, rewarding the complete movement",
+          "Trace the same route with the empty hand",
+          "Mark the closed figure and reward from the other hand, clear of your legs"
+        ],
+        "note": "Guidance reads less clearly without food. Rather than repeating forever, do a few calm approaches with food and stop.",
+        "criterion": "The dog completes one figure eight to an empty gesture."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "weaveEight",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «slalom», pokaż mały gest — i pozwól psu samemu zrobić ósemkę.",
+        "setup": [
+          "Ósemka za małym gestem wychodzi pewnie",
+          "Hasło pada zawsze dla tej figury",
+          "Nagroda gotowa z boku"
+        ],
+        "reps": [
+          "Powiedz «slalom» — raz",
+          "Pokaż mały gest przy nodze",
+          "Oznacz zamkniętą figurę i nagródź"
+        ],
+        "note": "Gest zostaje częścią tego ćwiczenia — nie usuwamy go. Nie wprowadzamy tu wersji bez żadnego gestu.",
+        "criterion": "Hasło plus mały gest dają jedną pełną ósemkę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"weave\", show a small signal — and let the dog complete the eight.",
+        "setup": [
+          "The figure eight to a small signal is reliable",
+          "The cue always means this shape",
+          "The reward ready at the side"
+        ],
+        "reps": [
+          "Say \"weave\" — once",
+          "Show a small signal at the leg",
+          "Mark the closed figure and reward"
+        ],
+        "note": "The gesture stays part of this exercise — we do not remove it. A version with no gesture at all is not introduced here.",
+        "criterion": "One cue plus small hand signals produces one full figure eight."
+      }
+    }
+  ]
+}

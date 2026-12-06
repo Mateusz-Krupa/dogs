@@ -188,7 +188,8 @@ final class PuppyIsolationTests: XCTestCase {
         let before = try rawDump()
         XCTAssertNil(model.positions["wait"], "fixture must leave `wait` untouched")
 
-        XCTAssertNotNil(model.makeSessionModel(exerciseId: "wait"))
+        XCTAssertNoThrow(try model.makeSessionModel(exerciseId: "wait"),
+                         "opening a never-seen exercise must not fail")
         try model.reload()
         XCTAssertEqual(model.positions["wait"],
                        Position(stepOrdinal: 1, environmentId: "quiet-room"))
@@ -204,7 +205,7 @@ final class PuppyIsolationTests: XCTestCase {
                        "exactly one position row may appear, for the current dog")
 
         // A second visit reuses the row: no phantom duplicate.
-        _ = model.makeSessionModel(exerciseId: "wait")
+        _ = try model.makeSessionModel(exerciseId: "wait")
         try model.reload()
         XCTAssertEqual(try rawDump(), afterFirst, "a second visit duplicated the pending set")
     }
@@ -213,11 +214,11 @@ final class PuppyIsolationTests: XCTestCase {
     /// guidance link: history, reps and positions all stay where they are.
     func testExerciseLinkToPartialSetChangesNothing() throws {
         let model = AppModel(bundle: .main, databaseURL: url)
-        _ = model.makeSessionModel(exerciseId: "sit") // first visit: lazy rows
+        _ = try model.makeSessionModel(exerciseId: "sit") // first visit: lazy rows
         try model.reload()
         let before = try rawDump()
 
-        XCTAssertNotNil(model.makeSessionModel(exerciseId: "sit"))
+        XCTAssertNotNil(try model.makeSessionModel(exerciseId: "sit"))
         try model.reload()
         XCTAssertEqual(try rawDump(), before, "reopening a partial set rewrote history")
     }
@@ -227,11 +228,11 @@ final class PuppyIsolationTests: XCTestCase {
     /// applied, no successor set materializes, the raw rows are identical.
     func testExerciseLinkToSetAwaitingChoiceChangesNothing() throws {
         let model = AppModel(bundle: .main, databaseURL: url)
-        _ = model.makeSessionModel(exerciseId: "leave") // the awaiting-choice set
+        _ = try model.makeSessionModel(exerciseId: "leave") // the awaiting-choice set
         try model.reload()
         let before = try rawDump()
 
-        XCTAssertNotNil(model.makeSessionModel(exerciseId: "leave"))
+        XCTAssertNotNil(try model.makeSessionModel(exerciseId: "leave"))
         try model.reload()
         let after = try rawDump()
         XCTAssertEqual(after, before, "visiting an awaiting-choice set applied or replaced it")

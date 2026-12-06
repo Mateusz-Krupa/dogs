@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies siada albo cofa się, gdy prowadzę go smakołykiem w koło",
+      "why": "Łuk może być zbyt duży, zbyt szybki albo prowadzony zbyt blisko pyska.",
+      "fix": "Zmniejsz łuk, przesuń dłoń niżej i dalej od nosa oraz nagradzaj sam początek ruchu. Zanim wrócisz do pełnego koła, przejdź raz czy dwa mniejszy fragment."
+    },
+    "en": {
+      "symptom": "The dog sits or steps back when I lead it around with the treat",
+      "why": "The arc may be too wide, too fast, or too close to the muzzle.",
+      "fix": "Reduce the arc, move your hand lower and farther from the nose, and reward the start of the movement. Do the smaller section once or twice before asking for the full circle again."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies goni smakołyk i wypada z koła",
+      "why": "Ręka mogła wyprzedzić łapy psa albo nagroda została podana po złej stronie koła.",
+      "fix": "Zwolnij dłoń i prowadź ją blisko nosa, łagodnym, szerokim łukiem w kierunku obrotu. Nie przenoś smakołyka nad grzbiet. Jeśli pies nie podąża swobodnie, zakończ próbę i wróć do mniejszego fragmentu."
+    },
+    "en": {
+      "symptom": "The dog chases the treat and falls out of the circle",
+      "why": "Your hand may have outrun the dog's feet, or the reward was delivered on the wrong side of the circle.",
+      "fix": "Slow your hand and keep it close to the nose, following a gentle, wide arc in the direction of the turn. Do not move the treat over the back. If the dog does not follow comfortably, end the attempt and return to a smaller section."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Jeden kierunek wychodzi, drugi wcale",
+      "why": "Drugi kierunek może wymagać łatwiejszego początku. Sam brak obrotu nie wyjaśnia przyczyny.",
+      "fix": "Traktuj kierunek jako osobną umiejętność: wróć do krótkiego łuku w tej stronie i zostaw go luźniejszy na dłużej. Nie mieszaj kierunków w jednym powtórzeniu."
+    },
+    "en": {
+      "symptom": "One direction works, the other does not at all",
+      "why": "The other direction may need an easier starting point. Not turning does not establish the cause.",
+      "fix": "Treat a direction as its own skill: return to the short arc on that side and keep it roomier for longer. Don't mix directions inside one repetition."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies po kilku kołach potyka się, sztywnieje albo wstaje niechętnie",
+      "why": "Może to być zmęczenie albo podłoże, ale może też wskazywać na problem ze stawami, kręgosłupem lub równowagą, którego ruch po kole nie powinien pogłębiać.",
+      "fix": "Przerwij ćwiczenie i skonsultuj lekarza weterynarii przed powrotem do niego — nie czekaj, aż objawy się powtórzą. Jeśli pies jedynie gubi trasę bez objawów dyskomfortu, zakończ próbę i następnym razem wybierz łatwiejszy fragment na niepoślizgliwej podłodze."
+    },
+    "en": {
+      "symptom": "After a few circles the dog stumbles, stiffens, or gets up reluctantly",
+      "why": "That can be tiredness or the floor, but it may also point to a joint, back or balance problem that circling should not deepen.",
+      "fix": "Stop the exercise and consult your veterinarian before returning to it — don't wait for the signs to repeat. If the dog only loses the route without signs of discomfort, end the attempt and choose an easier section on a non-slip floor next time."
+    }
+  }
+]

@@ -47,6 +47,9 @@ struct NoseworkView: View {
                             .clipShape(RoundedRectangle(cornerRadius: 8))
 
                         levelPicker(activity: activity, done: done)
+                        // Scope before the activity instructions: an owner who
+                        // opened this screen directly never had to see a hub.
+                        SafetyNotice()
                         levelCard(copy: copy, level: level)
                     }
                     .frame(maxWidth: Theme.contentWidth)

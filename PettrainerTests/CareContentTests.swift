@@ -59,10 +59,13 @@ final class CareContentTests: XCTestCase {
                           "\(routine.id): no veterinarian route (EN)")
         }
         // The two routines where force is the classic mistake must say so.
+        // R-1 (clarify-training-safety-and-privacy) replaced the old "do not ask
+        // anyone until the training is finished" ban: what stays prohibited is
+        // force, never the veterinarian. `TrainingSafetyTests` pins both halves.
         let nails = Self.content.careRoutine(id: "care-nails")!
-        XCTAssertTrue(nails.urgent.pl.contains("nie prosimy nikogo"),
-                      "nails must not send an unfinished dog to a groomer (PL)")
-        XCTAssertTrue(nails.urgent.en.lowercased().contains("do not ask anyone"),
+        XCTAssertTrue(nails.urgent.pl.contains("na siłę"),
+                      "nails must keep the no-force rule (PL)")
+        XCTAssertTrue(nails.urgent.en.lowercased().contains("forced"),
                       "nails: same guard in EN")
         let teeth = Self.content.careRoutine(id: "care-teeth")!
         XCTAssertTrue(teeth.urgent.pl.contains("Nigdy pasta dla ludzi"),

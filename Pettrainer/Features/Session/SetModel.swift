@@ -1,9 +1,13 @@
 import Foundation
 import Combine
 
-/// Drives one set screen: the five reps, undo, and the owner's explicit
-/// next-step choice. The verdict rules live in the domain; this only moves
-/// data through the repositories and republishes the catalogue state.
+/// Drives one set screen: the five reps, undo, the owner's explicit next-step
+/// choice and abandonment. The verdict rules live in the domain; this only
+/// moves data through the repositories and republishes the catalogue state.
+///
+/// Every action commits before it is acknowledged, and each one reports its
+/// outcome instead of swallowing a failure (audit 3): the screen keeps showing
+/// committed storage and offers the localized retry.
 @MainActor
 final class SetModel: ObservableObject {
     let entry: CatalogueEntry
@@ -14,8 +18,22 @@ final class SetModel: ObservableObject {
     /// Why the step number jumped when the screen opened (F-1 explanation
     /// banner): set right after a choice moved across the environment axis.
     @Published var placeChange: PlaceChange?
+    /// The owner's choice is committed, but the state that follows it could not
+    /// be read. The screen then offers a reload of committed state — never a
+    /// second choice and never controls tied to the finished set (task 3.4).
+    @Published private(set) var needsStateReload = false
 
     enum PlaceChange: String { case harder, easier }
+
+    /// What an owner action did to storage. `.failed` means nothing committed,
+    /// so the same control is the explicit retry; `.committedNeeds*` means the
+    /// mutation is durable and only its follow-up read is missing.
+    enum ActionOutcome: Equatable {
+        case committed
+        case failed
+        /// Committed choice with an unreadable follow-up: reload, do not replay.
+        case committedNeedsReload
+    }
 
     let model: AppModel
     private let progress: ProgressRepository
@@ -93,57 +111,113 @@ final class SetModel: ObservableObject {
     // MARK: Actions (each commits before returning)
 
     @discardableResult
-    func record(_ outcome: RepOutcome) -> Bool {
-        guard let updated = try? sessions.recordRep(outcome, sessionId: stored.sessionId) else { return false }
-        stored = updated
-        return true
+    func record(_ outcome: RepOutcome) -> ActionOutcome {
+        write(.repWrite) { try self.sessions.recordRep(outcome, sessionId: self.stored.sessionId) }
     }
 
     @discardableResult
-    func undo() -> Bool {
-        guard canUndo, let updated = try? sessions.undoLastRep(sessionId: stored.sessionId) else { return false }
-        stored = updated
-        return true
+    func undo() -> ActionOutcome {
+        guard canUndo else { return .failed }
+        return write(.undoWrite) { try self.sessions.undoLastRep(sessionId: self.stored.sessionId) }
     }
 
-    func abandon() {
-        guard let updated = try? sessions.abandon(sessionId: stored.sessionId) else { return }
-        stored = updated
-    }
-
-    /// The owner's call. Returns false when the write failed or a duplicate
-    /// choice was already applied — the UI keeps the pending choice visible.
+    /// Abandoning keeps the raw reps and earns no verdict. The screen dismisses
+    /// only when this returns `.committed` (audit 2): a failed write must leave
+    /// the active set exactly as it was, with the localized recovery visible.
     @discardableResult
-    func choose(_ delta: Int) -> Bool {
+    func abandon() -> ActionOutcome {
+        write(.abandonWrite) { try self.sessions.abandon(sessionId: self.stored.sessionId) }
+    }
+
+    /// The owner's call. A failed transaction keeps the pending choice live; a
+    /// committed choice whose follow-up read failed moves the screen into the
+    /// reload state instead of offering stale controls or replaying the choice.
+    func choose(_ delta: Int) -> ActionOutcome {
         let before = position
         let appliedChoice = progress.applyOwnerChoiceResult(
             sessionId: stored.sessionId, dogId: dogId, exerciseId: entry.id,
             delta: delta, stepCount: entry.steps.count,
             ladder: model.ladder, startingEnvironmentId: model.startingEnvironmentId)
-        guard case .success(true) = appliedChoice else { return false }
-        if let after = try? progress.position(dogId: dogId, exerciseId: entry.id,
-                                              startingEnvironmentId: model.startingEnvironmentId) {
+        switch appliedChoice {
+        case .failure:
+            return .failed
+        case .success(false):
+            // The choice row already exists: it is committed. Replaying it is
+            // not an option, so recover by reading committed state.
+            return markNeedsReload()
+        case .success(true):
+            break
+        }
+        do {
+            #if DEBUG
+            try model.fireSessionFaultIfArmed(.choiceFollowUp)
+            #endif
+            let after = try progress.position(dogId: dogId, exerciseId: entry.id,
+                                              startingEnvironmentId: model.startingEnvironmentId)
             position = after
             if after.environmentId != before.environmentId,
                let oldIndex = model.ladder.firstIndex(of: before.environmentId),
                let newIndex = model.ladder.firstIndex(of: after.environmentId) {
                 placeChange = newIndex > oldIndex ? .harder : .easier
             }
+            // Fresh set for the new position (F-1: materialised on open/first rep).
+            stored = try sessions.resumableSet(dogId: dogId, exerciseId: entry.id,
+                                               environmentId: after.environmentId, stepId: stepId)
+        } catch {
+            return markNeedsReload()
         }
-        // Fresh set for the new position (F-1: materialised on open/first rep).
-        if let fresh = try? sessions.resumableSet(dogId: dogId, exerciseId: entry.id,
-                                                  environmentId: position.environmentId, stepId: stepId) {
-            stored = fresh
+        do {
+            try model.recordChoiceApplied()
+        } catch {
+            // The choice and the position are committed; only the catalogue
+            // re-publication is missing. Same recovery, never a replay.
+            return markNeedsReload()
         }
-        model.recordChoiceApplied()
-        return true
+        return .committed
     }
 
-    private func applied(_ result: Result<Bool, Error>) -> Bool {
-        switch result {
-        case .success(let ok): return ok
-        case .failure: return false
+    /// Re-reads the committed position and its pending set after a follow-up
+    /// failure. Applies nothing: it can only ever reveal what storage already
+    /// holds, so the committed position shows once and never advances twice.
+    @discardableResult
+    func reloadState() -> ActionOutcome {
+        do {
+            #if DEBUG
+            try model.fireSessionFaultIfArmed(.choiceFollowUp)
+            #endif
+            position = try progress.position(dogId: dogId, exerciseId: entry.id,
+                                             startingEnvironmentId: model.startingEnvironmentId)
+            stored = try sessions.resumableSet(dogId: dogId, exerciseId: entry.id,
+                                               environmentId: position.environmentId, stepId: stepId)
+            try model.recordChoiceApplied()
+        } catch {
+            return .failed
         }
+        needsStateReload = false
+        return .committed
+    }
+
+    // MARK: Storage helpers
+
+    /// Runs one repository transaction and publishes it only after the commit.
+    /// A failure — injected or genuine — leaves `stored` at the committed truth
+    /// so the counter and the pips cannot drift ahead of the database.
+    private func write(_ fault: SessionFault,
+                       _ operation: () throws -> StoredSet) -> ActionOutcome {
+        do {
+            #if DEBUG
+            try model.fireSessionFaultIfArmed(fault)
+            #endif
+            stored = try operation()
+            return .committed
+        } catch {
+            return .failed
+        }
+    }
+
+    private func markNeedsReload() -> ActionOutcome {
+        needsStateReload = true
+        return .committedNeedsReload
     }
 }
 

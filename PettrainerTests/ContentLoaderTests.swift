@@ -22,7 +22,9 @@ final class ContentLoaderTests: XCTestCase {
     func testCatalogueCountsAndTeachingOrder() {
         XCTAssertEqual(Self.content.catalogue.map(\.id), [
             "name", "sit", "look", "down", "stay", "come", "leave", "mat",
-            "wait", "leash", "drop", "handling",
+            "wait", "leash", "drop", "handling", "touch", "u-turn", "back-up",
+            "muzzle", "chin-rest",
+            "spin", "weave", "tidy-toys", "paw-target",
         ])
     }
 
@@ -87,6 +89,50 @@ final class ContentLoaderTests: XCTestCase {
         let cups = try XCTUnwrap(Self.content.noseworkActivity(id: "cups"))
         XCTAssertEqual(cups.levels.count, 3)
         XCTAssertGreaterThan(cups.levels[0].minutes, 0)
+    }
+
+    /// The batch-one additions (touch, u-turn, back-up) against the approved
+    /// copy. Structure only: the exact wording is frozen by the checksum ledger.
+    func testBatchOneEntriesMatchApprovedCopy() throws {
+        let touch = try XCTUnwrap(Self.content.exercise(id: "touch"))
+        XCTAssertEqual(touch.category, .foundation)
+        XCTAssertEqual(touch.sortOrder, 12)
+        XCTAssertEqual(touch.requires, [])
+        XCTAssertEqual(touch.gear, [.treats])
+        XCTAssertEqual(touch.pose, .stand)
+        XCTAssertEqual(touch.names.pl.name, "dotknij dłoni")
+        XCTAssertEqual(touch.steps.count, 4)
+        XCTAssertEqual(touch.steps[0].motion, .noseTouch)
+        XCTAssertEqual(touch.steps[3].sound, true)
+        XCTAssertNotNil(touch.safety)
+        XCTAssertEqual(Self.content.mistakes(for: "touch").count, 4)
+
+        let uTurn = try XCTUnwrap(Self.content.exercise(id: "u-turn"))
+        XCTAssertEqual(uTurn.category, .foundation)
+        XCTAssertEqual(uTurn.sortOrder, 13)
+        XCTAssertTrue(uTurn.gear.contains(.lead))
+        XCTAssertEqual(uTurn.names.pl.name, "zawróć ze mną")
+        XCTAssertEqual(uTurn.steps.count, 5)
+        // Steps 1-4 override the pose; step 5 inherits the exercise default.
+        for step in uTurn.steps[0..<4] {
+            XCTAssertEqual(step.pose, .stand)
+        }
+        XCTAssertNil(uTurn.steps[4].pose)
+        XCTAssertEqual(uTurn.steps[1].motion, .halfTurn)
+        XCTAssertNotNil(uTurn.safety)
+        XCTAssertEqual(Self.content.mistakes(for: "u-turn").count, 4)
+
+        let backUp = try XCTUnwrap(Self.content.exercise(id: "back-up"))
+        XCTAssertEqual(backUp.category, .foundation)
+        XCTAssertEqual(backUp.sortOrder, 14)
+        XCTAssertEqual(backUp.gear, [.treats, .mat])
+        XCTAssertEqual(backUp.names.pl.name, "cofnij")
+        XCTAssertEqual(backUp.steps.count, 5)
+        XCTAssertEqual(backUp.steps[2].motion, .backUpStand)
+        XCTAssertEqual(backUp.steps[3].motion, .backUp)
+        XCTAssertEqual(backUp.steps[3].sound, true)
+        XCTAssertNotNil(backUp.safety)
+        XCTAssertEqual(Self.content.mistakes(for: "back-up").count, 4)
     }
 
     // MARK: loose-lead guidance (expand-loose-lead-guidance)

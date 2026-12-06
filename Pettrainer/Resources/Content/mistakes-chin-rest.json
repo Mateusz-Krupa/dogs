@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies liże rękę zamiast położyć brodę",
+      "why": "Najczęściej nagroda zbyt długo była w ręce prowadzącej albo nieruchoma dłoń stoi zbyt blisko pyska — pies szuka jedzenia, a nie podpory.",
+      "fix": "Wydawaj nagrodę z kieszeni lub z dłoni trzymanej pod brodą, cofnij rękę prowadzącą i wróć do ostatniego etapu, na którym pies sam trafiał brodą na dłoń."
+    },
+    "en": {
+      "symptom": "The dog licks my hand instead of resting its chin",
+      "why": "Most often the reward stayed in the guiding hand too long, or the support palm sits too close to the muzzle — the dog is hunting food, not a support.",
+      "fix": "Take the reward from a pocket or the supporting palm, hold the guiding hand still, and return to the last step where the dog found the chin target on its own."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies podnosi brodę natychmiast po kontakcie",
+      "why": "Etap mógł urosnąć szybciej, niż pies utrzymuje pozycję wygodnie; zmęczenie i niewygodne podłoże też wchodzą w grę.",
+      "fix": "Zabierz dłoń i skończ serię, gdy tylko broda się uniesie, a w kolejnej sesji wróć do etapu, przy którym pies był spokojny. Nie dotykaj głowę ani nie dociskaj brody, żeby „dokończyć” powtórzenie."
+    },
+    "en": {
+      "symptom": "The dog lifts its chin the moment it touches the palm",
+      "why": "The step may have grown faster than the dog can hold the position comfortably; fatigue or unstable footing can also be involved.",
+      "fix": "Remove your hand and end the set as soon as the chin lifts, and in the next session go back to the step where the dog was relaxed. Don't touch the head or press the chin down to “finish” the repetition."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies odwraca głowę albo sztywnieje przy zbliżającej się dłoni",
+      "why": "Może wskazywać na dyskomfort pyska albo wcześniejszy lęk przed dotykiem, ale samego powodu nie da się ustalić na podstawie jednego zachowania.",
+      "fix": "Skończ serię i sprawdź, czy pies nie pokazuje sygnałów możliwego problemu z pyskiem: nieświeżego oddechu, ślinienia, śliny z krwią, zmiany jedzenia na miękkie, czerwonych lub spuchniętych dziąseł, pocierania pyska. Jeśli któryś z nich występuje, najpierw lekarz weterynarii — on oceni, co go powoduje. Przy historii warczenia lub kłapnięcia poproś certyfikowanego behawiorystę."
+    },
+    "en": {
+      "symptom": "The dog turns its head away or stiffens when my hand approaches",
+      "why": "It may point to mouth discomfort or an earlier fear of touch, but one behaviour alone does not establish which cause applies.",
+      "fix": "End the session and check whether the dog shows signs of a possible mouth problem: bad breath, drooling, blood-stained saliva, choosing softer food, red or swollen gums, or rubbing the mouth. If any are present, start with your veterinarian, who can tell what causes them. With a growl or teeth-snap history, ask a certified behaviour professional."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies wykonuje gest tylko wtedy, gdy widzi jedzenie",
+      "why": "Prawdopodobnie ruch ręki prowadzącej i widok smakołyka znaczyły dla psa przez zbyt długi czas to samo.",
+      "fix": "Przez kilka prób powtórz ten sam ruch pustą ręką prowadzącą, a nagrodę podaj z kieszeni. Jeśli pies traci zainteresowanie, zrób jedną krótką serię z przynętą i spróbuj ponownie — nie podnoś kryterium wbrew odpowiedzi psa."
+    },
+    "en": {
+      "symptom": "The dog only performs the gesture when it can see food",
+      "why": "The guiding-hand movement and the sight of food likely meant the same thing to the dog for too long.",
+      "fix": "Repeat the same movement with an empty guiding hand for a few trials and pay from a pocket. If the dog checks out, do one short run with the lure and try again — don't raise the criterion against the dog's answer."
+    }
+  }
+]

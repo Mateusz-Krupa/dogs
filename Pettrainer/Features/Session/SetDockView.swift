@@ -7,18 +7,41 @@ import SwiftUI
 /// block in `SetScreen.tsx`.
 struct SetDockView: View {
     @ObservedObject var session: SetModel
-    @State private var writeFailed = false
+    /// Invoked only after an abandonment transaction committed (audit 2).
+    let onAbandoned: () -> Void
+    /// The operation whose commit failed, so the banner can name what to retry.
+    /// Cleared by the successful retry of any action, never by a redraw.
+    @State private var failedAction: DockAction?
+
+    /// The dock's own actions. Each has a distinct retry: the same control the
+    /// owner already sees, never an automatic replay of a mutation.
+    enum DockAction: Equatable { case record, undo, abandon, choice, reload }
 
     var body: some View {
         VStack(spacing: 10) {
-            pips
-            if let verdict = session.verdict {
-                verdictCard(verdict)
+            if session.needsStateReload {
+                // The choice is committed; every other control here would act
+                // on the set that choice already closed — including the pips,
+                // which still describe that closed set. So the card replaces
+                // the dock until committed state can be read again.
+                reloadStateCard
             } else {
-                recordButtons
-                abandonButton
+                pips
+                if let verdict = session.verdict {
+                    verdictCard(verdict)
+                } else {
+                    recordButtons
+                    abandonButton
+                }
+                undoButton
             }
-            undoButton
+            // Deliberately outside the verdict branch: a failed rep, undo,
+            // abandonment or choice must be visible on an empty or partial set
+            // too (audit 3). Nothing punitive — no sound, no "no!", just the
+            // statement that it did not save and the control that retries it.
+            if let failedAction {
+                failureLine(failedAction)
+            }
         }
         .padding(.horizontal, Theme.gutter)
         .padding(.top, 10)
@@ -55,12 +78,12 @@ struct SetDockView: View {
             bigButton(key: "session.hit", fill: Theme.green.opacity(0.14),
                       stroke: Theme.green, text: Theme.green,
                       disabled: session.isComplete) {
-                commit { session.record(.hit) }
+                commit(.record) { session.record(.hit) }
             }
             bigButton(key: "session.miss", fill: Color(hex: 0xF3E4DF),
                       stroke: Theme.brick.opacity(0.6), text: Theme.brick,
                       disabled: session.isComplete) {
-                commit { session.record(.miss) }
+                commit(.record) { session.record(.miss) }
             }
         }
     }
@@ -87,11 +110,6 @@ struct SetDockView: View {
                 choiceButton(delta: 0, color: color)
                 choiceButton(delta: 1, color: color)
             }
-            if writeFailed {
-                Text("errors.generic")
-                    .font(.system(size: 12))
-                    .foregroundStyle(Theme.brick)
-            }
         }
         .padding(12)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -100,12 +118,60 @@ struct SetDockView: View {
         .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(color, lineWidth: 1))
     }
 
+    /// The committed-choice recovery (task 3.4): the choice is in storage, so
+    /// this card offers a read of committed state and nothing actionable on the
+    /// set the choice already closed.
+    private var reloadStateCard: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("session.stateReload")
+                .font(.system(size: 14, weight: .semibold))
+                .foregroundStyle(Theme.ink)
+                .fixedSize(horizontal: false, vertical: true)
+            Button {
+                commit(.reload) { session.reloadState() }
+            } label: {
+                Text("common.reload")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .background(Theme.green)
+                    .clipShape(RoundedRectangle(cornerRadius: 12))
+            }
+            .buttonStyle(.plain)
+            .accessibilityIdentifier("session-reload-state")
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(hex: 0xF6F1E4))
+        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .overlay(RoundedRectangle(cornerRadius: 12).strokeBorder(Theme.amber, lineWidth: 1))
+    }
+
+    private func failureLine(_ action: DockAction) -> some View {
+        Text(failureKey(action))
+            .font(.system(size: 12))
+            .foregroundStyle(Theme.brick)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityIdentifier("session-operation-failed")
+    }
+
+    private func failureKey(_ action: DockAction) -> LocalizedStringKey {
+        switch action {
+        case .record: return "session.recordFailed"
+        case .undo: return "session.undoFailed"
+        case .abandon: return "session.abandonFailed"
+        case .choice: return "session.choiceFailed"
+        case .reload: return "session.reloadFailed"
+        }
+    }
+
     @ViewBuilder
     private func choiceButton(delta: Int, color: Color) -> some View {
         if choiceInfo(delta).available {
             let info = choiceInfo(delta)
             Button {
-                commit { session.choose(delta) }
+                commit(.choice) { session.choose(delta) }
             } label: {
                 Text(info.label)
                     .font(.system(size: 14, weight: .semibold))
@@ -149,11 +215,13 @@ struct SetDockView: View {
     }
 
     /// F-1 recovery offer: an in-progress partial set can be abandoned; the
-    /// raw reps stay in history and the set never gains a verdict.
+    /// raw reps stay in history and the set never gains a verdict. The screen
+    /// only leaves after the commit, so a failed write keeps the set usable.
     @ViewBuilder private var abandonButton: some View {
         if session.stored.lifecycle == .active && !session.reps.isEmpty {
             Button {
-                session.abandon()
+                let committed = commit(.abandon) { session.abandon() }
+                if committed { onAbandoned() }
             } label: {
                 Text("session.abandon")
                     .font(.system(size: 12))
@@ -161,12 +229,13 @@ struct SetDockView: View {
                     .frame(maxWidth: .infinity, minHeight: 32)
             }
             .buttonStyle(.plain)
+            .accessibilityIdentifier("session-abandon")
         }
     }
 
     private var undoButton: some View {
         Button {
-            commit { session.undo() }
+            commit(.undo) { session.undo() }
         } label: {
             HStack(spacing: 6) {
                 Text(verbatim: "↺")
@@ -200,7 +269,22 @@ struct SetDockView: View {
 
     /// Every dock action surfaces a failed commit instead of pretending the
     /// state advanced (the repository already kept the last committed truth).
-    private func commit(_ action: () -> Bool) {
-        writeFailed = !action()
+    /// Returns whether the action committed, so abandonment can navigate only
+    /// on that answer.
+    @discardableResult
+    private func commit(_ action: DockAction, _ operation: () -> SetModel.ActionOutcome) -> Bool {
+        let outcome = operation()
+        switch outcome {
+        case .committed:
+            failedAction = nil
+            return true
+        case .committedNeedsReload:
+            // The recovery card replaces the controls; no failure line to add.
+            failedAction = nil
+            return false
+        case .failed:
+            failedAction = action
+            return false
+        }
     }
 }

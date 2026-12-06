@@ -1,0 +1,400 @@
+{
+  "id": "spin",
+  "category": "advanced",
+  "sortOrder": 17,
+  "pose": "stand",
+  "requires": [],
+  "gear": [
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "obrót w lewo i prawo",
+      "description": "Pies zakreśla koło w jedną stronę, a potem w drugą. Lewo i prawo oznaczają stronę psa, nie Twoją. Ta drabina uczy obu kierunków jako osobnych kroków: w krokach 1 i 3 jedno powtórzenie to wygodny fragment obrotu, w pozostałych — najwyżej jedno pełne koło w nazwanym kierunku."
+    },
+    "en": {
+      "name": "left and right spin",
+      "description": "The dog draws a circle one way, then the other. Left and right mean the dog's own left and right, not yours. This ladder teaches the two directions as separate rungs: in steps 1 and 3 one repetition is a comfortable partial turn; in the other steps it is at most one full circle in the named direction."
+    }
+  },
+  "tagline": {
+    "pl": "Jedna strona na raz",
+    "en": "One direction per rep"
+  },
+  "safety": {
+    "pl": "Ćwicz na niepoślizgliwej podłodze, bez pośpiechu i bez nagłych zwrotów. Zanim zaczniesz obroty, upewnij się, że pies nie ma problemów ze stawami, kręgosłupem lub równowagą, które ruch po kole mógłby pogorszyć. Przy potknięciach, sztywnieniu, zaburzeniach równowagi lub niechęci do ruchu przerwij ćwiczenie i skonsultuj lekarza weterynarii przed powrotem do niego. Jeśli pies jedynie gubi trasę, bez objawów dyskomfortu, zakończ próbę; następnym razem wybierz łatwiejszy fragment. Odsunięcie się albo rezygnacja też kończą tę próbę. Nigdy nie zawracaj psa za obrożę, nie popychaj biodrem i nie kręć nim ręcznie. Nie dokładaj drugiego koła ani zmiany kierunku w tej samej próbie.",
+    "en": "Practise on a floor that is not slippery, without hurry and without sharp turns. Before spinning, make sure the dog has no joint, back or balance problem that circling could make worse. For stumbling, stiffness, balance difficulties or reluctance to move, stop the exercise and consult your veterinarian before returning to it. If the dog only loses the route, without signs of discomfort, end the attempt; choose an easier section next time. Moving away or giving up also end this attempt. Never turn the dog with the collar, steer with a hip, or rotate them by hand. Do not add a second circle or a direction change inside the same attempt."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "spinLeftPartial",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Prowadź smakołykiem krótki, wygodny fragment obrotu w lewo.",
+        "setup": [
+          "Niepoślizgliwa podłoga w domu",
+          "Lewo i prawo to strona psa, nie Twoja",
+          "Smakołyk w dłoni przy jego nosie"
+        ],
+        "reps": [
+          "Pokaż smakołyk i pozwól mu go powąchać",
+          "Zaprowadź dłoń w stronę jego własnego biodra, zakreślając łuk",
+          "Nagradzaj sam początek obrotu — nagroda w tę samą stronę, w którą pies rusza, nigdy w prawo"
+        ],
+        "note": "Jeśli pies siada albo cofa się, łuk może być zbyt duży albo prowadzony zbyt blisko pyska. Zmniejsz łuk i nagradzaj jego początek.",
+        "criterion": "Pies dobrowolnie wykonuje w lewo wygodny dla siebie fragment koła."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Use the treat to guide a short, comfortable partial turn to the left.",
+        "setup": [
+          "A non-slip floor indoors",
+          "Left and right mean the dog's own side, not yours",
+          "A treat in your hand at its nose"
+        ],
+        "reps": [
+          "Show the treat and let the dog smell it",
+          "Lead your hand toward the dog's own hip in an arc",
+          "Reward the beginning of the turn itself — the reward goes in the same direction the dog is moving, never to the right"
+        ],
+        "note": "If the dog sits or steps back, the arc may be too wide or pulled too close to the muzzle. Reduce the arc and reward its beginning.",
+        "criterion": "The dog voluntarily moves a comfortable partial circle to the left."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "spinLeft",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zamknij pełne, szerokie koło w lewo, wciąż prowadzone smakołykiem.",
+        "setup": [
+          "Kilka pewnych fragmentów obrotu w lewo",
+          "Dużo luzu wokół psa",
+          "Nagroda wędruje razem z psem, nie goni go"
+        ],
+        "reps": [
+          "Zacznij łuk przy nosie psa",
+          "Prowadź go wokół zadu i z powrotem do startu",
+          "Oznacz zamknięcie koła i nagródź"
+        ],
+        "note": "Zbyt szybki ruch dłoni może utrudniać podążanie. Koło ma być luźne i wygodne. Jeśli pies nie zamyka koła, wróć do mniejszego łuku.",
+        "criterion": "Pies robi jedno pełne, luźne koło w lewo za smakołykiem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Close a full wide circle to the left, still guided by the treat.",
+        "setup": [
+          "Several reliable partial turns to the left",
+          "Plenty of space around the dog",
+          "The reward travels with the dog rather than chasing it"
+        ],
+        "reps": [
+          "Start the arc at the dog's nose",
+          "Lead it around the hindquarters and back to the start",
+          "Mark the closed circle and reward"
+        ],
+        "note": "Moving the hand too fast may make following harder. The circle should stay loose and comfortable. If the dog never closes it, go back to a smaller arc.",
+        "criterion": "The dog makes one full, loose circle to the left following the food."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "spinRightPartial",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Ten sam krótki łuk zrób teraz w prawo.",
+        "setup": [
+          "Pewny fragment obrotu w lewo",
+          "Pies przed Tobą na tej samej podłodze",
+          "Smakołyk przy nosie"
+        ],
+        "reps": [
+          "Prowadź dłoń w prawo, łukiem ku tyłowi",
+          "Nagradzaj sam początek ruchu w tę stronę",
+          "Zakończ próbę, zanim pies sam zrezygnuje"
+        ],
+        "note": "Nowy kierunek to nowa umiejętność, nie ta sama w lustrze — dlatego zaczynasz od fragmentu. Przy nagłej sztywności albo dyskomforcie po jednej stronie skonsultuj się z lekarzem weterynarii.",
+        "criterion": "Pies dobrowolnie wykonuje w prawo wygodny dla siebie fragment koła."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Now make the same short arc to the right.",
+        "setup": [
+          "A reliable partial turn to the left",
+          "The dog in front of you on the same floor",
+          "The treat at its nose"
+        ],
+        "reps": [
+          "Lead your hand to the right, arcing toward the rear",
+          "Reward the start of movement in that direction",
+          "End the attempt before the dog gives up on its own"
+        ],
+        "note": "A new direction is a new skill, not the same one mirrored — that is why you start with a fragment. For sudden stiffness or discomfort on one side, consult your veterinarian.",
+        "criterion": "The dog voluntarily moves a comfortable partial circle to the right."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "spinRight",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zamknij pełne koło w prawo, cały czas za smakołykiem.",
+        "setup": [
+          "Kilka pewnych fragmentów obrotu w prawo",
+          "Swobodna przestrzeń",
+          "Nagroda podawana w kierunku ruchu"
+        ],
+        "reps": [
+          "Zacznij łuk przy nosie",
+          "Obejdź z psem zad i wróć do pozycji wyjściowej",
+          "Oznacz zamknięte koło i nagródź"
+        ],
+        "note": "Nie mieszaj kierunków w jednym powtórzeniu. Jeśli pies łapie lewo, gdy prosisz o prawo, skróć łuk i wróć na chwilę do poprzedniego kroku.",
+        "criterion": "Pies robi jedno pełne, luźne koło w prawo za smakołykiem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Close a full circle to the right, still following the food.",
+        "setup": [
+          "Several reliable partial turns to the right",
+          "Open space",
+          "The reward is delivered in the direction of movement"
+        ],
+        "reps": [
+          "Start the arc at the dog's nose",
+          "Go around the hindquarters with the dog and return to the start",
+          "Mark the closed circle and reward"
+        ],
+        "note": "Don't mix directions inside one rep. If the dog grabs left when you asked for right, shorten the arc and return to the previous rung for a moment.",
+        "criterion": "The dog makes one full, loose circle to the right following the food."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "spinLeft",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Wykonaj lewe koło pustą dłonią, a nagrodę podaj z drugiej ręki.",
+        "setup": [
+          "Pusta dłoń prowadząca",
+          "Druga ręka z nagrodą przygotowana z boku",
+          "Pies nie widzi jedzenia w prowadzącej dłoni"
+        ],
+        "reps": [
+          "Zatocz pustą dłonią ten sam łuk w lewo",
+          "Oznacz zamknięte koło",
+          "Nagródź drugą ręką, poza kołem"
+        ],
+        "note": "Prowadzenie bez smakołyka bywa trudniejsze, niż wygląda. Jeśli pies tylko idzie za ręką i nie zamyka koła, wróć na chwilę do kroku 2 — nie zawracaj go na siłę.",
+        "criterion": "Pies robi pełne koło w lewo za pustym gestem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Do the left circle with an empty hand and pay from the other hand.",
+        "setup": [
+          "The leading hand is empty",
+          "The other hand holds the reward ready at the side",
+          "The dog cannot see food in the leading hand"
+        ],
+        "reps": [
+          "Trace the same left arc with the empty hand",
+          "Mark the closed circle",
+          "Reward from the other hand, outside the circle"
+        ],
+        "note": "Guiding without visible food can be harder than it looks. If the dog only follows the hand and never closes the circle, return briefly to step 2 — never force the turn.",
+        "criterion": "The dog makes a full circle to the left to an empty gesture."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "spinRight",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "To samo prawe koło, prowadzone pustą dłonią.",
+        "setup": [
+          "Pusta dłoń prowadząca",
+          "Nagroda w drugiej ręce",
+          "Ten sam start co w kroku 4"
+        ],
+        "reps": [
+          "Zatocz pustą dłonią łuk w prawo",
+          "Oznacz zamknięte koło",
+          "Nagródź z drugiej ręki"
+        ],
+        "note": "Najpierw stopniowo zmniejszaj znany gest, nagradzając za całą figurę. Dopiero pewny, mały gest uprawnia do dodania hasła w kolejnych krokach.",
+        "criterion": "Pies robi pełne koło w prawo za pustym gestem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The same right circle, guided by an empty hand.",
+        "setup": [
+          "The leading hand is empty",
+          "The reward is in the other hand",
+          "The same starting position as step 4"
+        ],
+        "reps": [
+          "Trace the right arc with the empty hand",
+          "Mark the closed circle",
+          "Reward from the other hand"
+        ],
+        "note": "First reduce the familiar gesture gradually, rewarding the complete movement. Add the cue in the next steps only when the small gesture works reliably.",
+        "criterion": "The dog makes a full circle to the right to an empty gesture."
+      }
+    },
+    {
+      "ordinal": 7,
+      "motion": "spinLeft",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «w lewo» i pokaż znany gest w lewo.",
+        "setup": [
+          "Mały gest w lewo działa pewnie",
+          "Hasło pada zawsze dla kierunku w lewo",
+          "Nagroda gotowa z boku"
+        ],
+        "reps": [
+          "Powiedz «w lewo» — raz",
+          "Odczekaj krótką chwilę",
+          "Pokaż gest w lewo, oznacz zamknięte koło i nagródź"
+        ],
+        "note": "Hasło ma wyprzedzać gest, a nie iść razem z nim. Jeśli pies nie rusza, gest mógł być za mały albo kierunek jeszcze za nowy — skróć pauzę albo wróć do kroku 5.",
+        "criterion": "Hasło «w lewo» plus gest kierunkowy dają jedno koło w lewo."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"left\" and show the known left gesture.",
+        "setup": [
+          "The small left gesture works reliably",
+          "The cue always means the left direction",
+          "The reward ready at the side"
+        ],
+        "reps": [
+          "Say \"left\" — once",
+          "Wait a short moment",
+          "Show the left gesture, mark the closed circle and reward"
+        ],
+        "note": "The cue should precede the gesture, not arrive with it. If the dog doesn't move, the gesture may have been too small or the direction still new — shorten the pause or return to step 5.",
+        "criterion": "\"left\" plus the direction gesture produces one circle to the left."
+      }
+    },
+    {
+      "ordinal": 8,
+      "motion": "spinRight",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «w prawo» i pokaż wyraźnie inny gest w prawo.",
+        "setup": [
+          "Osobne hasło dla kierunku w prawo",
+          "Gest prawy różni się kształtem od lewego",
+          "Nagroda podawana w kierunku ruchu"
+        ],
+        "reps": [
+          "Powiedz «w prawo» — raz",
+          "Odczekaj krótko",
+          "Pokaż gest w prawo, oznacz koło i nagródź"
+        ],
+        "note": "Dwa hasła muszą się różnić tak, by pies nie musiał ich odgadywać. Stopniowo wydłużaj pauzę między hasłem a znanym gestem.",
+        "criterion": "Hasło «w prawo» plus gest kierunkowy dają jedno koło w prawo."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"right\" and show a clearly different right gesture.",
+        "setup": [
+          "A separate cue for the right direction",
+          "The right gesture differs in shape from the left one",
+          "The reward is delivered in the direction of movement"
+        ],
+        "reps": [
+          "Say \"right\" — once",
+          "Wait briefly",
+          "Show the right gesture, mark the circle and reward"
+        ],
+        "note": "Two cues must differ enough that the dog doesn't have to guess. Gradually lengthen the pause between the cue and the familiar gesture.",
+        "criterion": "\"right\" plus the direction gesture produces one circle to the right."
+      }
+    },
+    {
+      "ordinal": 9,
+      "motion": "spinLeft",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Poproś o lewe koło samym hasłem «w lewo», bez gestu.",
+        "setup": [
+          "Kilka spokojnych prób z pauzą przed gestem",
+          "Stoisz nieruchomo, ręce bez ruchu",
+          "Nagroda przygotowana z boku"
+        ],
+        "reps": [
+          "Powiedz «w lewo» — raz",
+          "Poczekaj bez żadnego ruchu ręką",
+          "Oznacz zamknięte koło i nagródź"
+        ],
+        "note": "Do próby bez gestu przejdź dopiero, gdy pies zaczyna pełne koło, zanim pokażesz rękę. Jeśli patrzy na Twoją dłoń, wróć na chwilę do gestu.",
+        "criterion": "Samo hasło «w lewo» daje jedno pełne koło w lewo."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Ask for the left circle with the cue \"left\" alone, without the gesture.",
+        "setup": [
+          "Several calm repetitions with a pause before the gesture",
+          "You stand still, hands unmoving",
+          "The reward ready at the side"
+        ],
+        "reps": [
+          "Say \"left\" — once",
+          "Wait without moving your hand",
+          "Mark the closed circle and reward"
+        ],
+        "note": "Try without the gesture only when the dog starts the full circle before you show it. If the dog watches your hand, bring the gesture back for a moment.",
+        "criterion": "The cue \"left\" alone produces one full circle to the left."
+      }
+    },
+    {
+      "ordinal": 10,
+      "motion": "spinRight",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Poproś o prawe koło samym hasłem «w prawo».",
+        "setup": [
+          "Lewe koło na samo hasło już wychodzi",
+          "Postawa jak w kroku 9",
+          "Nagroda w kierunku ruchu"
+        ],
+        "reps": [
+          "Powiedz «w prawo» — raz",
+          "Poczekaj bez gestu",
+          "Oznacz zamknięte koło w prawo i nagródź"
+        ],
+        "note": "Oba kierunki pozostają tu osobnymi szczeblami: aplikacja nie zapisuje „obrotu ogólnie”, tylko ten konkretny krok.",
+        "criterion": "Samo hasło «w prawo» daje jedno pełne koło w prawo."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Ask for the right circle with the cue \"right\" alone.",
+        "setup": [
+          "The left circle already answers to the cue alone",
+          "The same stance as step 9",
+          "The reward in the direction of movement"
+        ],
+        "reps": [
+          "Say \"right\" — once",
+          "Wait without a gesture",
+          "Mark the closed right circle and reward"
+        ],
+        "note": "The two directions stay separate rungs here: the app never stores a spin \"in general\", only this concrete step.",
+        "criterion": "The cue \"right\" alone produces one full circle to the right."
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies podnosi zabawkę i przynosi ją do ręki zamiast do pudełka",
+      "why": "Trasa do pudełka może nie być jeszcze jasna dla psa.",
+      "fix": "Stań przy pudełku i nagradzaj tylko puszczenie do środka, nie do dłoni. Skróć dystans tak, by pudełko było przy zabawce, i zwiększ hojność w tym jednym miejscu."
+    },
+    "en": {
+      "symptom": "The dog picks the toy up and brings it to my hand instead of the box",
+      "why": "The route to the box may not be clear to the dog yet.",
+      "fix": "Stand at the box and reward only the release inside it, never into your hand. Shorten the distance until the box is beside the toy, and pay more generously in that one spot."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies trzyma zabawkę, ale nie puszcza jej do pudełka",
+      "why": "Puszczenie w tej pozycji może być jeszcze za trudne — na przykład wtedy, gdy pies musi stać nad pudełkiem.",
+      "fix": "Wróć do ćwiczenia «puść» poza tym ciągiem: proponuj w zamian coś lepszego, nagradzaj puszczenie i nigdy nie wyciągaj zabawki siłą. Poćwicz też samo podejście do pudełka bez zabawki."
+    },
+    "en": {
+      "symptom": "The dog holds the toy but won't release it into the box",
+      "why": "Releasing in this position may still be too difficult — for example when the dog has to stand over the box.",
+      "fix": "Practise \"drop it\" separately from this chain: offer something better in exchange, reward letting go, and never prise the toy out by force. Practise the empty-box approach too."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Nad zabawką pies warczy lub kłapie zębami",
+      "why": "Warczenie zwykle mówi, że pies boi się utracić coś wartościowego — to nie złośliwość ani kaprys.",
+      "fix": "Zakończ serię i nie sięgaj po zabawkę. Porozmawiaj z lekarzem weterynarii o skierowaniu i pracuj z certyfikowanym behawiorystą nad tą obroną zasobów; nie próbuj jej „przećwiczyć” tym trikiem."
+    },
+    "en": {
+      "symptom": "The dog growls or snaps over the toy",
+      "why": "Growling usually says the dog is afraid of losing something valuable — not malice or spite.",
+      "fix": "End the set and do not reach for the toy. Ask your veterinarian about a referral and work on that guarding with a certified behaviour professional; don't try to train around it with this trick."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Cały ciąg wychodzi tylko wtedy, gdy pies widzi jedzenie",
+      "why": "Widoczne jedzenie może nadal być częścią podpowiedzi.",
+      "fix": "Wróć do gestu z nagrodą podawaną dopiero po końcu ciągu i ćwicz częściej, ale krócej. Ten szczebel zostaje z gestem na stałe — nie przechodzimy do wersji słownej."
+    },
+    "en": {
+      "symptom": "The chain only works when the dog can see the food",
+      "why": "Visible food may still be part of the prompt.",
+      "fix": "Return to the gesture with the reward arriving only at the end of the chain, and run more sessions that are shorter. This rung keeps the gesture permanently — we do not move to a word-only version."
+    }
+  }
+]

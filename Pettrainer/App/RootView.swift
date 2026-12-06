@@ -22,6 +22,11 @@ struct RootView: View {
             }
         }
         .tint(Theme.green)
+        // The one navigation seam a pushed screen cannot answer for itself: a
+        // committed abandonment has to reach the catalogue even when the
+        // exercise was opened from a care, guide or problem screen. Applied to
+        // the stack, not its root content, so pushed destinations inherit it.
+        .environment(\.popToRoot, { path = [] })
     }
 
     @ViewBuilder
@@ -39,7 +44,24 @@ struct RootView: View {
             PuppyStartView()
         case .puppyGuide(let id):
             PuppyGuideView(guideId: id)
+        case .about:
+            // Configuration and copy only: never opens or resets the database.
+            AboutView()
         }
+    }
+}
+
+extension EnvironmentValues {
+    /// Returns the single `NavigationStack` to its root. Screens that must
+    /// reliably reach the catalogue — a committed abandonment — use this
+    /// instead of guessing how deep they were pushed.
+    var popToRoot: () -> Void {
+        get { self[PopToRootKey.self] }
+        set { self[PopToRootKey.self] = newValue }
+    }
+
+    private struct PopToRootKey: EnvironmentKey {
+        static let defaultValue: () -> Void = {}
     }
 }
 
@@ -65,6 +87,15 @@ struct StorageRecoveryView: View {
                     .background(Theme.green)
                     .clipShape(RoundedRectangle(cornerRadius: 12))
             }
+            // Support must survive broken storage: About renders configuration
+            // and copy only, so this route never opens the database either.
+            NavigationLink(value: Route.about) {
+                Text("about.title")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(Theme.green)
+                    .frame(minHeight: 44)
+            }
+            .accessibilityIdentifier("storage-about-link")
             Spacer()
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)

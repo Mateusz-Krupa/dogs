@@ -22,6 +22,10 @@
     "pl": "Spokojniejsza wizyta u weterynarza",
     "en": "So the vet is not a fight"
   },
+  "safety": {
+    "pl": "Dotyk jest dobrowolny: wycofanie, sztywnienie lub ból oznaczają koniec kontaktu w tej chwili. Nagła zmiana zachowania albo ból przy dotyku to najpierw sprawa lekarza weterynarii. Warczenie, kłapnięcie zębami albo historia pogryzienia wymagają oceny behawiorysty, a nie mocniejszego treningu.",
+    "en": "Touch stays voluntary: withdrawal, stiffening or pain ends the contact right now. A sudden behaviour change or pain at touch starts with your veterinarian. Growling, a teeth-snap or a bite history needs a behaviour professional's assessment, not harder training."
+  },
   "steps": [
     {
       "ordinal": 1,

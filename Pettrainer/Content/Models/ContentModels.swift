@@ -53,6 +53,11 @@ struct CatalogueEntry {
     let pose: Pose
     let tagline: Localized<String>
     let gear: [GearId]
+    /// Point-of-use safety boundary for this exercise, shown before the first
+    /// instruction on every step, including a resumed one. Optional: content
+    /// written before this field loads and renders exactly as before. A present
+    /// value must be complete in both languages (ExerciseValidator).
+    var safety: Localized<String>? = nil
 }
 
 struct CueNames {

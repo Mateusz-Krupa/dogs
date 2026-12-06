@@ -1,0 +1,106 @@
+{
+  "id": "touch",
+  "category": "foundation",
+  "sortOrder": 12,
+  "pose": "stand",
+  "requires": [],
+  "gear": ["treats"],
+  "names": {
+    "pl": {
+      "name": "dotknij dłoni",
+      "description": "Pies sam dotyka nosem Twojej otwartej dłoni. To sposób, żeby pokierować psem bez dotykania go, podnoszenia i wchodzenia mu w przestrzeń, oraz fundament pod kolejne ćwiczenia."
+    },
+    "en": {
+      "name": "hand touch",
+      "description": "The dog touches your open palm with their nose, on their own. It is a way to guide a dog without touching, lifting or crowding them, and a foundation for what comes next."
+    }
+  },
+  "tagline": {
+    "pl": "Ręka, która znaczy dobre rzeczy",
+    "en": "A hand that means good things"
+  },
+  "safety": {
+    "pl": "Dotyk jest dobrowolny: odsunięcie się, sztywnienie albo wahanie kończą tę próbę od razu i nic pies przez to nie traci. Obskakiwanie dłoni, lizanie jej, gryzienie albo szczekanie zwykle oznaczają, że etap jest za trudny — wróć do miejsca, w którym pies był pewny, albo zrób krótką przerwę. Nagła zmiana zachowania albo ból przy sięganiu do dłoni to najpierw sprawa lekarza weterynarii. Warczenie, kłapnięcie zębami albo historia pogryzienia to osobna sprawa: wymaga oceny certyfikowanego behawiorysty, a nie mocniejszego treningu.",
+    "en": "The touch stays voluntary: moving away, stiffening or hesitation end this attempt right away, and the dog loses nothing by doing so. Mugging, licking, mouthing or barking at the hand usually means the step is too hard — return to the place where the dog was confident, or take a short break. A sudden behaviour change or pain when reaching to the hand starts with your veterinarian. Growling, a teeth-snap or a bite history is a separate matter: it needs a certified behaviour professional's assessment, not harder training."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "noseTouch",
+      "pl": {
+        "title": "",
+        "instruction": "Trzymaj dłoń nieruchomo na wysokości nosa i nagradzaj każdy kontakt nosem.",
+        "setup": ["Cichy pokój", "Pies swobodnie stoi lub siedzi", "Dłoń otwarta i nieruchoma, na wysokości nosa psa"],
+        "reps": ["Potrzyj jedzeniem wewnętrzną stronę dłoni", "Wyciągnij dłoń i trzymaj ją nieruchomo", "Gdy pies dotknie jej nosem — oznacz i nagródź z tej samej dłoni"],
+        "note": "Na samym początku możesz nagradzać też powąchanie dłoni, żeby pies odkrył, że warto się nią zainteresować — punktowane powtórzenia liczą jednak tylko kontakt nosem. Nie przystawiaj dłoni do nosa psa i nie machaj nią: jeśli kontaktu nie ma, dłoń jest za daleko albo porusza się za dużo.",
+        "criterion": "Pies dotyka nosem nieruchomej dłoni."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Hold your palm still at nose height and pay every nose contact.",
+        "setup": ["A quiet room", "The dog standing or sitting freely", "Your palm open and still, at the dog's nose height"],
+        "reps": ["Rub a treat over the inside of your palm", "Hold the palm out and keep it still", "The moment the dog touches it with their nose — mark and reward from that same hand"],
+        "note": "At the very start you can also pay a sniff of the palm so the dog discovers it is worth investigating — but scored repetitions count nose contact only. Don't push your hand into the dog's face or wave it around: if there is no contact, the hand is either too far away or moving too much.",
+        "criterion": "The dog touches the still palm with their nose."
+      }
+    },
+    {
+      "ordinal": 2,
+      "pl": {
+        "title": "",
+        "instruction": "Trzymaj pustą dłoń nieruchomo, a jedzenie wydawaj z drugiej ręki.",
+        "setup": ["Cichy pokój", "Dłoń otwarta i nieruchoma", "Ręka z jedzeniem zostaje bez ruchu nisko przy Twoim biodrze"],
+        "reps": ["Wyciągnij pustą dłoń", "Oznacz kontakt nosem", "Nagródź z drugiej ręki albo z kieszeni"],
+        "note": "Jeśli pies zaczyna śledzić jedzenie w drugiej ręce zamiast dłoni, trzymaj tę rękę niżej i bliżej ciała — albo wróć do kroku, w którym jedzenie było na dłoni.",
+        "criterion": "Pies dotyka nosem pustej dłoni i odbiera nagrodę z drugiej ręki."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Hold an empty, still palm and pay from your other hand.",
+        "setup": ["A quiet room", "Your palm open and still", "The food hand held dead still, low at your own hip"],
+        "reps": ["Hold out the empty palm", "Mark the nose contact", "Reward from the other hand or from a pocket"],
+        "note": "If the dog starts following the food hand instead of the palm, keep that hand lower and closer to your body — or go back to the rung where food was on the palm.",
+        "criterion": "The dog touches the empty palm with their nose and takes the reward from your other hand."
+      }
+    },
+    {
+      "ordinal": 3,
+      "pl": {
+        "title": "",
+        "instruction": "Trzymaj dłoń tuż za zasięgiem stojącego psa i nagradzaj każdy krok w jej stronę; punktowana jest odpowiedź nosem.",
+        "setup": ["Cichy pokój z kawałkiem wolnej przestrzeni", "Pies stoi swobodnie"],
+        "reps": ["Wyciągnij dłoń tak, żeby sięgający pies musiał zrobić krok", "Poczekaj — pies musi sam zdecydować się na ruch", "Oznacz w chwili kontaktu nosem i nagródź"],
+        "note": "Nie zabieraj dłoni psu sprzed nosa i nie pozwalaj, żeby ją gonił. Odstaw ją o naprawdę kawałek: jeden krok dziś w zupełności wystarczy, bo dystans rośnie bardzo małymi kawałkami.",
+        "criterion": "Pies sam robi krok, żeby dotknąć nosem Twojej dłoni."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Keep the palm just beyond a standing dog's reach and pay every step toward it; the scored answer is the nose contact.",
+        "setup": ["A quiet room with a little free space", "The dog standing freely"],
+        "reps": ["Hold the palm out so that the dog has to step to reach it", "Wait — the dog has to choose to move", "Mark the instant of nose contact and reward"],
+        "note": "Don't snatch the palm away as the dog arrives, and don't let it turn into a chase game. Move it out by a real sliver: one step today is plenty, because distance grows in very small pieces.",
+        "criterion": "The dog takes a step of their own to touch your palm with their nose."
+      }
+    },
+    {
+      "ordinal": 4,
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «dotknij», pokaż dłoń i nagródź zaraz po kontakcie.",
+        "setup": ["Cichy pokój", "Dłoń na początku schowana, na przykład za plecami"],
+        "reps": ["Powiedz «dotknij» — raz", "Pokaż otwartą dłoń", "Gdy pies dotknie nosem — oznacz i nagródź z drugiej ręki"],
+        "note": "Hasło pada raz. Brak kontaktu nie jest nieposłuszeństwem: oznacz takie powtórzenie jako nieudane i w kolejnej próbie pokaż dłoń bliżej. Jeśli pies się odsuwa, skończ ćwiczenie — zestaw nie musi kończyć się sukcesem.",
+        "criterion": "Jedno «dotknij» i pokazana dłoń dają jeden kontakt nosem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say \"touch\", show your palm and pay right after contact.",
+        "setup": ["A quiet room", "Your palm starts out of sight, for example behind your back"],
+        "reps": ["Say \"touch\" — once", "Show the open palm", "When the dog's nose meets it — mark and reward from the other hand"],
+        "note": "The cue goes once. No contact is not disobedience: record that repetition as unsuccessful and show the palm closer on the next attempt. If the dog moves away, stop the session — a set does not have to end on a success.",
+        "criterion": "One \"touch\" plus the shown palm produces one nose contact."
+      }
+    }
+  ]
+}
