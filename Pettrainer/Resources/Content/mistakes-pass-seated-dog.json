@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Drugi pies wstaje lub zaczyna się niepokoić",
+      "why": "Może to oznaczać, że układ był za trudny; jeden ruch nie ustala przyczyny.",
+      "fix": "Zakończ próbę i odejdź, dając obu zespołom przerwę. Nie wymuszaj siedzenia ani bliższego mijania."
+    },
+    "en": {
+      "symptom": "The second dog stands or becomes worried",
+      "why": "The setup may have been too difficult; one movement does not establish the cause.",
+      "fix": "End the attempt and leave so both teams can take a break. Do not force a sit or closer pass."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Mój pies napina smycz lub ciągnie do drugiego psa",
+      "why": "Być może odstęp jest za mały lub ruch przed nim za szybki.",
+      "fix": "Spokojnie odejdź i zwiększ odległość; wróć do łatwiejszej próby tylko gdy oba psy są gotowe. Nie przyciągaj smyczą. Jeśli powtarza się szczekanie, rzucanie się, warczenie lub kłapanie, zakończ samodzielne próby i skonsultuj się z wykwalifikowanym behawiorystą."
+    },
+    "en": {
+      "symptom": "My dog tightens the lead or heads toward the other dog",
+      "why": "The gap may be too small or the movement before it too fast.",
+      "fix": "Leave calmly and increase distance; return to an easier attempt only when both dogs are ready. Do not pull with the lead. Repeated barking, lunging, growling or snapping means stop DIY attempts and consult a qualified behaviour professional."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies warczy, kłapie zębami albo zastyga",
+      "why": "Może za tym stać strach, ból lub frustracja, ale sam objaw nie ustala przyczyny.",
+      "fix": "Przerwij i rozdziel zespoły na bezpieczną odległość. Przy bólu lub nagłej zmianie najpierw lekarz weterynarii; agresja z historią pogryzienia wymaga certyfikowanego behawiorysty, nie kolejnej samodzielnej próby."
+    },
+    "en": {
+      "symptom": "The dog growls, snaps or freezes",
+      "why": "Fear, pain or frustration may be involved, but one sign cannot establish a cause.",
+      "fix": "Stop and separate the teams by a safe distance. Pain or a sudden change starts with your veterinarian; aggression with a bite history needs a certified behaviour professional, not another solo attempt."
+    }
+  }
+]

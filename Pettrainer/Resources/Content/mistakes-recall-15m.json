@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies nie wraca z większej odległości",
+      "why": "Może być dziś zbyt daleko albo otoczenie jest trudniejsze, niż wyglądało z bliska.",
+      "fix": "Spokojnie podejdź do psa; nie ciągnij go linką. Następnym razem wróć do krótszego dystansu bez zwiększania rozproszenia."
+    },
+    "en": {
+      "symptom": "The dog does not return from the longer distance",
+      "why": "The distance may be too much today, or the surroundings may be harder than they looked up close.",
+      "fix": "Walk over calmly; do not pull the dog with the line. Next time return to a shorter distance without increasing distraction."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies wraca, ale od razu odchodzi",
+      "why": "Być może powrót zbyt często oznaczał natychmiastowy koniec przyjemnych rzeczy.",
+      "fix": "Po powrocie nagródź raz, a po krótkiej przerwie ponownie przy sobie. Nie chwytaj psa za obrożę, żeby wymusić pozostanie."
+    },
+    "en": {
+      "symptom": "The dog returns but immediately leaves again",
+      "why": "Returning may too often have meant the immediate end of enjoyable things.",
+      "fix": "Reward once on arrival and again after a short pause beside you. Do not grab the collar to force the dog to stay."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Linka się plącze albo napina",
+      "why": "Może brakować miejsca lub zapasu linki na bezpieczny powrót.",
+      "fix": "Zatrzymaj próbę i rozplącz linkę bez szarpania. Wybierz krótszy odcinek i więcej wolnej przestrzeni; przy bólu albo nagłej zmianie chodu najpierw lekarz weterynarii."
+    },
+    "en": {
+      "symptom": "The line tangles or becomes tight",
+      "why": "There may not be enough room or slack for a safe return.",
+      "fix": "Stop the attempt and untangle the line without jerking. Choose a shorter stretch and more open space; pain or a sudden gait change starts with your veterinarian."
+    }
+  }
+]

@@ -1,0 +1,167 @@
+{
+  "id": "pass-person",
+  "category": "advanced",
+  "sortOrder": 27,
+  "pose": "stand",
+  "requires": [
+    "leash",
+    "side-switch"
+  ],
+  "gear": [
+    "lead",
+    "treats",
+    "helper"
+  ],
+  "names": {
+    "pl": {
+      "name": "minięcie przechodnia",
+      "description": "Pies na luźnej smyczy przechodzi po stronie dalszej od nadchodzącej osoby. Ćwiczycie tylko z kimś, kto zgodził się pomóc."
+    },
+    "en": {
+      "name": "pass an oncoming person",
+      "description": "The dog walks on a slack lead on the side away from an oncoming person. Practise only with someone who agreed to help."
+    }
+  },
+  "tagline": {
+    "pl": "Osoba mija, smycz jest luźna",
+    "en": "The person passes; the lead stays slack"
+  },
+  "safety": {
+    "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj przypadkowych przechodniów jako pomocników. Wybierz zgadzającą się dorosłą osobę, szeroką przestrzeń, bezpieczny odstęp i wyjście; pies idzie po stronie dalszej od niej. Wycofanie, zamarcie, napięcie smyczy lub wyraźny stres kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania ludzi.",
+    "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use unsuspecting passers-by as helpers. Choose a consenting adult, wide space, a safe gap and an exit; the dog walks on the far side. Withdrawal, freezing, lead tension or clear distress ends the attempt right away — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo passing practice."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "passPerson",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przejdź obok nieruchomej osoby pomagającej z dużym odstępem.",
+        "setup": [
+          "Znana osoba stoi przy szerokiej trasie",
+          "Pies po dalszej stronie, smycz luźna, wyjście wolne"
+        ],
+        "reps": [
+          "Przejdź krótką trasą, nagradzając przy boku",
+          "Oznacz jedno spokojne minięcie bez napięcia smyczy"
+        ],
+        "note": "Osoba jeszcze nie nadchodzi. Przy napięciu psa przerwij próbę i następnym razem zwiększ odstęp.",
+        "criterion": "Pies raz mija stojącą osobę z dużym odstępem, po dalszej stronie na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Walk past a still helper with ample space.",
+        "setup": [
+          "A familiar helper stands by a wide route",
+          "Dog on far side, lead slack, exit clear"
+        ],
+        "reps": [
+          "Walk a short route, rewarding at the dog's side",
+          "Mark one calm pass with no lead tension"
+        ],
+        "note": "The helper is not approaching yet. If the dog tenses, end the attempt and give more space next time.",
+        "criterion": "The dog passes a still person once at an ample gap, on the far side with a slack lead."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "passPerson",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Osoba idzie powoli z przeciwka daleko od Was; zrób kilka kroków po dalszej stronie.",
+        "setup": [
+          "Umówiona osoba rusza przewidywalnie z dużej odległości",
+          "Pies po dalszej stronie na szerokiej trasie"
+        ],
+        "reps": [
+          "Poproś osobę o powolny ruch z przeciwka",
+          "Przejdź kilka kroków na luźnej smyczy i oznacz, zanim odstęp się zmniejszy"
+        ],
+        "note": "To nie jest bliskie minięcie. Jeśli pies nie może przyjąć nagrody, odejdź i następnym razem ułatw ustawienie.",
+        "criterion": "Pies robi kilka kroków po stronie dalszej od nadchodzącej osoby z dużym odstępem i luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The helper approaches slowly from far away; take a few steps on the far side.",
+        "setup": [
+          "The agreed helper moves predictably from ample distance",
+          "Dog on the far side of a wide route"
+        ],
+        "reps": [
+          "Ask the helper to walk slowly towards you",
+          "Take a few slack-lead steps and mark before the gap narrows"
+        ],
+        "note": "This is not a close pass. If the dog cannot accept a reward, leave and make the setup easier next time.",
+        "criterion": "The dog takes a few steps on the far side of an oncoming person with ample distance and a slack lead."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "passPerson",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zrób jedno szerokie minięcie powoli nadchodzącej osoby.",
+        "setup": [
+          "Oboje uzgodniliście szeroką trasę i możliwość odejścia",
+          "Pies po dalszej stronie, bez napięcia smyczy"
+        ],
+        "reps": [
+          "Przejdź z psem po stronie dalszej, nagradzając obok niego",
+          "Oznacz, gdy osoba minie Was bez napięcia smyczy"
+        ],
+        "note": "Jedno minięcie to jedno powtórzenie; nie musisz zmniejszać odstępu ani szukać nieznanej osoby.",
+        "criterion": "Pies mija raz powoli nadchodzącą osobę po dalszej stronie, z dużym odstępem i luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Make one wide pass of the slowly oncoming helper.",
+        "setup": [
+          "Both of you agreed on a wide route and exit",
+          "Dog on the far side, lead slack"
+        ],
+        "reps": [
+          "Pass with the dog on the far side, rewarding beside them",
+          "Mark once the helper has passed with no lead tension"
+        ],
+        "note": "One pass is one repetition; you need not shrink the gap or find an unfamiliar person.",
+        "criterion": "The dog passes a slowly oncoming person once on the far side, with ample space and a slack lead."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "passPerson",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przy odstępie wygodnym dla psa miniecie nadchodzącą osobę po dalszej stronie.",
+        "setup": [
+          "Ta sama osoba zgadza się pomóc",
+          "Szeroka trasa z wyjściem, luźna smycz"
+        ],
+        "reps": [
+          "Ustaw psa po stronie dalszej przed podejściem osoby",
+          "Przejdź jedno minięcie, nagródź przy boku i oznacz spokojny koniec"
+        ],
+        "note": "Odstęp wyznacza komfort psa, nie jeden obowiązkowy metr. Aplikacja nie potwierdza zaliczenia kursu.",
+        "criterion": "Pies mija nadchodzącą osobę po stronie dalszej od niej na luźnej smyczy bez oznak stresu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "At a gap comfortable for the dog, pass the oncoming person on the far side.",
+        "setup": [
+          "The same person agrees to help",
+          "Wide route with an exit, slack lead"
+        ],
+        "reps": [
+          "Place the dog on the far side before the helper approaches",
+          "Make one pass, reward at their side and mark the calm finish"
+        ],
+        "note": "The dog's comfort sets the gap, not one mandatory metre. You can practise on your own with an agreed helper.",
+        "criterion": "The dog passes an oncoming person on the far side with a slack lead and no signs of distress."
+      }
+    }
+  ]
+}

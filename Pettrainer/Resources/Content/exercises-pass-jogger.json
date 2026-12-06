@@ -1,0 +1,167 @@
+{
+  "id": "pass-jogger",
+  "category": "advanced",
+  "sortOrder": 29,
+  "pose": "stand",
+  "requires": [
+    "leash",
+    "side-switch"
+  ],
+  "gear": [
+    "lead",
+    "treats",
+    "helper"
+  ],
+  "names": {
+    "pl": {
+      "name": "minięcie nadbiegającej osoby",
+      "description": "Pies na luźnej smyczy mija osobę biegnącą z przeciwka po stronie dalszej od niej. Najpierw ćwicz z dorosłą osobą, która zgodziła się poruszać przewidywalnie."
+    },
+    "en": {
+      "name": "pass an oncoming jogger",
+      "description": "The leashed dog passes an oncoming jogger on the far side with the lead slack. First practise with a consenting adult who moves predictably."
+    }
+  },
+  "tagline": {
+    "pl": "Ruch z przeciwka, bez pościgu",
+    "en": "Oncoming movement, no chase"
+  },
+  "safety": {
+    "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj nieznajomych biegaczy ani ruchu ulicznego do prób. Umów ruch dorosłej osoby pomagającej w szerokiej przestrzeni, z dużym odstępem i wyjściem; Twój pies jest po stronie dalszej na luźnej smyczy. Zastyganie, pogoń, szarpanie, wycofanie lub wyraźny stres kończą próbę od razu — odejdź spokojnie, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty zamiast samodzielnego mijania osób w ruchu.",
+    "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not test with unsuspecting joggers or near traffic. Agree the adult helper's movement in a wide space with ample distance and an exit; your dog stays on the far side with a slack lead. Freezing, chasing, pulling, withdrawal or clear distress ends the attempt immediately — leave calmly and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional instead of solo passing practice around moving people."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "passJogger",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Osoba pomagająca idzie z przeciwka daleko od Was; nagródź kilka kroków po dalszej stronie.",
+        "setup": [
+          "Umówiona osoba idzie powoli szeroką trasą",
+          "Pies po dalszej stronie, duży odstęp, smycz luźna"
+        ],
+        "reps": [
+          "Przejdź kilka kroków, gdy osoba idzie z przeciwka",
+          "Oznacz spokojny ruch i luźną smycz, potem odejdź"
+        ],
+        "note": "To jeszcze marsz, nie bieg. Jeśli pies się napina, zwiększ odstęp zamiast prosić osobę o szybszy ruch.",
+        "criterion": "Pies robi kilka kroków po dalszej stronie od idącej z przeciwka osoby przy dużym odstępie i luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The helper walks towards you far away; reward a few steps on the far side.",
+        "setup": [
+          "An agreed helper walks slowly on a wide route",
+          "Dog on far side, ample gap, lead slack"
+        ],
+        "reps": [
+          "Walk a few steps while the helper approaches",
+          "Mark calm movement and a slack lead, then leave"
+        ],
+        "note": "This is walking, not jogging yet. If the dog tenses, increase distance instead of asking the helper to speed up.",
+        "criterion": "The dog takes a few steps on the far side of a person walking towards them at ample distance with a slack lead."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "passJogger",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Osoba przez chwilę truchta daleko od Was; pies pozostaje po dalszej stronie na luźnej smyczy.",
+        "setup": [
+          "Pomagająca osoba zgadza się na krótki przewidywalny trucht",
+          "Najpierw ustal większy odstęp, gdy osoba nadal idzie; wyjście wolne"
+        ],
+        "reps": [
+          "Ustal większy odstęp podczas marszu, zanim zmienisz ruch",
+          "Przy tym samym odstępie poproś o krótki, wolny trucht na tej samej trasie"
+        ],
+        "note": "To przygotowanie nie obejmuje mijania z przeciwka — ten wariant jest w następnym kroku. Jeśli pies chce gonić lub odejść, skończ próbę.",
+        "criterion": "Pies robi kilka kroków po dalszej stronie od osoby truchtającej z daleka, z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The helper jogs briefly far away; the dog stays on the far side with the lead slack.",
+        "setup": [
+          "The helper agrees to a brief predictable jog",
+          "First establish a wider gap while the helper is still walking; exit clear"
+        ],
+        "reps": [
+          "Set the wider gap during walking before changing movement",
+          "At that same gap, ask for a brief slow jog on the same route"
+        ],
+        "note": "This preparation is not an oncoming pass; that variant is in the next step. If the dog wants to chase or leave, end the attempt.",
+        "criterion": "The dog takes a few steps on the far side of a distant jogging helper with a slack lead."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "passJogger",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zrób jedno szerokie minięcie osoby truchtającej z przeciwka.",
+        "setup": [
+          "Ustalona trasa powolnego truchtu osoby pomagającej",
+          "Duży odstęp, pies po stronie dalszej, wyjście wolne"
+        ],
+        "reps": [
+          "Poproś osobę o przewidywalny trucht z przeciwka",
+          "Przejdź po dalszej stronie na luźnej smyczy i oznacz po minięciu"
+        ],
+        "note": "Biegacz nie musi przyspieszać. Jeśli ruch staje się zbyt trudny, odejdź i w następnej próbie wróć do większego odstępu.",
+        "criterion": "Pies mija raz powoli truchtającą z przeciwka osobę po dalszej stronie, z dużym odstępem i luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Make one wide pass of a slowly oncoming jogger.",
+        "setup": [
+          "The helper's slow jogging route agreed in advance",
+          "Ample gap, dog on far side, exit clear"
+        ],
+        "reps": [
+          "Ask the helper to jog predictably toward the crossing point",
+          "Walk on the far side with a slack lead and mark after passing"
+        ],
+        "note": "The jogger need not speed up. If movement becomes too hard, leave and return to more space next time.",
+        "criterion": "The dog passes a slowly oncoming jogger once on the far side with ample distance and a slack lead."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "passJogger",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przy odstępie bezpiecznym dla psa miniecie nadbiegającą osobę po stronie dalszej.",
+        "setup": [
+          "Znana osoba i trasa uzgodnione wcześniej",
+          "Szeroka przestrzeń, pies po dalszej stronie, smycz luźna"
+        ],
+        "reps": [
+          "Rozpocznij tylko, gdy pies jest spokojny",
+          "Przejdź jedno minięcie z luźną smyczą, nagradzając przy boku; oznacz po przejściu"
+        ],
+        "note": "Nie ma obowiązkowej prędkości ani małego odstępu; zacznij od tempa wygodnego dla psa i szerokiej trasy.",
+        "criterion": "Pies mija osobę biegnącą z przeciwka po dalszej stronie na luźnej smyczy bez oznak stresu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "At a gap safe for the dog, pass the oncoming jogger on the far side.",
+        "setup": [
+          "A familiar helper and route agreed in advance",
+          "A wide space, dog on far side, lead slack"
+        ],
+        "reps": [
+          "Begin only when the dog is comfortable",
+          "Make one pass with a slack lead, reward beside the dog and mark after passing"
+        ],
+        "note": "No speed or small gap is required; start at a pace comfortable for the dog and use a wide route.",
+        "criterion": "The dog passes an oncoming jogger on the far side with a slack lead and no signs of distress."
+      }
+    }
+  ]
+}

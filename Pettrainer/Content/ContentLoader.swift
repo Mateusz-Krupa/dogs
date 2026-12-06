@@ -14,6 +14,8 @@ struct TrainingContent {
     let care: [CareRoutine]
     /// Puppy-start guides. Same exclusion as care: education, not scored work.
     let puppyGuides: [PuppyGuide]
+    /// Official dog goals for an optional educational view, never a legal pass state.
+    let zurichGoals: ZurichGoalSet?
     let mistakesByExerciseId: [String: [Mistake]]
     let environmentSet: EnvironmentSet
 
@@ -25,7 +27,8 @@ struct TrainingContent {
 
     init(environmentSet: EnvironmentSet, catalogue: [CatalogueEntry], nosework: [NoseworkActivity],
          mistakesByExerciseId: [String: [Mistake]], behaviour: [BehaviourIssue],
-         care: [CareRoutine], puppyGuides: [PuppyGuide] = []) {
+          care: [CareRoutine], puppyGuides: [PuppyGuide] = [],
+          zurichGoals: ZurichGoalSet? = nil) {
         self.environmentSet = environmentSet
         self.catalogue = catalogue
         self.nosework = nosework
@@ -33,6 +36,7 @@ struct TrainingContent {
         self.behaviour = behaviour
         self.care = care
         self.puppyGuides = puppyGuides
+        self.zurichGoals = zurichGoals
         self.exercisesById = Self.index(catalogue, by: \.id)
         self.noseworkById = Self.index(nosework, by: \.id)
         self.behaviourById = Self.index(behaviour, by: \.id)
@@ -190,6 +194,10 @@ enum ContentLoader {
         let puppyGuides = try CatalogueManifest.puppy.map {
             try PuppyGuideValidator.parseGuide(json($0, bundle: bundle), source: $0.source)
         }
+        let zurichGoals = try ZurichGoalsValidator.parse(
+            json(CatalogueManifest.zurichGoals, bundle: bundle),
+            source: CatalogueManifest.zurichGoals.source,
+            knownExerciseIds: Set(catalogue.map(\.id)))
         let environments = try EnvironmentValidator.parseEnvironmentSet(
             json(CatalogueManifest.environments, bundle: bundle),
             source: CatalogueManifest.environments.source
@@ -201,7 +209,8 @@ enum ContentLoader {
             mistakesByExerciseId: mistakesByExerciseId,
             behaviour: behaviour,
             care: care,
-            puppyGuides: puppyGuides
+            puppyGuides: puppyGuides,
+            zurichGoals: zurichGoals
         )
     }
 

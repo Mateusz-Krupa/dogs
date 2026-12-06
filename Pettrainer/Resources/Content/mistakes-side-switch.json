@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies nie chce przejść za Twoimi nogami",
+      "why": "Być może droga jest zbyt ciasna albo ręka znika za szybko z pola widzenia.",
+      "fix": "Zostań w miejscu, zwiększ odstęp i nagródź krótszy fragment łuku. Nie wpychaj psa między nogi i nie prowadź go smyczą."
+    },
+    "en": {
+      "symptom": "The dog will not go behind your legs",
+      "why": "The route may be too narrow, or the guiding hand may disappear from view too quickly.",
+      "fix": "Stand still, make more room and reward a shorter part of the arc. Do not squeeze the dog between your legs or steer with the lead."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies idzie tylko wtedy, gdy widzi smakołyk",
+      "why": "Może jeszcze polegać na widocznym jedzeniu zamiast na ruchu pustej dłoni.",
+      "fix": "Wróć do łatwego łuku; pokaż ten sam ruch pustą ręką i podaj nagrodę z drugiej, gdy pies dojdzie na drugą stronę."
+    },
+    "en": {
+      "symptom": "The dog only crosses when the treat is visible",
+      "why": "They may still rely on visible food rather than the empty-hand movement.",
+      "fix": "Return to an easy arc; show the same movement with an empty hand and reward from the other once the dog reaches the opposite side."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies sztywnieje przy zmianie strony",
+      "why": "Może to wynikać z dyskomfortu ruchu, ciasnego przejścia albo bólu; jedna reakcja nie rozstrzyga przyczyny.",
+      "fix": "Zatrzymaj ćwiczenie. Przy bólu, kulawiźnie lub nagłej zmianie ruchu najpierw lekarz weterynarii; nie zwiększaj trudności, żeby sprawdzić, co się stanie."
+    },
+    "en": {
+      "symptom": "The dog stiffens during a side change",
+      "why": "Movement discomfort, a narrow route or pain may be involved; one response cannot establish a cause.",
+      "fix": "Stop the exercise. With pain, lameness or a sudden change in movement, see your veterinarian first; do not make it harder to see what happens."
+    }
+  }
+]

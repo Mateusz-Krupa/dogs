@@ -18,6 +18,10 @@ struct ContentResource: Hashable {
 /// "renaming a file should never silently reorder the app" (load.ts).
 /// Adding an exercise that uses existing primitives = JSON + one line here.
 enum CatalogueManifest {
+    /// One educational map of the canton goals; not an exercise or DB seed.
+    static let zurichGoals = ContentResource(
+        source: "zurich/practice-goals.json", resourceName: "zurich-practice-goals")
+
     /// Every exercise file, in teaching order (mirrors EXERCISE_FILES).
     static let exercises: [ContentResource] = names(
         ["name", "sit", "look", "down", "stay", "come", "leave", "mat", "wait", "leash", "drop", "handling",
@@ -25,7 +29,9 @@ enum CatalogueManifest {
          // Batch two (2026-12-05): voluntary cooperation for care and travel.
          "muzzle", "chin-rest",
          // Batch three (2026-12-05): movement tricks and a flat paw target.
-         "spin", "weave", "tidy-toys", "paw-target"],
+         "spin", "weave", "tidy-toys", "paw-target",
+         "play-end", "stay-60", "recall-15m", "side-switch", "loose-lead-50m", "muzzle-10s",
+         "pass-person", "pass-seated-dog", "pass-jogger", "greeting-calm", "pass-moving-group"],
         folder: "exercises"
     )
 
@@ -42,6 +48,8 @@ enum CatalogueManifest {
         "touch", "u-turn", "back-up",
         "muzzle", "chin-rest",
         "spin", "weave", "tidy-toys", "paw-target",
+        "play-end", "stay-60", "recall-15m", "side-switch", "loose-lead-50m", "muzzle-10s",
+        "pass-person", "pass-seated-dog", "pass-jogger", "greeting-calm", "pass-moving-group",
     ].map { id in
         (id, ContentResource(source: "mistakes/\(id).json", resourceName: "mistakes-\(id)"))
     }

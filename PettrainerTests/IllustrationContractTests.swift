@@ -12,9 +12,9 @@ final class IllustrationContractTests: XCTestCase {
     func testEveryMotionHasMarksAndArrowsWithinVocabulary() {
         // Coverage baseline: 22 motions through batch one, six through batch two,
         // and twelve from batch three: four spin arcs, three weave routes, the empty
-        // box, the toy shapes and two paw shapes.
-        XCTAssertEqual(StepMotion.allCases.count, 41, "the motion vocabulary grew")
-        XCTAssertEqual(StepDiagramMarks.marks.count, 41, "MARKS lost or gained an entry")
+        // box, the toy shapes and two paw shapes; five controlled encounter routes.
+        XCTAssertEqual(StepMotion.allCases.count, 52, "the motion vocabulary grew")
+        XCTAssertEqual(StepDiagramMarks.marks.count, 52, "MARKS lost or gained an entry")
         XCTAssertTrue(StepDiagramMarks.completeCoverage,
                       "MARKS lost a motion during the port")
         // Arrow sets must name real motions that actually have curves.
@@ -50,7 +50,7 @@ final class IllustrationContractTests: XCTestCase {
     }
 
     func testMotionByExerciseMatchesBaseline() {
-        XCTAssertEqual(MotionByExercise.values.count, 21)
+        XCTAssertEqual(MotionByExercise.values.count, 32)
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "sit"), .up)
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "handling"), .contact)
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "leash"), .away)
@@ -68,6 +68,12 @@ final class IllustrationContractTests: XCTestCase {
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "weave"), .weavePass)
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "tidy-toys"), .toyHold)
         XCTAssertEqual(MotionByExercise.motion(forExerciseId: "paw-target"), .pawTarget)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "play-end"), .playEndHeld)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "stay-60"), .hold)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "recall-15m"), .recallRoute)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "side-switch"), .sideSwitchLR)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "loose-lead-50m"), .slackWalk)
+        XCTAssertEqual(MotionByExercise.motion(forExerciseId: "muzzle-10s"), .muzzleTarget)
         XCTAssertNil(MotionByExercise.motion(forExerciseId: "ghost"))
     }
 
@@ -106,7 +112,8 @@ final class IllustrationContractTests: XCTestCase {
         XCTAssertEqual(StepDiagramMarks.foodDots,
                        [.up, .down, .draw, .away, .leg, .swap, .toss, .halfTurn,
                         .muzzleApproach, .chinRest, .spinLeftPartial, .spinRightPartial,
-                        .spinLeft, .spinRight, .weavePass, .weaveAround, .weaveEight],
+                         .spinLeft, .spinRight, .weavePass, .weaveAround, .weaveEight,
+                         .sideSwitchLR, .sideSwitchRL],
                        "the food-marker vocabulary changed")
         for motion in StepDiagramMarks.foodDots {
             XCTAssertEqual(StepDiagramMarks.dotPaint(motion, stage: .lure), .treat,
@@ -398,5 +405,43 @@ final class IllustrationContractTests: XCTestCase {
         XCTAssertEqual(chin.steps.map { StepDiagramMarks.spoke(sound: $0.sound, stage: LureStages.stage(
             exerciseId: "chin-rest", stepOrdinal: $0.ordinal)) }, [false, false, false, false, true, true],
                        "the cue arrives at rung 5, and rungs 3–4 say nothing")
+    }
+
+    func testZurichSkillGapMarksKeepObjectsAndDogRoutesHonest() {
+        let stages: [DiagramStage] = [.lure, .emptyHand, .verbal]
+        for stage in stages {
+            for motion in [StepMotion.playEndHeld, .playEndSetAside, .recallRoute, .slackWalk] {
+                XCTAssertEqual(StepDiagramMarks.dotPaint(motion, stage: stage), .none,
+                               "\(motion) has no food lure or false hand marker")
+            }
+            XCTAssertTrue(StepDiagramMarks.drawsHeldPlayToy(.playEndHeld))
+            XCTAssertFalse(StepDiagramMarks.drawsSetAsidePlayToy(.playEndHeld))
+            XCTAssertTrue(StepDiagramMarks.drawsSetAsidePlayToy(.playEndSetAside))
+            XCTAssertFalse(StepDiagramMarks.drawsHeldPlayToy(.playEndSetAside))
+            XCTAssertTrue(StepDiagramMarks.drawsSlackLead(.slackWalk))
+            XCTAssertTrue(StepDiagramMarks.showsArrow(.recallRoute, stage: stage),
+                          "the dog returns, never pulled by the long line")
+            XCTAssertTrue(StepDiagramMarks.showsArrow(.slackWalk, stage: stage))
+            XCTAssertFalse(StepDiagramMarks.lureArrows.contains(.recallRoute))
+            XCTAssertFalse(StepDiagramMarks.lureArrows.contains(.slackWalk))
+        }
+        XCTAssertEqual(StepDiagramMarks.dotPaint(.sideSwitchLR, stage: .lure), .treat)
+        XCTAssertEqual(StepDiagramMarks.dotPaint(.sideSwitchRL, stage: .emptyHand), .hollow)
+        XCTAssertTrue(StepDiagramMarks.showsArrow(.sideSwitchLR, stage: .emptyHand))
+        XCTAssertTrue(StepDiagramMarks.showsArrow(.sideSwitchRL, stage: .emptyHand))
+        XCTAssertFalse(StepDiagramMarks.lureArrows.contains(.sideSwitchLR))
+        XCTAssertFalse(StepDiagramMarks.lureArrows.contains(.sideSwitchRL))
+        XCTAssertNotEqual(StepDiagramMarks.marks[.sideSwitchLR]?.curve,
+                          StepDiagramMarks.marks[.sideSwitchRL]?.curve,
+                          "left/right paths cannot be the same arrow")
+    }
+
+    func testEncounterDiagramsKeepTheDogWithItsHandlerAndSeparateHelpers() {
+        for motion in [StepMotion.passPerson, .passSeatedDog, .passJogger,
+                       .greetingCalm, .passMovingGroup] {
+            XCTAssertTrue(StepDiagramMarks.drawsEncounterHelpers(motion))
+            XCTAssertTrue(StepDiagramMarks.drawsHandlerBesideDog(motion))
+        }
+        XCTAssertFalse(StepDiagramMarks.drawsEncounterHelpers(.slackWalk))
     }
 }

@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies chce pobiec za biegaczem",
+      "why": "Szybki ruch może być dla niego zbyt pobudzający na tym dystansie.",
+      "fix": "Przerwij próbę i odejdź, nie szarp smyczy. Następnym razem wróć do spokojnego marszu osoby pomagającej lub zwiększ odstęp."
+    },
+    "en": {
+      "symptom": "The dog tries to chase the jogger",
+      "why": "Fast movement may be too exciting at this distance.",
+      "fix": "End the attempt and leave without jerking the lead. Next time return to the helper walking or increase the gap."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Osoba biegnie szybciej niż było umówione",
+      "why": "Ustawienie może stać się mniej przewidywalne, niż pies potrafi dziś znieść.",
+      "fix": "Zakończ próbę i poproś o wolniejszy, uzgodniony ruch przy kolejnym podejściu. Nie używaj nieznanego biegacza."
+    },
+    "en": {
+      "symptom": "The helper runs faster than agreed",
+      "why": "The setup may have become less predictable than the dog can handle today.",
+      "fix": "End the attempt and ask for slower, agreed movement next time. Do not use an unsuspecting jogger."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zastyga albo nagle odmawia ruchu",
+      "why": "Może się obawiać ruchu lub odczuwać ból; jedna reakcja nie wyjaśnia przyczyny.",
+      "fix": "Odejdź i skończ trening. Przy bólu lub nagłej zmianie zachowania najpierw lekarz weterynarii; przy agresji z historią pogryzienia — certyfikowany behawiorysta."
+    },
+    "en": {
+      "symptom": "The dog freezes or suddenly will not move",
+      "why": "Movement may worry them or pain may be involved; one response does not establish the cause.",
+      "fix": "Leave and stop training. Pain or a sudden behaviour change starts with your veterinarian; aggression with a bite history needs a certified behaviour professional."
+    }
+  }
+]

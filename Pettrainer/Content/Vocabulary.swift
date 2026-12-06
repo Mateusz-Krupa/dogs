@@ -121,4 +121,17 @@ enum StepMotion: String, CaseIterable {
     case toyToBoxPoint // the same route with the owner’s pointing hand still there
     case pawTarget // a paw meeting a flat target on the floor: no lure, no platform
     case pawTargetPointed // that target plus the pointing hand the criterion keeps
+    // Zurich skill gaps. Permanent objects and dog routes must not be painted
+    // as lure food; only the side-switch guide fades from filled to hollow.
+    case playEndHeld // a still toy in the handler's hand during a voluntary pause
+    case playEndSetAside // the toy aside and hands empty after voluntary release
+    case recallRoute // a dog travelling toward the handler, never pulled by the line
+    case sideSwitchLR // the dog crosses behind the handler, left to right
+    case sideSwitchRL // the mirrored dog route, right to left
+    case slackWalk // dog and handler travel on a slack lead, not a food lure
+    case passPerson // handler and dog pass a person together, dog on far side
+    case passSeatedDog // handler and dog pass a seated dog team at distance
+    case passJogger // handler and dog pass a moving jogger, dog on far side
+    case greetingCalm // handler greets while dog waits calmly on the far side
+    case passMovingGroup // open pass alongside a group moving on one side
 }

@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies nadal łapie zabawkę po zatrzymaniu ruchu",
+      "why": "Bywa, że przerwa pojawiła się za późno, gdy zabawa była już bardzo pobudzająca.",
+      "fix": "Skończ próbę spokojnie, a następnym razem baw się krócej i zrób przerwę wcześniej. Nie ciągnij zabawki ani nie karz psa."
+    },
+    "en": {
+      "symptom": "The dog keeps grabbing the toy after it stops",
+      "why": "The pause may have come too late, after play had already become very exciting.",
+      "fix": "End the attempt calmly; next time play for less time and pause earlier. Do not pull the toy or punish the dog."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies puszcza zabawkę, ale od razu napiera na moje ręce",
+      "why": "Może oczekiwać, że tylko Twoje ręce uruchamiają zabawę od nowa.",
+      "fix": "Odłóż zabawkę bez szarpania, pokaż puste dłonie i zaproponuj inną spokojną nagrodę. Jeśli pies się nie uspokaja, zakończ tę sesję."
+    },
+    "en": {
+      "symptom": "The dog releases the toy but immediately crowds my hands",
+      "why": "They may expect your hands alone to restart the game.",
+      "fix": "Set the toy aside without tugging, show empty hands and offer another calm reward. If the dog cannot settle, end this session."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies sztywnieje lub warczy, gdy zabawa się kończy",
+      "why": "Może to wskazywać na dyskomfort albo obronę zabawki; sama reakcja nie ustala przyczyny.",
+      "fix": "Zakończ trening, nie odbieraj niczego siłą. Przy bólu albo nagłej zmianie najpierw lekarz weterynarii; przy agresji z historią pogryzienia lub nasilającej się obronie zabawki skonsultuj certyfikowanego behawiorystę."
+    },
+    "en": {
+      "symptom": "The dog stiffens or growls when play ends",
+      "why": "This may point to discomfort or guarding the toy; the response alone does not establish a cause.",
+      "fix": "End training and take nothing by force. With pain or a sudden change, see your veterinarian first; with aggression and a bite history or escalating toy guarding, consult a certified behaviour professional."
+    }
+  }
+]

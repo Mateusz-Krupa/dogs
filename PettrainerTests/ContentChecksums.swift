@@ -161,5 +161,53 @@ enum ContentChecksums {
             "6ab7bb8f813f18b03df10b33aa4d7826986fad8df4efbd8ed19e3e4c1b302975",
         "puppy/puppy-toilet.json":
             "06ce541e5ded3eb353dbc04ae756712734e880c9be05a3da9c5d63a0be5cd945",
+        // Optional offline Zurich goal map: educational preparation, not course completion.
+        "zurich/practice-goals.json":
+            "310e350c571f1499196fe797212480c737bca60da3d77717ba7a9ddd9b6901c8",
+        // Zurich skill-gap exercises: exact bytes approved at the bilingual copy gate.
+        "exercises/play-end.json":
+            "075c27595cf62d35f8918151bc5ca5e6fa43a68ad43f6235bec7ae0d99f8d0b8",
+        "mistakes/play-end.json":
+            "9495def3cb5de88f7d203065567898cd2a496f8786c99dec3ecca794592f18d6",
+        "exercises/stay-60.json":
+            "de6c4638e95d5c61384d7b2e7df791fd4359dfb6b3973c87cdf6c2018048dce6",
+        "mistakes/stay-60.json":
+            "2f17e101577a1d49d63e5ffc4a8a8a0ba22163fa1c4669408e0c413eefa4ff06",
+        "exercises/recall-15m.json":
+            "ff239dc761c05f7f9e7e9452c7e888828c99cfdfeb4f19c6fd3e071f6bf8717f",
+        "mistakes/recall-15m.json":
+            "9fea6e0075f87819abea629641b8512226e2f7d6019a3c215cfbca3e6b895180",
+        "exercises/side-switch.json":
+            "c192694079b6dc24d774a01a86770caf7dd9454436653474ff5772fb318e89f6",
+        "mistakes/side-switch.json":
+            "d1ce3c036d7be28bd31128e0587e97db348b5fd577b2221c5c65d31483ec4bb8",
+        "exercises/loose-lead-50m.json":
+            "849a9b5b7565b80a7f4b82a4661852230f85d052bb44e585c577129a1958bb7e",
+        "mistakes/loose-lead-50m.json":
+            "d75a43db3a38ac31b628bc6ad5615705a21d4f729ee66c1f73505a2ab7309763",
+        "exercises/muzzle-10s.json":
+            "b733762a1ed1420bf64a057267b88a5c0a88b6d2ba4bbe6a4b93b5b9bc2976aa",
+        "mistakes/muzzle-10s.json":
+            "b4ed3717b375fcc304483d9ae9dcb353d8d943dd97454b721c4e5e0ef3a584f7",
+        "exercises/pass-person.json":
+            "637d69a22c719d4018e91c46afdff11f23cf8e35f83255d6bfde1696f42b711d",
+        "mistakes/pass-person.json":
+            "9ea2d45cbdb52d1da29dbbf7f5a0bd0906710be25f810c8a3ea26310ddc4235c",
+        "exercises/pass-seated-dog.json":
+            "aa61d94c1efc6b9ee5b0c1830f6501a2f428edcf6b6bd0d7cda03b0f25bd6b3e",
+        "mistakes/pass-seated-dog.json":
+            "b2e0aa6401ac85ee5f2a2ed779d8630eafd55f59d229743f2839fe8c1cd85601",
+        "exercises/pass-jogger.json":
+            "c91c097b47f75edd64bff11d36e78b3b3035f857472d3496e52e9f3148e6b434",
+        "mistakes/pass-jogger.json":
+            "090c659353fc828cc0d8812f328c6aeeaf711353d5182675459658aca2ebde14",
+        "exercises/greeting-calm.json":
+            "d9e3791e9f88002181e25141b9fabf5ba9f7662bbd0fcdc43d9953661d8d8fa4",
+        "mistakes/greeting-calm.json":
+            "107c22fde893d5cf098d9728fccbccbb47b723e75b4ce5239e41ca2359adf26a",
+        "exercises/pass-moving-group.json":
+            "9f0bfa2315f3c58293015ba89c4e0f02c7b5f37cbbfe703c7f0fe20161dca010",
+        "mistakes/pass-moving-group.json":
+            "742f1cc370c05de202853c2ae777256613904f54a418662c55d711bf57f1a6d0",
     ]
 }

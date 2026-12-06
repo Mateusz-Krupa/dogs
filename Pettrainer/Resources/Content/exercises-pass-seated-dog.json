@@ -1,0 +1,167 @@
+{
+  "id": "pass-seated-dog",
+  "category": "advanced",
+  "sortOrder": 28,
+  "pose": "stand",
+  "requires": [
+    "leash",
+    "side-switch"
+  ],
+  "gear": [
+    "lead",
+    "treats",
+    "helper"
+  ],
+  "names": {
+    "pl": {
+      "name": "minięcie osoby z siedzącym psem",
+      "description": "Pies na luźnej smyczy mija drugiego opiekuna z siedzącym przy nim psem, pozostając po stronie dalszej. Oba zespoły muszą móc spokojnie odejść."
+    },
+    "en": {
+      "name": "pass a person with a seated dog",
+      "description": "On a slack lead, the dog passes another handler with a dog sitting beside them, staying on the far side. Both teams must be able to leave calmly."
+    }
+  },
+  "tagline": {
+    "pl": "Dwa zespoły, bez przymusu",
+    "en": "Two teams, no forced contact"
+  },
+  "safety": {
+    "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj nieznanego psa do próby. Ćwicz tylko z drugim opiekunem, który się zgodził, i z psem spokojnym na smyczy, w szerokiej przestrzeni z dużym odstępem oraz wyjściem. Twój pies jest po stronie dalszej; nigdy nie zbliżaj obu psów nos w nos. Jeśli którykolwiek pies wstaje, napina się, zastyga, warczy lub chce odejść, zakończ próbę bez szarpania i nie kończ na siłę pięciu powtórzeń. Podejrzenie bólu lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania psów.",
+    "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use an unfamiliar dog as a test. Practise only with a consenting second handler and a calm leashed dog, in wide space with ample distance and an exit. Your dog stays on the far side; never bring the two dogs nose to nose. If either dog stands, tenses, freezes, growls or wants to leave, end the attempt without jerking and do not force five repetitions to finish. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice passing dogs."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "passSeatedDog",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Z daleka zobacz osobę z siedzącym psem i nagródź spokojne pozostanie po dalszej stronie.",
+        "setup": [
+          "Drugi opiekun zgadza się pomóc, jego pies spokojnie siedzi na smyczy",
+          "Duży odstęp i wolna droga odejścia dla obu zespołów"
+        ],
+        "reps": [
+          "Stań daleko ze swoim psem po stronie dalszej",
+          "Oznacz spokojną chwilę na luźnej smyczy i odejdź, nie podchodząc bliżej"
+        ],
+        "note": "To przygotowanie bez mijania. Gdy drugi pies wstaje lub którykolwiek pies się napina, przerwij próbę.",
+        "criterion": "Twój pies spokojnie obserwuje z wybranego, dużego odstępu po stronie dalszej od drugiego opiekuna i jego siedzącego psa, na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "See the person with a seated dog from far away and reward staying calm on the far side.",
+        "setup": [
+          "The second handler agrees to help, their calm dog sits on a lead",
+          "Ample distance and a clear exit for both teams"
+        ],
+        "reps": [
+          "Stand far away with your dog on the far side",
+          "Mark a calm moment on a slack lead and leave without moving closer"
+        ],
+        "note": "This prepares without passing. If the second dog stands or either dog tenses, end the attempt.",
+        "criterion": "Your dog calmly observes from a chosen ample gap on the side away from the other handler and their seated dog, with a slack lead."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "passSeatedDog",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przejdź kilka kroków z daleka równolegle do drugiego zespołu.",
+        "setup": [
+          "Drugi pies spokojnie siedzi przy opiekunie",
+          "Szeroka równoległa trasa, Twój pies po stronie dalszej"
+        ],
+        "reps": [
+          "Przejdź kilka kroków szeroką trasą, nagradzając luźną smycz",
+          "Oznacz spokojny ruch i odejdź, zanim zmniejszy się odstęp"
+        ],
+        "note": "Jeśli pies szczeka, rzuca się, warczy lub nie może się odwrócić, zakończ samodzielne próby i skonsultuj się z wykwalifikowanym behawiorystą; nie wracaj po prostu do łatwiejszego bodźca.",
+        "criterion": "Pies idzie kilka kroków równolegle z dużego odstępu, po dalszej stronie od osoby z siedzącym psem i na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Walk a few parallel steps far from the other team.",
+        "setup": [
+          "The second dog calmly sits by their handler",
+          "A wide parallel route, your dog on the far side"
+        ],
+        "reps": [
+          "Walk a few steps on the wide route, rewarding a slack lead",
+          "Mark calm movement and leave before the gap narrows"
+        ],
+        "note": "If the dog barks, lunges, growls or cannot turn away, stop DIY attempts and consult a qualified behaviour professional; do not simply return to an easier trigger attempt.",
+        "criterion": "The dog walks a few parallel steps at an ample gap, on the side away from the person with a seated dog and with a slack lead."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "passSeatedDog",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zrób jedno szerokie minięcie osoby z siedzącym psem, bez kontaktu między psami.",
+        "setup": [
+          "Oba zespoły uzgodniły szeroki odstęp i wyjście",
+          "Drugi pies siedzi, Twój jest po dalszej stronie"
+        ],
+        "reps": [
+          "Przejdź szeroką trasą z luźną smyczą, nagradzając przy boku",
+          "Oznacz po jednym minięciu, jeśli oba psy są nadal spokojne"
+        ],
+        "note": "Jedno minięcie to jedna próba. Jeśli nie ma szerokiej bezpiecznej trasy, pomiń ją; nie wymuszaj siedzenia drugiego psa.",
+        "criterion": "Pies raz mija osobę z siedzącym psem przy dużym odstępie, po dalszej stronie na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Make one wide pass of the person with a seated dog, with no dog-to-dog contact.",
+        "setup": [
+          "Both teams agreed on a wide gap and an exit",
+          "The other dog sits, yours stays on the far side"
+        ],
+        "reps": [
+          "Walk the wide route with a slack lead, rewarding at your side",
+          "Mark after one pass if both dogs remain calm"
+        ],
+        "note": "One pass is one attempt. If there is no safe wide route, skip it; never force the other dog to sit.",
+        "criterion": "The dog passes a person with a seated dog once at an ample gap, on the far side with a slack lead."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "passSeatedDog",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przy odstępie wygodnym dla obu psów spokojnie miniecie drugi zespół.",
+        "setup": [
+          "Umówiony drugi zespół może przerwać w każdej chwili",
+          "Szeroka droga, Twój pies po dalszej stronie, smycz luźna"
+        ],
+        "reps": [
+          "Przejdź bez zbliżania psów nos w nos, nagradzając przy boku",
+          "Oznacz po minięciu, jeśli drugi pies wciąż siedzi i oba są spokojne"
+        ],
+        "note": "Odstęp wyznacza gotowość obu psów, nie arbitralna liczba metrów. Możesz ćwiczyć samodzielnie z umówioną osobą pomagającą.",
+        "criterion": "Pies mija osobę z siedzącym psem po dalszej stronie na luźnej smyczy; oba psy pozostają spokojne."
+      },
+      "en": {
+        "title": "",
+        "instruction": "At a gap comfortable for both dogs, calmly pass the other team.",
+        "setup": [
+          "The consenting second team can stop at any time",
+          "Wide route, your dog on the far side, lead slack"
+        ],
+        "reps": [
+          "Pass without bringing the dogs nose to nose, rewarding at your side",
+          "Mark after passing if the other dog remains seated and both are calm"
+        ],
+        "note": "Both dogs' readiness sets the gap, not an arbitrary number of metres. You can practise on your own with an agreed helper.",
+        "criterion": "The dog passes a person with a seated dog on the far side with a slack lead; both dogs remain calm."
+      }
+    }
+  ]
+}

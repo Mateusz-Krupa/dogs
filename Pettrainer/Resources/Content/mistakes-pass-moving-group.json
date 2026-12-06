@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Ludzie zbliżają się i zamykają przejście",
+      "why": "Może to oznaczać, że układ stał się zbyt ciasny i nieprzewidywalny.",
+      "fix": "Zatrzymaj ruch grupy, odejdź szeroką drogą i zakończ próbę. Nie przeprowadzaj psa przez ciasny szpaler."
+    },
+    "en": {
+      "symptom": "The people move closer and close the route",
+      "why": "The setup may have become too narrow and unpredictable.",
+      "fix": "Ask the group to stop, leave by the wide exit and end the attempt. Never move the dog through a tight corridor."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies przestaje przyjmować nagrody lub zastyga",
+      "why": "Może być przeciążony ruchem albo odczuwać ból; sama reakcja nie daje diagnozy.",
+      "fix": "Przerwij i odejdź. Przy bólu lub nagłej zmianie najpierw lekarz weterynarii; przy agresji z historią pogryzienia — certyfikowany behawiorysta, nie ponowna samodzielna próba."
+    },
+    "en": {
+      "symptom": "The dog stops taking rewards or freezes",
+      "why": "The movement may be overwhelming or pain may be involved; the response is not a diagnosis.",
+      "fix": "Stop and leave. Pain or a sudden change starts with your veterinarian; aggression with a bite history needs a certified behaviour professional, not another solo attempt."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Nie mogę zebrać grupy z wolną drogą odejścia",
+      "why": "Być może to miejsce lub układ osób nie nadaje się do bezpiecznej praktyki.",
+      "fix": "Nie próbuj tego w przypadkowym tłumie. Pomiń to ćwiczenie albo wybierz łatwiejszą wersję z mniejszą liczbą umówionych osób w otwartej przestrzeni."
+    },
+    "en": {
+      "symptom": "I cannot arrange a group with an open exit",
+      "why": "The place or arrangement may not be suitable for safe practice.",
+      "fix": "Do not try it in an unsuspecting crowd. Skip the exercise or practise an easier version with fewer consenting helpers in a wide space."
+    }
+  }
+]

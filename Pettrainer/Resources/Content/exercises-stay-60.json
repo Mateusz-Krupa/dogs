@@ -1,0 +1,209 @@
+{
+  "id": "stay-60",
+  "category": "impulse_control",
+  "sortOrder": 22,
+  "pose": "stand",
+  "requires": [
+    "stay"
+  ],
+  "gear": [
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "zostań przez minutę",
+      "description": "Pies sam wybiera wygodną pozycję — stoi, siedzi lub leży — i pozostaje w niej coraz dłużej. Opiekun stoi blisko; tutaj ćwiczymy czas, a nie oddalanie się."
+    },
+    "en": {
+      "name": "stay for a minute",
+      "description": "The dog chooses a comfortable position — standing, sitting or lying down — and remains there for longer. The handler stays close; this exercise builds duration, not distance away from the dog."
+    }
+  },
+  "tagline": {
+    "pl": "Dowolna pozycja, spokojny czas",
+    "en": "Any comfortable position, an easy pace"
+  },
+  "safety": {
+    "pl": "Przerwij próbę od razu, gdy pies się wycofuje, zastyga, jest wyraźnie zestresowany albo zmienia pozycję, bo jest mu niewygodnie; nie trzeba kończyć pięciu powtórzeń. Nie sadzaj ani nie przytrzymuj psa, żeby dotrwał do czasu. Ból, sztywnienie lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie mocniejszego nacisku. Obraz stojącego psa to tylko przykład — siedzenie i leżenie są tak samo dopuszczalne.",
+    "en": "End the attempt immediately if the dog withdraws, freezes, is clearly distressed or changes position because they are uncomfortable; there is no need to finish five repetitions. Do not put the dog into a sit or hold them in place to run out the clock. Pain, stiffness or a sudden change in movement starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not more pressure. The standing dog in the picture is only an example — sitting and lying down count equally."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "hold",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Pozwól psu wybrać wygodną pozycję; powiedz raz «zostań» i nagródź dziesięć sekund spokojnego pozostawania w niej.",
+        "setup": [
+          "Cichy pokój, opiekun blisko psa",
+          "Pies sam wybiera stanie, siad albo leżenie",
+          "Nagroda gotowa do podania przy psie"
+        ],
+        "reps": [
+          "Gdy pies wybierze pozycję, powiedz «zostań» raz",
+          "Od tej chwili policz spokojnie dziesięć sekund",
+          "Wróć do psa, jeśli się poruszyłeś, oznacz i nagródź w wybranej pozycji"
+        ],
+        "note": "Nie wymagaj siadu tylko dlatego, że tak wygląda poprzednie ćwiczenie. Jeśli pies wstaje wcześniej, następnym razem nagródź krótszą chwilę; nie poprawiaj go ręką. Jeśli 10 sekund jest jeszcze za trudne, ćwicz krótsze przygotowawcze przerwy; nie zaliczaj ich jako tego kroku.",
+        "criterion": "Po jednym «zostań» pies pozostaje przez 10 sekund w samodzielnie wybranej pozycji."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Let the dog choose a comfortable position; say “stay” once and reward ten calm seconds in it.",
+        "setup": [
+          "A quiet room, the handler close to the dog",
+          "The dog chooses standing, sitting or lying down",
+          "A reward ready to deliver beside the dog"
+        ],
+        "reps": [
+          "Once the dog chooses a position, say “stay” once",
+          "Only then count ten calm seconds",
+          "Return to the dog if you moved, mark and reward in the chosen position"
+        ],
+        "note": "Do not demand a sit just because the earlier exercise starts there. If the dog gets up sooner, reward a shorter pause next time; do not reposition them by hand. If ten seconds is still too much, practise shorter preparatory pauses; do not score them as this rung.",
+        "criterion": "After one “stay”, the dog remains in their freely chosen position for 10 seconds."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "hold",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "W tej samej spokojnej sytuacji poproś o 20 sekund, przeplatając je łatwiejszymi próbami.",
+        "setup": [
+          "Opiekun nadal stoi blisko",
+          "Pozycja wybrana przez psa, bez ustawiania go ręką"
+        ],
+        "reps": [
+          "Powiedz «zostań» raz, gdy pies sam zajmie pozycję",
+          "Policz 20 sekund dopiero od tego momentu",
+          "Wróć, oznacz i nagródź, zanim poprosisz o swobodne poruszenie się"
+        ],
+        "note": "Między dłuższymi próbami wracaj do krótszych. Jeśli pies się ruszy, przerwij tę próbę bez sygnału błędu i następnym razem skróć czekanie.",
+        "criterion": "Po jednym «zostań» pies pozostaje w wybranej pozycji przez 20 sekund."
+      },
+      "en": {
+        "title": "",
+        "instruction": "In the same calm setting, ask for 20 seconds and mix in easier attempts.",
+        "setup": [
+          "The handler still stands close",
+          "The dog's own chosen position, not placed there by hand"
+        ],
+        "reps": [
+          "Say “stay” once when the dog takes their position",
+          "Count 20 seconds only from that moment",
+          "Return, mark and reward before inviting the dog to move freely"
+        ],
+        "note": "Mix shorter attempts between longer ones. If the dog moves, end this attempt without an error signal and shorten the wait next time.",
+        "criterion": "After one “stay”, the dog remains in the chosen position for 20 seconds."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "hold",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Proś o 30 sekund, nie dodając odległości ani nowych bodźców.",
+        "setup": [
+          "Ten sam cichy pokój i bliska odległość",
+          "Pies sam wybiera wygodną pozycję"
+        ],
+        "reps": [
+          "Powiedz «zostań» raz po wyborze pozycji",
+          "Policz 30 sekund bez oddalania się",
+          "Oznacz i nagródź przy psie, gdy nadal spokojnie pozostaje"
+        ],
+        "note": "Czas rośnie, ale wszystko inne pozostaje łatwe. Jeśli pozycja przestaje być wygodna, zakończ próbę i pozwól psu odpocząć.",
+        "criterion": "Pies pozostaje przez 30 sekund w swojej wybranej pozycji, a opiekun jest blisko."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Ask for 30 seconds without adding distance or a new distraction.",
+        "setup": [
+          "The same quiet room and close distance",
+          "The dog chooses a comfortable position themselves"
+        ],
+        "reps": [
+          "Say “stay” once after the position is chosen",
+          "Count 30 seconds without moving away",
+          "Mark and reward beside the dog while they remain comfortable"
+        ],
+        "note": "Time grows while everything else stays easy. If the position stops being comfortable, end the attempt and let the dog rest.",
+        "criterion": "The dog remains in their chosen position for 30 seconds while the handler stays close."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "hold",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Wydłuż spokojne pozostawanie do 45 sekund, z krótszymi próbami między długimi.",
+        "setup": [
+          "Cicho, bez nowego rozproszenia",
+          "Pies w swojej wybranej pozycji, opiekun blisko"
+        ],
+        "reps": [
+          "Powiedz «zostań» raz, gdy pies zajmie pozycję",
+          "Policz 45 sekund od tej chwili",
+          "Oznacz i nagródź przy psie, gdy nadal pozostaje spokojny"
+        ],
+        "note": "Nie rób pięciu kolejnych długich prób tylko dlatego, że zestaw ma pięć pól. Jeśli pies chce odejść, skończ i wróć do krótszego czasu kiedy indziej.",
+        "criterion": "Pies pozostaje w wybranej pozycji przez 45 sekund bez przymusu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Build the calm stay to 45 seconds, with shorter attempts between longer ones.",
+        "setup": [
+          "Quiet, with no new distraction",
+          "The dog in their chosen position, the handler close"
+        ],
+        "reps": [
+          "Say “stay” once after the dog settles into position",
+          "Count 45 seconds from then",
+          "Mark and reward beside the dog while they remain comfortable"
+        ],
+        "note": "Do not do five long attempts in a row merely because the set has five slots. If the dog wants to leave, stop and return to a shorter duration another time.",
+        "criterion": "The dog remains in the chosen position for 45 seconds without force."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "hold",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Po jednym «zostań» policz pełne 60 sekund w dowolnie wybranej pozycji przy co najwyżej niewielkim rozproszeniu.",
+        "setup": [
+          "Spokojne miejsce z co najwyżej niewielkim rozproszeniem",
+          "Pies sam wybiera pozycję; opiekun pozostaje blisko"
+        ],
+        "reps": [
+          "Gdy pies wybierze pozycję, powiedz «zostań» raz",
+          "Od tej chwili policz pełne 60 sekund, nie zwiększając odległości",
+          "Wróć do psa, oznacz i nagródź, gdy wciąż spokojnie pozostaje"
+        ],
+        "note": "Minuta to cel końcowy z kantonalnego dokumentu, a nie liczba nakazana przez źródło metody. Ukończenie ćwiczenia w aplikacji nie jest zaliczeniem kursu przez instruktora.",
+        "criterion": "Pies pozostaje przez co najmniej 60 sekund w swobodnie wybranej pozycji przy co najwyżej niewielkim rozproszeniu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "After one “stay”, count a full 60 seconds in any chosen position with at most low distraction.",
+        "setup": [
+          "A calm place with at most low distraction",
+          "The dog chooses a position; the handler stays close"
+        ],
+        "reps": [
+          "When the dog chooses a position, say “stay” once",
+          "Only then count a full 60 seconds without increasing the distance",
+          "Return, mark and reward while the dog remains comfortable"
+        ],
+        "note": "One minute is the endpoint in the canton document, not a number prescribed by the teaching source. Completing the app exercise is not an instructor's course assessment.",
+        "criterion": "The dog remains in a freely chosen position for at least 60 seconds with at most low distraction."
+      }
+    }
+  ]
+}

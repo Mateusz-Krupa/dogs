@@ -1,0 +1,212 @@
+{
+  "id": "recall-15m",
+  "category": "advanced",
+  "sortOrder": 23,
+  "pose": "come",
+  "requires": [
+    "come"
+  ],
+  "gear": [
+    "treats",
+    "longline"
+  ],
+  "names": {
+    "pl": {
+      "name": "przywołanie z 15 metrów",
+      "description": "Pies wraca bezpośrednio z coraz większej odległości i pozostaje przy opiekunie. Długa linka na szelkach zabezpiecza ćwiczenie, ale nigdy nie służy do przyciągania psa."
+    },
+    "en": {
+      "name": "recall from 15 metres",
+      "description": "The dog returns directly from increasing distance and remains by the handler. A long line on a harness keeps practice safe but is never used to pull the dog in."
+    }
+  },
+  "tagline": {
+    "pl": "Wraca i zostaje przy Tobie",
+    "en": "Returns and stays nearby"
+  },
+  "safety": {
+    "pl": "Ćwicz tylko w bezpiecznym, spokojnym miejscu z długą linką przypiętą do wygodnych szelek; nie wypuszczaj psa luzem ani nie pracuj przy ruchu ulicznym, innych psach lub splątanej lince, żeby uzyskać 15 metrów. Nie szarp ani nie przyciągaj psa linką. Odsunięcie się, zamarcie lub wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty; nie rozwiązuj ich samodzielnym przywoływaniem wśród ludzi lub psów.",
+    "en": "Practise only in a safe quiet place with a long line attached to a comfortable harness; do not let the dog off lead or work near traffic, other dogs or a tangled line just to reach 15 metres. Never jerk or reel the dog in with the line. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not try to resolve it by solo recall practice among people or dogs."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "recallRoute",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Z pięciu metrów powiedz raz «do mnie» i nagródź bezpośredni powrót do Ciebie.",
+        "setup": [
+          "Spokojna, bezpieczna przestrzeń z odmierzoną odległością 5 metrów",
+          "Długa linka przypięta do szelek, luźna i bez splątania",
+          "Nagroda gotowa przy Twoim boku"
+        ],
+        "reps": [
+          "Pozwól psu odejść na 5 metrów w bezpiecznym kierunku",
+          "Powiedz «do mnie» raz i poczekaj bez ciągnięcia linki",
+          "Oznacz bezpośredni powrót do Ciebie i nagródź przy sobie"
+        ],
+        "note": "Jeśli pies nie wraca, nie ponaglaj go ani nie przyciągaj. Spokojnie podejdź, skróć dystans w następnym podejściu i pozwól mu znów wybrać powrót.",
+        "criterion": "Pies wraca bezpośrednio z 5 metrów po jednym przywołaniu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "From five metres, say “come” once and reward a direct return to you.",
+        "setup": [
+          "A calm safe space with five metres measured out",
+          "A loose, untangled long line attached to a harness",
+          "A reward ready at your side"
+        ],
+        "reps": [
+          "Let the dog move five metres away in a safe direction",
+          "Say “come” once and wait without pulling the line",
+          "Mark a direct return to you and reward at your side"
+        ],
+        "note": "If the dog does not return, do not repeat or draw them in. Walk over calmly, shorten the distance next time and let them choose to return again.",
+        "criterion": "The dog returns directly from five metres after one recall cue."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "recallRoute",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Z ośmiu metrów poproś o ten sam bezpośredni powrót, nadal bez napinania linki.",
+        "setup": [
+          "Ta sama bezpieczna przestrzeń, 8 metrów bez przeszkód",
+          "Linka ma swobodny zapas, nie ma pętli przy łapach"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam odejdzie na 8 metrów",
+          "Powiedz «do mnie» raz",
+          "Oznacz bezpośredni powrót i nagródź przy Twoim boku"
+        ],
+        "note": "Nie dodawaj jednocześnie większego rozproszenia. Jeśli linka się napina lub plącze, zatrzymaj próbę i ułóż ją bez szarpania.",
+        "criterion": "Pies wraca bezpośrednio z 8 metrów po jednym przywołaniu."
+      },
+      "en": {
+        "title": "",
+        "instruction": "From eight metres, ask for the same direct return while keeping the line slack.",
+        "setup": [
+          "The same safe space, eight metres without obstacles",
+          "Enough slack in the line, no loops around paws"
+        ],
+        "reps": [
+          "Wait until the dog chooses to move eight metres away",
+          "Say “come” once",
+          "Mark a direct return and reward at your side"
+        ],
+        "note": "Do not add a bigger distraction at the same time. If the line tightens or tangles, stop the attempt and arrange it without a jerk.",
+        "criterion": "The dog returns directly from eight metres after one recall cue."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "recallRoute",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Z dziesięciu metrów nagródź powrót i spokojne pozostanie przy Tobie do drugiej nagrody.",
+        "setup": [
+          "10 metrów w bezpiecznej przestrzeni",
+          "Dwie małe nagrody w dłoni lub saszetce",
+          "Najpierw przy wygodnym dystansie przećwicz krótką przerwę przed drugą nagrodą"
+        ],
+        "reps": [
+          "Powiedz «do mnie» raz, gdy pies jest 10 metrów dalej",
+          "Oznacz bezpośredni powrót i podaj pierwszą nagrodę",
+          "Po krótkiej przerwie podaj drugą nagrodę, gdy pies nadal jest przy Tobie"
+        ],
+        "note": "Druga nagroda pomaga psu nie odchodzić natychmiast po powrocie. Jeśli odchodzi, skróć odstęp między nagrodami; nie chwytaj go za obrożę. Najpierw utrwal pozostawanie przy łatwiejszym dystansie, dopiero potem łącz je z 10 metrami.",
+        "criterion": "Pies wraca bezpośrednio z 10 metrów i pozostaje przy opiekunie do drugiej nagrody."
+      },
+      "en": {
+        "title": "",
+        "instruction": "From ten metres, reward the return and a calm stay by you until a second reward.",
+        "setup": [
+          "Ten metres in a safe space",
+          "Two small rewards in your hand or pouch",
+          "First practise a brief pause before the second reward at a comfortable distance"
+        ],
+        "reps": [
+          "Say “come” once when the dog is ten metres away",
+          "Mark the direct return and give the first reward",
+          "After a short pause give the second reward while the dog is still beside you"
+        ],
+        "note": "The second reward helps the dog avoid leaving immediately after returning. If they leave, shorten the gap between rewards; do not grab the collar. Establish remaining nearby at an easier distance before combining it with ten metres.",
+        "criterion": "The dog returns directly from ten metres and remains by the handler until a second reward."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "recallRoute",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "W tej samej spokojnej sytuacji poproś o 12 metrów i pozostanie przy Tobie do nagrody.",
+        "setup": [
+          "Bezpieczne 12 metrów z zapasem linki",
+          "Brak ruchu ulicznego, innych psów i splątania"
+        ],
+        "reps": [
+          "Pozwól psu bezpiecznie odejść na 12 metrów",
+          "Powiedz «do mnie» raz i poczekaj bez napinania linki",
+          "Oznacz bezpośredni powrót, nagródź przy sobie i pozwól zostać przy drugiej nagrodzie"
+        ],
+        "note": "Gdy dystans rośnie, otoczenie nie może stać się trudniejsze. Jeśli pies nie wraca, spokojnie do niego podejdź i skróć kolejny dystans.",
+        "criterion": "Pies wraca bezpośrednio z 12 metrów i pozostaje przy opiekunie do drugiej nagrody."
+      },
+      "en": {
+        "title": "",
+        "instruction": "In the same calm setting, ask for 12 metres and remaining beside you until rewarded.",
+        "setup": [
+          "Twelve safe metres with spare line",
+          "No traffic, other dogs or tangles"
+        ],
+        "reps": [
+          "Let the dog move safely twelve metres away",
+          "Say “come” once and wait without tightening the line",
+          "Mark the direct return, reward beside you and let them remain for a second reward"
+        ],
+        "note": "As distance grows, the surroundings must not get harder at the same time. If the dog does not return, walk over calmly and shorten the next distance.",
+        "criterion": "The dog returns directly from twelve metres and remains by the handler until a second reward."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "recallRoute",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Z minimum 15 metrów przywołaj psa, nagródź bezpośredni powrót i pozostanie przy Tobie.",
+        "setup": [
+          "Bezpieczne miejsce z niewielkim rozproszeniem i odmierzone co najmniej 15 metrów",
+          "Długa linka na szelkach, bez napięcia lub pętli przy łapach"
+        ],
+        "reps": [
+          "Gdy pies jest co najmniej 15 metrów dalej, powiedz «do mnie» raz",
+          "Jeśli pies już wraca, nie powtarzaj hasła. Jeśli nie zaczął wracać, poczekaj co najmniej pięć sekund; możesz powtórzyć raz tylko wtedy, gdy nadal może odpowiedzieć, w przeciwnym razie zakończ próbę i spokojnie podejdź",
+          "Po bezpośrednim powrocie oznacz i nagródź przy sobie; podaj kolejną nagrodę, gdy pies nadal jest obok"
+        ],
+        "note": "Powtórzenie jest dozwolone, nie obowiązkowe. Nigdy nie powtarzaj hasła w kółko ani nie przyciągaj psa linką. Ukończenie w aplikacji nie zastępuje oceny instruktora.",
+        "criterion": "Przy niewielkim rozproszeniu pies wraca bezpośrednio z co najmniej 15 metrów na sygnał powtórzony najwyżej raz i pozostaje przy opiekunie."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Recall the dog from at least 15 metres and reward a direct return and staying beside you.",
+        "setup": [
+          "A safe place with low distraction and at least 15 metres measured",
+          "A long line on a harness, with no tension or loops around paws"
+        ],
+        "reps": [
+          "When the dog is at least 15 metres away, say “come” once",
+          "If the dog is already returning, do not repeat the cue. If they have not started, wait at least five seconds; you may repeat once only if they can still respond, otherwise end the attempt and walk over calmly",
+          "After a direct return, mark and reward beside you; give another reward while the dog stays nearby"
+        ],
+        "note": "A repetition of the cue is permitted, not required. Never call over and over or reel the dog in. Completing the app exercise is not an instructor's assessment.",
+        "criterion": "With low distraction, the dog returns directly from at least 15 metres on a cue repeated at most once and remains by the handler."
+      }
+    }
+  ]
+}

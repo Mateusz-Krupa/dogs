@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies wstaje przed końcem odliczania",
+      "why": "Może to oznaczać, że dzisiejszy czas jest dla niego zbyt długi albo jest już zmęczony.",
+      "fix": "Zakończ próbę bez sygnału błędu. Następnym razem wróć do krótszego czasu i zrób przerwę, zamiast ustawiać psa z powrotem ręką."
+    },
+    "en": {
+      "symptom": "The dog gets up before the count ends",
+      "why": "The duration may be too long today, or the dog may be tired.",
+      "fix": "End the attempt without an error signal. Next time return to a shorter duration and take a break instead of placing the dog back by hand."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies pozostaje tylko w siadzie, choć leżenie wydaje się wygodniejsze",
+      "why": "Być może wcześniejszy trening za długo podpowiadał siad jako jedyną poprawną odpowiedź.",
+      "fix": "Pozwól psu samemu wybrać wygodną pozycję przed hasłem; nagradzaj ten wybór, bez przesuwania łap lub dociskania ciała."
+    },
+    "en": {
+      "symptom": "The dog stays only in a sit although lying down looks more comfortable",
+      "why": "Earlier practice may have suggested for too long that sitting is the only acceptable answer.",
+      "fix": "Let the dog choose a comfortable position before the cue; reward that choice without moving their paws or pressing their body."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies sztywnieje albo niechętnie zmienia pozycję",
+      "why": "Może to być dyskomfort lub ból, ale sam wygląd nie ustala przyczyny.",
+      "fix": "Przerwij ćwiczenie. Przy sztywnieniu, bólu lub nagłej zmianie ruchu skonsultuj lekarza weterynarii przed dalszym treningiem; nie wydłużaj czasu, żeby to sprawdzić."
+    },
+    "en": {
+      "symptom": "The dog stiffens or hesitates to change position",
+      "why": "This may involve discomfort or pain, but appearance alone cannot establish the cause.",
+      "fix": "Stop the exercise. With stiffness, pain or a sudden movement change, consult a veterinarian before more practice; do not lengthen the duration as a test."
+    }
+  }
+]

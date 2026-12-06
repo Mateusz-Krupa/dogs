@@ -1,8 +1,7 @@
 import XCTest
 @testable import Pettrainer
 
-/// The added exercises as a storage event: `touch`, `u-turn`, `back-up`, `muzzle`
-/// and `chin-rest` arrive in an app
+/// The added exercises as a storage event: newer catalogue IDs arrive in an app
 /// that already holds an owner's history. Every check runs against a real
 /// temporary SQLite file, because what is being tested is a data promise: an
 /// upgrade may add content rows and nothing else, opening a new exercise may
@@ -14,7 +13,9 @@ import XCTest
 final class ExpandedExerciseIsolationTests: XCTestCase {
     private static let content = try! ContentLoader.load(bundle: .main)
     private static let newExerciseIds = ["touch", "u-turn", "back-up", "muzzle", "chin-rest",
-        "spin", "weave", "tidy-toys", "paw-target"]
+        "spin", "weave", "tidy-toys", "paw-target",
+        "play-end", "stay-60", "recall-15m", "side-switch", "loose-lead-50m", "muzzle-10s",
+        "pass-person", "pass-seated-dog", "pass-jogger", "greeting-calm", "pass-moving-group"]
     /// Where the owner's progress lives: none of it may move on its own.
     private static let scoredTables = ["dog", "session", "rep", "session_choice",
                                        "position", "context_progress", "mastery"]
@@ -142,18 +143,20 @@ final class ExpandedExerciseIsolationTests: XCTestCase {
         }
     }
 
-    /// The same content rows as they looked before batch one existed.
+    /// The same content rows as they looked before these additive exercise batches.
     private func rowsWithoutBatchOne(_ dump: [String: [String]], _ table: String) -> [String] {
         (dump[table] ?? []).filter { row in
-            !Self.newExerciseIds.contains {
-                row.contains("id=\($0)") || row.contains("step_id=\($0)#")
+            let fields = row.split(separator: "|").map(String.init)
+            return !Self.newExerciseIds.contains { id in
+                fields.contains("id=\(id)") || fields.contains("exercise_id=\(id)")
+                    || fields.contains { $0.hasPrefix("step_id=\(id)#") }
             }
         }
     }
 
     // MARK: 1. Offline upgrade
 
-    /// An install that predates batch one must gain the three exercises on its next
+    /// An install that predates the additive exercises must gain them on its next
     /// launch and lose nothing else: no rep rewritten, no position moved, no schema
     /// bump — and re-seeding may not accumulate rows on later launches.
     func testReseedAfterUpgradeAddsTheNewExercisesAndPreservesHistory() throws {
@@ -189,7 +192,9 @@ final class ExpandedExerciseIsolationTests: XCTestCase {
         let reseeded = try rawDump()
         XCTAssertEqual(reseeded, before, "reseeding after an upgrade moved an existing row")
         for id in Self.newExerciseIds {
-            XCTAssertEqual(reseeded["exercise"]?.filter { $0.contains("id=\(id)") }.count, 1,
+            XCTAssertEqual(reseeded["exercise"]?.filter {
+                $0.split(separator: "|").map(String.init).contains("id=\(id)")
+            }.count, 1,
                            "\(id) did not come back in `exercise`")
             // Step identity is `<exerciseId>#<ordinal>`; the ladder must come back
             // rung by rung or a stored `step_id` points at the wrong instruction.
@@ -489,6 +494,7 @@ final class ExpandedExerciseIsolationTests: XCTestCase {
             ["touch", "u-turn", "back-up"],
             ["muzzle", "chin-rest"],
             ["spin", "weave", "tidy-toys", "paw-target"],
+            ["play-end", "stay-60", "recall-15m", "side-switch", "loose-lead-50m", "muzzle-10s"],
         ]
         func contentRows(_ dump: [String: [String]], _ id: String) -> [String] {
             (dump["exercise"] ?? []).filter { $0.contains("id=\(id)|") }

@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies skacze, gdy osoba się zbliża",
+      "why": "Może być zbyt pobudzony lub zaniepokojony bliskością tej osoby; zachowanie samo nie ustala przyczyny.",
+      "fix": "Przerwij próbę, poproś osobę o odejście i zwiększ odstęp. Nie dociskaj psa do siadu ani nie napinaj smyczy."
+    },
+    "en": {
+      "symptom": "The dog jumps as the person approaches",
+      "why": "The closeness may be exciting or worrying; the behaviour alone cannot identify the cause.",
+      "fix": "End the attempt, ask the helper to move away and increase the gap. Do not push the dog into a sit or tighten the lead."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Osoba chce pogłaskać psa",
+      "why": "Być może nie rozumie, że celem jest powitanie opiekuna, a nie kontakt z psem.",
+      "fix": "Wyjaśnij przed próbą, że pies nie musi się witać; jeśli pomocnik nie może tego uszanować, zakończ próbę."
+    },
+    "en": {
+      "symptom": "The helper wants to pet the dog",
+      "why": "They may not realise that the goal is the handler's greeting, not dog contact.",
+      "fix": "Explain before the attempt that the dog need not greet them; if the helper cannot respect this, end the attempt."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zastyga podczas rozmowy",
+      "why": "Może odczuwać stres lub ból, ale bezruch nie jest dowodem spokoju.",
+      "fix": "Zakończ rozmowę i odejdź. Przy bólu lub nagłej zmianie zachowania najpierw lekarz weterynarii; agresja z historią pogryzienia wymaga certyfikowanego behawiorysty."
+    },
+    "en": {
+      "symptom": "The dog freezes during the conversation",
+      "why": "Stress or pain may be involved, but stillness is not proof of calm.",
+      "fix": "End the conversation and leave. Pain or a sudden behaviour change starts with your veterinarian; aggression with a bite history needs a certified behaviour professional."
+    }
+  }
+]

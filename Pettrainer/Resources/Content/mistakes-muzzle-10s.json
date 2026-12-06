@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies wyjmuje nos przed upływem czasu",
+      "why": "Być może dzisiejszy czas jest za długi albo kaganiec nie leży wygodnie.",
+      "fix": "Zakończ próbę bez przytrzymywania; następnym razem wróć do krótszego czasu. Przy otarciu, bólu lub nagłej zmianie najpierw lekarz weterynarii."
+    },
+    "en": {
+      "symptom": "The dog removes their nose before the time is up",
+      "why": "The duration may be too long today, or the muzzle may not fit comfortably.",
+      "fix": "End the attempt without holding the dog; return to a shorter duration next time. Chafing, pain or a sudden change starts with your veterinarian."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zostaje tylko wtedy, gdy jedzenie leży w kagańcu",
+      "why": "Może nadal szukać nagrody w środku, zamiast samodzielnie wybierać włożenie pyska.",
+      "fix": "Pokaż pusty kaganiec i nagródź przez szczelinę z przodu kosza przy pysku po włożeniu nosa. Gdy to dziś za trudne, wróć do wcześniejszego etapu, nie wciskaj kagańca na pysk."
+    },
+    "en": {
+      "symptom": "The dog stays only if food is preloaded inside",
+      "why": "They may still be looking for food inside rather than choosing to insert their nose.",
+      "fix": "Show an empty muzzle and reward through a gap at the front of the basket near the mouth after insertion. If that is too hard today, return to an earlier rung; never push the muzzle onto the face."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zastyga lub pociera kaganiec",
+      "why": "Może to oznaczać dyskomfort albo zły rozmiar, kształt czy materiał, ale sama reakcja nie rozstrzyga przyczyny.",
+      "fix": "Zakończ próbę i spokojnie zdejmij kaganiec, gdy tylko jest to bezpieczne. Przy bólu lub otarciu skonsultuj lekarza weterynarii; nie czekaj, aż minie dziesięć sekund."
+    },
+    "en": {
+      "symptom": "The dog freezes or rubs the muzzle",
+      "why": "Discomfort or unsuitable size, shape or material may be involved, but the response alone does not identify the cause.",
+      "fix": "End the attempt and calmly remove the muzzle as soon as it is safe. Consult your veterinarian for pain or chafing; do not wait out the ten seconds."
+    }
+  }
+]

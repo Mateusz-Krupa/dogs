@@ -1,0 +1,175 @@
+{
+  "id": "muzzle-10s",
+  "category": "foundation",
+  "sortOrder": 26,
+  "pose": "stand",
+  "requires": [
+    "muzzle"
+  ],
+  "gear": [
+    "treats",
+    "basket-muzzle"
+  ],
+  "names": {
+    "pl": {
+      "name": "pysk w kagańcu przez 10 sekund",
+      "description": "Pies sam wkłada pysk do nieruchomego, niezapiętego kagańca koszowego i zostaje w nim coraz dłużej. Czas dotyczy dobrowolnego włożenia pyska, nie zapięcia pasków."
+    },
+    "en": {
+      "name": "nose in the muzzle for 10 seconds",
+      "description": "The dog puts their snout into a still, unfastened basket muzzle on their own and stays longer each time. The duration concerns voluntary insertion, not fastening the straps."
+    }
+  },
+  "tagline": {
+    "pl": "Nos wchodzi sam i może wyjść",
+    "en": "The nose goes in and may come out"
+  },
+  "safety": {
+    "pl": "Kaganiec koszowy musi pozwalać psu dyszeć, pić i przyjmować nagrody, bez ucisku na pysk lub oczy. Pies zawsze może sam wycofać pysk: nie wciskaj go, nie trzymaj głowy ani nie zapinaj pasków, żeby odliczyć czas. Wycofanie, zamarcie, pocieranie kagańca lub wyraźny stres kończą próbę od razu — zdejmij kaganiec spokojnie, nie odliczaj dalej ani nie kończ na siłę pięciu powtórzeń. Ból, otarcie lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia, nasilająca się obrona zasobów lub lęk przy dotykaniu pyska wymagają certyfikowanego behawiorysty przed samodzielnym treningiem. Kaganiec nie leczy lęku i nie zastępuje bezpiecznego dystansu.",
+    "en": "The basket muzzle must allow panting, drinking and rewards, without pressure on the mouth or eyes. The dog may withdraw their nose at any time: never push it in, hold the head or fasten the straps to run out the clock. Withdrawal, freezing, rubbing the muzzle or clear distress ends the attempt right away — remove it calmly, do not keep counting or force five repetitions to finish. Pain, chafing or a sudden behaviour change starts with your veterinarian. Aggression with a bite history, escalating resource guarding or fear of face touch needs a certified behaviour professional before solo training. A muzzle does not treat fear or replace safe distance."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Pokaż pusty, nieruchomy kaganiec i nagródź trzy sekundy dobrowolnego trzymania pyska w środku.",
+        "setup": [
+          "Cichy pokój, kaganiec koszowy na wysokości nosa",
+          "Pasy luźne i rozpięte, nic nie leży w koszu",
+          "Nagroda gotowa do podania przez szczelinę z przodu kosza przy pysku"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam włoży nos do nieruchomego kagańca",
+          "Od tej chwili policz trzy sekundy, nie przytrzymując pyska",
+          "Oznacz i podaj nagrodę przez szczelinę z przodu kosza przy pysku, pozwalając psu wyjąć nos"
+        ],
+        "note": "Nie zaczynaj liczyć od pokazania kagańca. Gdy pies wycofa nos wcześniej, przerwij próbę bez sygnału błędu i wróć do łatwiejszego etapu poprzedniego ćwiczenia. Jeśli trzy sekundy są jeszcze za trudne, ćwicz krótsze przygotowawcze próby bez zaliczania ich jako tego kroku.",
+        "criterion": "Pies sam wkłada nos do niezapiętego kagańca i pozostaje przez 3 sekundy bez oznak unikania."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Show an empty still muzzle and reward three seconds of voluntary nose-in.",
+        "setup": [
+          "A quiet room, basket muzzle at nose height",
+          "Straps loose and undone, nothing preloaded inside",
+          "Reward ready through a gap at the front of the basket near the mouth"
+        ],
+        "reps": [
+          "Wait for the dog to put their nose into the still muzzle themselves",
+          "Only then count three seconds without holding the face",
+          "Mark and give the reward through a gap at the front of the basket near the mouth, allowing the dog to withdraw"
+        ],
+        "note": "Do not start counting when you show the muzzle. If the nose comes out early, end the attempt without an error signal and return to an easier rung of the earlier exercise. If three seconds is still too much, practise shorter preparatory attempts without scoring them as this rung.",
+        "criterion": "The dog inserts their nose into the unfastened muzzle and stays for 3 seconds without avoidance."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Wydłuż dobrowolne pozostawanie pyska w niezapiętym kagańcu do pięciu sekund.",
+        "setup": [
+          "Ten sam cichy pokój i pusty kaganiec",
+          "Pasy rozpięte, nagroda przez szczelinę z przodu kosza przy pysku"
+        ],
+        "reps": [
+          "Poczekaj na samodzielne włożenie nosa",
+          "Policz pięć sekund od tej chwili, nie przesuwając kagańca ku psu",
+          "Oznacz, nagródź przez szczelinę z przodu kosza przy pysku i pozwól psu wyjść"
+        ],
+        "note": "Przeplataj dłuższe próby krótszymi, jeśli pies zaczyna się spieszyć z wyjściem. Nie używaj zapięcia jako pomocy.",
+        "criterion": "Pies sam pozostaje z nosem w niezapiętym kagańcu przez 5 sekund bez oznak unikania."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Lengthen voluntary nose-in with the unfastened muzzle to five seconds.",
+        "setup": [
+          "The same quiet room and empty muzzle",
+          "Straps undone, reward through a gap at the front of the basket near the mouth"
+        ],
+        "reps": [
+          "Wait for the dog to insert their nose on their own",
+          "Count five seconds from then without moving the muzzle toward the dog",
+          "Mark, reward through a gap at the front of the basket near the mouth and let the dog leave"
+        ],
+        "note": "Mix shorter attempts between longer ones if the dog starts hurrying out. Never use fastening as help.",
+        "criterion": "The dog voluntarily keeps their nose in the unfastened muzzle for 5 seconds without avoidance."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Poproś o siedem spokojnych sekund w pustym, niezapiętym kagańcu.",
+        "setup": [
+          "Kaganiec trzymany nieruchomo na wysokości nosa",
+          "Pasy rozpięte; pies stoi swobodnie"
+        ],
+        "reps": [
+          "Poczekaj, aż pies sam włoży nos",
+          "Od kontaktu pyska z wnętrzem policz siedem sekund",
+          "Oznacz i nagródź przez szczelinę z przodu kosza przy pysku, pozostawiając psu możliwość wyjścia"
+        ],
+        "note": "Jeśli pies zastyga lub pociera kaganiec, nie uznawaj bezruchu za spokój — skończ próbę i sprawdź dopasowanie z weterynarzem przy bólu lub otarciu.",
+        "criterion": "Pies dobrowolnie trzyma nos w niezapiętym kagańcu przez 7 spokojnych sekund bez unikania."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Ask for seven calm seconds in the empty, unfastened muzzle.",
+        "setup": [
+          "The muzzle held still at nose height",
+          "Straps undone; the dog standing freely"
+        ],
+        "reps": [
+          "Wait for the dog to put their nose in on their own",
+          "Count seven seconds from contact inside the basket",
+          "Mark and pay through a gap at the front of the basket near the mouth, leaving the dog free to withdraw"
+        ],
+        "note": "If the dog freezes or rubs the muzzle, do not mistake stillness for calm — end the attempt and check fit with a veterinarian if there is pain or chafing.",
+        "criterion": "The dog voluntarily keeps their nose in the unfastened muzzle for 7 calm seconds without avoidance."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "muzzleTarget",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Policz minimum dziesięć sekund od samodzielnego włożenia pyska do niezapiętego kagańca.",
+        "setup": [
+          "Pusty kaganiec koszowy, pasy rozpięte",
+          "Spokojne miejsce, nagroda gotowa przez szczelinę z przodu kosza przy pysku"
+        ],
+        "reps": [
+          "Poczekaj na dobrowolne włożenie nosa",
+          "Od tej chwili policz pełne 10 sekund, pozwalając psu odejść w każdej chwili",
+          "Oznacz i nagródź przez szczelinę z przodu kosza przy pysku, potem odsuń kaganiec od psa"
+        ],
+        "note": "Dziesięć sekund jest progiem z celów kantonu, a nie zgodą na przytrzymywanie. Ukończenie w aplikacji nie jest potwierdzeniem kursu przez uprawnioną osobę.",
+        "criterion": "Pies dobrowolnie, bez oznak unikania trzyma pysk w kagańcu przez co najmniej 10 sekund."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Count at least ten seconds from the dog's own insertion into the unfastened muzzle.",
+        "setup": [
+          "An empty basket muzzle, straps undone",
+          "A calm place, reward ready through a gap at the front of the basket near the mouth"
+        ],
+        "reps": [
+          "Wait for voluntary nose insertion",
+          "Only then count a full 10 seconds, letting the dog leave at any time",
+          "Mark and reward through a gap at the front of the basket near the mouth, then draw the muzzle away from the dog"
+        ],
+        "note": "Ten seconds is the canton goal, not permission to restrain. Completing it in the app is not confirmation of the course by an authorized instructor.",
+        "criterion": "The dog voluntarily keeps their snout in the muzzle without avoidance for at least 10 seconds."
+      }
+    }
+  ]
+}

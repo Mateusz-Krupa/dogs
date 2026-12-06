@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Smycz napina się przed końcem odcinka",
+      "why": "Może to oznaczać, że dystans lub rozproszenie wzrosły szybciej niż gotowość psa.",
+      "fix": "Zatrzymaj się spokojnie bez szarpnięcia, zakończ tę próbę i kolejnym razem wróć do krótszego odcinka w łatwiejszym miejscu."
+    },
+    "en": {
+      "symptom": "The lead tightens before the stretch ends",
+      "why": "The distance or distraction may have grown faster than the dog's readiness.",
+      "fix": "Stop calmly without a jerk, end this attempt and return to a shorter stretch in an easier place next time."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zatrzymuje się, żeby powąchać podłoże",
+      "why": "Bywa, że trasa jest za długa na jedną spokojną próbę albo pies potrzebuje przerwy na węszenie.",
+      "fix": "Pozwól na przerwę i nie ciągnij psa dalej. W następnym podejściu odmierz krótszy odcinek; nie licz przerwy jako ciągłych metrów."
+    },
+    "en": {
+      "symptom": "The dog stops to sniff the ground",
+      "why": "The route may be too long for one calm attempt, or the dog may need a sniffing break.",
+      "fix": "Allow a break and do not pull the dog on. Measure a shorter stretch next time; do not count the break as continuous metres."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies nagle zaczyna ciągnąć lub kuleć",
+      "why": "Może to wiązać się z bólem albo zmianą zdrowia, której nie rozstrzygnie samo ćwiczenie.",
+      "fix": "Przerwij ćwiczenie. Przy kulawiźnie, bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii; nie próbuj dotrwać do 50 metrów."
+    },
+    "en": {
+      "symptom": "The dog suddenly starts pulling or limping",
+      "why": "Pain or a health change may be involved; this exercise cannot establish the cause.",
+      "fix": "Stop the exercise. With lameness, pain or a sudden behaviour change, consult your veterinarian first; do not push through to 50 metres."
+    }
+  }
+]

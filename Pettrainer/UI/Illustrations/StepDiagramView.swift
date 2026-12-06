@@ -50,6 +50,7 @@ enum LureStages {
         "spin": Boundary(lureUntil: 4, handUntil: 8),
         // Weave keeps the route too, and its last rung still shows the small signal.
         "weave": Boundary(lureUntil: 4, handUntil: 6),
+        "side-switch": Boundary(lureUntil: 2, handUntil: 6),
         // tidy-toys and paw-target are absent on purpose: neither ladder ever places
         // food as a guide, so there is nothing to fade.
     ]
@@ -73,6 +74,12 @@ enum MotionByExercise {
         "muzzle": .muzzleTarget, "chin-rest": .chinRest,
         "spin": .spinLeftPartial, "weave": .weavePass, "tidy-toys": .toyHold,
         "paw-target": .pawTarget,
+        "play-end": .playEndHeld, "stay-60": .hold, "recall-15m": .recallRoute,
+        "side-switch": .sideSwitchLR, "loose-lead-50m": .slackWalk,
+        "muzzle-10s": .muzzleTarget,
+        "pass-person": .passPerson, "pass-seated-dog": .passSeatedDog,
+        "pass-jogger": .passJogger, "greeting-calm": .greetingCalm,
+        "pass-moving-group": .passMovingGroup,
     ]
 
     static func motion(forExerciseId id: String) -> StepMotion? { values[id] }
@@ -134,6 +141,27 @@ struct StepDiagramView: View {
                 context.fill(context.svg("M 30 18 L 37 18 L 37 78 L 30 78 Z"), color, opacity: 0.5)
                 context.fill(context.svg("M 52 18 L 59 18 L 59 78 L 52 78 Z"), color, opacity: 0.5)
             }
+            if StepDiagramMarks.drawsEncounterHelpers(motion) {
+                // A helper remains visibly separate from the handler/dog pair.
+                // For the group drill, people stay on one side of an open lane;
+                // no surrounding ring or closed corridor is drawn.
+                context.fill(context.circle(18, 57, 5), accent, opacity: 0.55)
+                context.stroke(context.svg("M 18 63 L 18 77 M 18 67 L 11 72 M 18 67 L 25 72 M 18 77 L 12 84 M 18 77 L 24 84"), accent, width: 2.5)
+                if StepDiagramMarks.drawsHandlerBesideDog(motion) {
+                    // The route arrow below represents the handler and dog
+                    // walking together, with the handler between helper and dog.
+                    context.fill(context.circle(54, 48, 4), color, opacity: 0.55)
+                    context.stroke(context.svg("M 54 53 L 54 67 M 54 57 L 48 62 M 54 57 L 60 62 M 54 67 L 49 76 M 54 67 L 59 76"), color, width: 2.5)
+                }
+                if motion == .passSeatedDog {
+                    context.fill(context.circle(31, 72, 4), accent, opacity: 0.35)
+                    context.stroke(context.svg("M 27 76 Q 31 70 35 76"), accent, width: 2)
+                }
+                if motion == .passMovingGroup {
+                    context.fill(context.circle(10, 57, 3), accent, opacity: 0.35)
+                    context.fill(context.circle(27, 57, 3), accent, opacity: 0.35)
+                }
+            }
             if StepDiagramMarks.drawsBox(motion) {
                 // The low open box: open top, no lid, wide enough to aim at.
                 context.fill(context.svg("M 16 66 L 44 66 L 40 80 L 20 80 Z"), accent, opacity: 0.26)
@@ -146,6 +174,19 @@ struct StepDiagramView: View {
                 context.fill(context.circle(StepDiagramMarks.drawsHeldToy(motion) ? 92 : 66,
                                              StepDiagramMarks.drawsHeldToy(motion) ? 40 : 60,
                                              5), accent, opacity: 0.9)
+            }
+            if StepDiagramMarks.drawsSetAsidePlayToy(motion) {
+                // The end state after the dog released: toy on the floor and
+                // open, empty hands. No handler is closing over the dog.
+                context.fill(context.circle(86, 77, 5), accent, opacity: 0.75)
+                context.stroke(context.svg("M 76 48 L 84 48 M 89 48 L 97 48"),
+                               accent, width: 2.5)
+            }
+            if StepDiagramMarks.drawsSlackLead(motion) {
+                // A drooping lead is the criterion; never draw a taut line
+                // pulling at the dog's collar or crossing its mouth.
+                context.stroke(context.svg("M 70 45 Q 80 68 96 50"), accent,
+                               width: 2.5, opacity: 0.7)
             }
             if StepDiagramMarks.drawsPawTarget(motion) {
                 // Wide, thin and flat on the ground line: a floor target, never a
@@ -167,6 +208,14 @@ struct StepDiagramView: View {
                 context.fill(context.svg("M 6 78 L 46 78 L 46 84 L 6 84 Z"), accent, opacity: 0.24)
             }
             DogPoseGlyph.draw(&context, pose: pose, color: color, accent: accent)
+
+            if StepDiagramMarks.drawsHeldPlayToy(motion) {
+                // Draw after the dog: otherwise the muzzle silhouette covers
+                // nearly the whole still toy at phone size. The toy is held,
+                // never painted as a treat or pulled out of the dog's mouth.
+                context.fill(context.circle(91, 40, 5), accent, opacity: 0.85)
+                context.stroke(context.svg("M 98 44 Q 96 37 93 37"), accent, width: 2.5)
+            }
 
             if spoke {
                 // The fact that you spoke, drawn as two arcs leaving the muzzle.

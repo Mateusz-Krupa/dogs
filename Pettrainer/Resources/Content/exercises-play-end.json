@@ -1,0 +1,208 @@
+{
+  "id": "play-end",
+  "category": "foundation",
+  "sortOrder": 21,
+  "pose": "stand",
+  "requires": [
+    "drop"
+  ],
+  "gear": [
+    "toy",
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "spokojny koniec zabawy",
+      "description": "Na jeden sygnał pies kończy wspólną zabawę i nie napiera na opiekuna, nawet gdy zabawka pozostaje w ręce. Oddanie przedmiotu to tylko część tej umiejętności."
+    },
+    "en": {
+      "name": "end play calmly",
+      "description": "On one cue the dog ends a shared game and does not crowd the handler, even while the toy stays in their hand. Releasing an item is only part of this skill."
+    }
+  },
+  "tagline": {
+    "pl": "Koniec gry bez przepychania",
+    "en": "A calm finish to the game"
+  },
+  "safety": {
+    "pl": "Zakończ próbę od razu, jeśli pies się wycofuje, sztywnieje lub wyraźnie się stresuje; nie trzeba kończyć pięciu powtórzeń. Nie wyszarpuj zabawki, nie otwieraj pyska siłą i nie karz za pobudzenie. Podejrzenie bólu albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zabawki wymagają certyfikowanego behawiorysty, a nie dalszej samodzielnej zabawy treningowej. Krótkie przerwy i nagroda po zakończeniu zabawy są częścią ćwiczenia, nie odmową dalszej zabawy na zawsze.",
+    "en": "End the attempt immediately if the dog withdraws, stiffens or is clearly distressed; you do not need to finish five repetitions. Never snatch the toy, force the mouth open or punish excitement. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating toy guarding needs a certified behaviour professional, not more solo play training. Brief breaks and a reward after play ends are part of this exercise, not a permanent ban on playing."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "playEndHeld",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Po krótkiej zabawie zatrzymaj ruch zabawki i nagródź chwilę spokojnej przerwy.",
+        "setup": [
+          "Ciche miejsce, lekka zabawka, którą pies chętnie oddaje",
+          "Druga nagroda gotowa, bez zabierania pierwszej siłą"
+        ],
+        "reps": [
+          "Baw się przez krótką chwilę",
+          "Zatrzymaj zabawkę, nie ciągnąc jej do siebie",
+          "Gdy pies na chwilę przestaje napierać na ręce, oznacz i podaj inną nagrodę"
+        ],
+        "note": "Nie oczekuj jeszcze puszczenia ani hasła. Jeśli pies dalej szarpie, przerwij zabawę i wróć do łatwiejszej, spokojnej gry następnym razem.",
+        "criterion": "Pies robi krótką spokojną przerwę, gdy zabawka przestaje się ruszać."
+      },
+      "en": {
+        "title": "",
+        "instruction": "After a short game, stop the toy moving and reward a moment of calm pause.",
+        "setup": [
+          "A quiet place and a light toy the dog willingly gives up",
+          "A second reward ready, without taking the first toy by force"
+        ],
+        "reps": [
+          "Play briefly",
+          "Hold the toy still without pulling it toward you",
+          "When the dog pauses crowding your hands for a moment, mark and offer another reward"
+        ],
+        "note": "Do not ask for release or use a cue yet. If the dog keeps tugging, end the game and try an easier, calmer one next time.",
+        "criterion": "The dog takes a brief calm pause when the toy stops moving."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "playEndHeld",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Zatrzymaj zabawkę i nagródź dobrowolne wypuszczenie jej oraz przerwę.",
+        "setup": [
+          "Ten sam krótki rodzaj zabawy",
+          "Druga nagroda przygotowana poza pyskiem psa"
+        ],
+        "reps": [
+          "Zatrzymaj ruch zabawki",
+          "Poczekaj, aż pies sam ją wypuści",
+          "Oznacz wypuszczenie i podaj nagrodę, pozwalając psu odpocząć"
+        ],
+        "note": "Nie wyciągaj przedmiotu z pyska. Jeśli pies nie puszcza, zakończ próbę bez szarpania i wróć do ćwiczenia «puść» w innej sesji.",
+        "criterion": "Pies sam wypuszcza nieruchomą zabawkę i robi krótką przerwę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Hold the toy still and reward a voluntary release followed by a pause.",
+        "setup": [
+          "The same short type of game",
+          "A second reward prepared away from the dog's mouth"
+        ],
+        "reps": [
+          "Stop moving the toy",
+          "Wait for the dog to release it on their own",
+          "Mark the release and offer the reward, allowing a break"
+        ],
+        "note": "Do not take the item from the mouth. If the dog does not release it, end the attempt without pulling and revisit “drop it” in a separate session.",
+        "criterion": "The dog releases the still toy on their own and takes a brief break."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "playEndSetAside",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «koniec» raz, zatrzymaj zabawkę i po jej dobrowolnym puszczeniu pokaż puste dłonie; nagródź spokojną przerwę.",
+        "setup": [
+          "Krótka zabawa w tym samym miejscu",
+          "Inna nagroda gotowa po odłożeniu zabawki"
+        ],
+        "reps": [
+          "Powiedz «koniec» jeden raz",
+          "Zatrzymaj zabawkę; poczekaj, aż pies ją sam wypuści, odłóż ją i pokaż puste dłonie",
+          "Gdy pies przestaje napierać, oznacz i zaoferuj inną nagrodę"
+        ],
+        "note": "Słowo pada przed znanym gestem, nigdy jako ponaglenie. Jeśli sam dźwięk hasła nie pomaga, wróć do przerwy bez hasła.",
+        "criterion": "Jedno «koniec» i znany gest dają dobrowolne puszczenie i spokojną przerwę bez napierania na dłonie."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say “finished” once, still the toy and show empty hands after a voluntary release; reward a calm pause.",
+        "setup": [
+          "A short game in the same place",
+          "Another reward ready after the toy is set aside"
+        ],
+        "reps": [
+          "Say “finished” once",
+          "Hold the toy still; wait for the dog to release it, set it down and show empty hands",
+          "When the dog stops crowding you, mark and offer another reward"
+        ],
+        "note": "The word comes before the familiar gesture, never as a nag. If the word alone does not help, return to the pause without a cue.",
+        "criterion": "One “finished” plus the known gesture produces voluntary release and a calm pause without crowding the hands."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "playEndHeld",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «koniec» raz; trzymaj zabawkę nieruchomo, poczekaj na dobrowolne puszczenie i nagródź brak napierania.",
+        "setup": [
+          "Zabawka zostaje w Twojej ręce, ale się nie porusza",
+          "Nagroda z drugiej ręki po przerwie"
+        ],
+        "reps": [
+          "Powiedz «koniec» jeden raz i zatrzymaj zabawkę w jednej dłoni",
+          "Poczekaj, aż pies sam ją wypuści, nie napierając na Ciebie ani na rękę z zabawką",
+          "Oznacz dobrowolne puszczenie i spokojną przerwę; nagródź i odłóż zabawkę"
+        ],
+        "note": "Jeśli pies nie wypuszcza zabawki, skończ próbę bez ciągnięcia. Zabawka w dłoni nie jest zaproszeniem do nowej zabawy; pozwól psu odejść.",
+        "criterion": "Po jednym «koniec» pies sam puszcza zabawkę i nie napiera na opiekuna, gdy ten trzyma ją nieruchomo."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say “finished” once; hold the toy still, wait for voluntary release and reward a dog who does not crowd you.",
+        "setup": [
+          "The toy stays in your hand but does not move",
+          "The reward comes from the other hand after the pause"
+        ],
+        "reps": [
+          "Say “finished” once and keep the toy still in one hand",
+          "Wait for the dog to release it on their own without crowding you or the toy hand",
+          "Mark the voluntary release and calm pause; reward and set the toy aside"
+        ],
+        "note": "If the dog does not release the toy, end the attempt without pulling. A toy in your hand is not a new invitation to play; let the dog leave.",
+        "criterion": "After one “finished”, the dog releases the toy on their own and does not crowd the handler holding it still."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "playEndSetAside",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "W krótkiej zabawie użyj jednego «koniec» i zakończ bez napierania na Ciebie przed zabawą ani po niej.",
+        "setup": [
+          "Spokojne miejsce, pies chętnie podejmuje zabawę",
+          "Nagroda lub inna spokojna aktywność gotowa po zakończeniu"
+        ],
+        "reps": [
+          "Zaproś psa do krótkiej zabawy dopiero, gdy nie napiera na Ciebie",
+          "Powiedz «koniec» jeden raz i trzymaj zabawkę nieruchomo, obserwując, czy pies nie napiera na Ciebie",
+          "Gdy pies sam ją wypuści, odłóż ją, pokaż puste dłonie i nagródź spokojne zakończenie"
+        ],
+        "note": "Jedno powtórzenie obejmuje początek i koniec jednej krótkiej zabawy. Nie kończ sesji odebraniem zabawki siłą; wycofanie psa jest sygnałem do przerwy.",
+        "criterion": "Pies bawi się bez robienia krzywdy, reaguje na pierwszy sygnał końca i nie napiera przed zabawą ani po niej, także gdy trzymasz zabawkę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "During a short game, use one “finished” and end without crowding you before or after play.",
+        "setup": [
+          "A quiet place where the dog willingly plays",
+          "A reward or another calm activity ready after the end"
+        ],
+        "reps": [
+          "Invite a short game only when the dog is not crowding you",
+          "Say “finished” once and keep the toy still while watching for crowding",
+          "Once the dog releases it on their own, set it aside, show empty hands and reward a calm finish"
+        ],
+        "note": "One repetition includes the start and end of one short game. Never end a session by taking the toy by force; a dog moving away is a signal for a break.",
+        "criterion": "The dog plays without causing harm, responds to the first end cue and does not crowd the handler before or after play, even while the toy is held."
+      }
+    }
+  ]
+}

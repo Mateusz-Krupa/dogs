@@ -130,6 +130,29 @@ enum StepDiagramMarks {
         // rung adds the owner’s hand, which the criterion never removes.
         .pawTarget: MotionMarks(),
         .pawTargetPointed: MotionMarks(from: (62, 62)),
+        // Zurich gaps: the end-of-play toy is drawn by its own object rule;
+        // recall/slack-lead/side-switch curves are dog routes, never food paths.
+        .playEndHeld: MotionMarks(),
+        .playEndSetAside: MotionMarks(),
+        .recallRoute: MotionMarks(curve: "M 48 70 Q 68 64 78 53",
+                                  head: "M 85 47 L 77 47 L 81 57 Z"),
+        .sideSwitchLR: MotionMarks(from: (90, 42),
+                                   curve: "M 24 63 Q 50 84 76 63",
+                                   head: "M 83 58 L 75 58 L 78 68 Z"),
+        .sideSwitchRL: MotionMarks(from: (90, 42),
+                                   curve: "M 76 63 Q 50 84 24 63",
+                                   head: "M 17 58 L 25 58 L 22 68 Z"),
+        .slackWalk: MotionMarks(curve: "M 48 73 L 75 73",
+                                head: "M 83 73 L 74 68 L 74 78 Z"),
+        .passPerson: MotionMarks(curve: "M 42 83 L 72 83",
+                                 head: "M 80 83 L 71 78 L 71 88 Z"),
+        .passSeatedDog: MotionMarks(curve: "M 42 83 L 72 83",
+                                    head: "M 80 83 L 71 78 L 71 88 Z"),
+        .passJogger: MotionMarks(curve: "M 42 83 L 72 83",
+                                 head: "M 80 83 L 71 78 L 71 88 Z"),
+        .greetingCalm: MotionMarks(),
+        .passMovingGroup: MotionMarks(curve: "M 42 83 L 72 83",
+                                      head: "M 80 83 L 71 78 L 71 88 Z"),
     ]
 
     /// Motions whose dot is food: it fades with the lure stage.
@@ -137,6 +160,7 @@ enum StepDiagramMarks {
         .up, .down, .draw, .away, .leg, .swap, .toss, .halfTurn, .muzzleApproach, .chinRest,
         .spinLeftPartial, .spinRightPartial, .spinLeft, .spinRight,
         .weavePass, .weaveAround, .weaveEight,
+        .sideSwitchLR, .sideSwitchRL,
     ]
     /// Motions whose dot is something else — a hand, a bowl — always visible.
     /// The pointing hands of the last trick rungs: a gesture, never food, and it never
@@ -191,7 +215,20 @@ enum StepDiagramMarks {
     /// Two planted legs: a weave is the dog moving around stationary legs, so the
     /// handler has to be in every drawing of it.
     static func drawsStationaryLegs(_ motion: StepMotion) -> Bool {
-        [.weavePass, .weaveAround, .weaveEight].contains(motion)
+        [.weavePass, .weaveAround, .weaveEight, .sideSwitchLR, .sideSwitchRL].contains(motion)
+    }
+
+    static func drawsHeldPlayToy(_ motion: StepMotion) -> Bool { motion == .playEndHeld }
+    static func drawsSetAsidePlayToy(_ motion: StepMotion) -> Bool { motion == .playEndSetAside }
+    static func drawsSlackLead(_ motion: StepMotion) -> Bool { motion == .slackWalk }
+
+    static func drawsEncounterHelpers(_ motion: StepMotion) -> Bool {
+        [.passPerson, .passSeatedDog, .passJogger, .greetingCalm, .passMovingGroup]
+            .contains(motion)
+    }
+
+    static func drawsHandlerBesideDog(_ motion: StepMotion) -> Bool {
+        drawsEncounterHelpers(motion)
     }
 
     /// The low open box the tidy chain aims at. It appears on the settling rung,

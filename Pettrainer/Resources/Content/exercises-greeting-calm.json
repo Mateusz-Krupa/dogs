@@ -1,0 +1,167 @@
+{
+  "id": "greeting-calm",
+  "category": "advanced",
+  "sortOrder": 30,
+  "pose": "stand",
+  "requires": [
+    "leash",
+    "side-switch"
+  ],
+  "gear": [
+    "lead",
+    "treats",
+    "helper"
+  ],
+  "names": {
+    "pl": {
+      "name": "spokój, gdy witasz inną osobę",
+      "description": "To Ty witasz się z drugą osobą. Pies pozostaje po stronie dalszej od niej, na luźnej smyczy; nie musi podchodzić ani dawać się głaskać."
+    },
+    "en": {
+      "name": "calm while you greet someone",
+      "description": "You greet the other person. The dog stays on the side away from them on a slack lead; they need not approach or be petted."
+    }
+  },
+  "tagline": {
+    "pl": "Witasz się Ty, nie pies",
+    "en": "You greet, not the dog"
+  },
+  "safety": {
+    "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Umawiaj się tylko z dorosłą osobą, która zgodziła się pomóc, w przestronnym miejscu z wolną drogą odejścia. Pies pozostaje po stronie dalszej na luźnej smyczy; nie zmuszaj go do siadu, kontaktu ani dotyku obcej osoby. Wycofanie, zamarcie, napięcie smyczy, skakanie ze stresu lub wyraźny niepokój kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego witania ludzi z psem u boku.",
+    "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Arrange practice only with a consenting adult in a roomy place with a clear exit. The dog stays on the far side on a slack lead; do not force a sit, contact or touch from the other person. Withdrawal, freezing, lead tension, stress-related jumping or clear worry ends the attempt immediately — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice greeting people with the dog beside you."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "greetingCalm",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Osoba pomagająca zbliża się powoli, ale zatrzymuje daleko; Twój pies jest po dalszej stronie.",
+        "setup": [
+          "Znana osoba zgodziła się pomóc",
+          "Pies po dalszej stronie, szeroki odstęp i wyjście"
+        ],
+        "reps": [
+          "Poproś osobę o spokojne podejście tylko do uzgodnionego miejsca",
+          "Oznacz chwilę z luźną smyczą i wszystkimi łapami psa na ziemi"
+        ],
+        "note": "Jeszcze nie witacie się. Jeśli pies nie może pozostać spokojny, nie przywołuj go bliżej; zwiększ odstęp następnym razem.",
+        "criterion": "Pies spokojnie pozostaje po dalszej stronie na luźnej smyczy, gdy osoba zatrzymuje się daleko."
+      },
+      "en": {
+        "title": "",
+        "instruction": "The helper approaches slowly but stops far away; your dog is on the far side.",
+        "setup": [
+          "A familiar person agreed to help",
+          "Dog on far side, wide gap and exit"
+        ],
+        "reps": [
+          "Ask the helper to approach only to the agreed point",
+          "Mark a moment with slack lead and all the dog's paws on the ground"
+        ],
+        "note": "No one greets yet. If the dog cannot stay calm, do not bring them closer; increase the gap next time.",
+        "criterion": "The dog stays calm on the far side with a slack lead as the person stops far away."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "greetingCalm",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz osobie krótkie «cześć» z wygodnej odległości, bez zachęcania psa do kontaktu.",
+        "setup": [
+          "Znana osoba stoi w wygodnej dla psa odległości",
+          "Pies po dalszej stronie na luźnej smyczy"
+        ],
+        "reps": [
+          "Powiedz jedno krótkie powitanie",
+          "Oznacz, gdy pies stoi lub siedzi spokojnie po Twojej stronie, bez napinania smyczy"
+        ],
+        "note": "Nie wymagaj siadu: pies może wybrać wygodną postawę. Jeśli nie chce być w tym miejscu, odejdź.",
+        "criterion": "Pies pozostaje spokojny po stronie dalszej na luźnej smyczy podczas krótkiego powitania opiekuna."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say a brief hello to the person from a comfortable distance without inviting the dog to interact.",
+        "setup": [
+          "A familiar person stands at a distance comfortable for the dog",
+          "Dog on far side with a slack lead"
+        ],
+        "reps": [
+          "Say one short greeting",
+          "Mark when the dog stands or sits calmly on your side without lead tension"
+        ],
+        "note": "Do not require a sit: the dog may choose a comfortable posture. If they do not want to stay here, leave.",
+        "criterion": "The dog remains calm on the far side with a slack lead during the handler's brief greeting."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "greetingCalm",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Porozmawiaj z osobą przez kilka sekund, nagradzając spokojnego psa po dalszej stronie.",
+        "setup": [
+          "Osoba pomagająca nie dotyka psa",
+          "Odstęp nadal wystarcza, wyjście jest wolne"
+        ],
+        "reps": [
+          "Rozpocznij krótką rozmowę bez zbliżania się",
+          "Przez kilka sekund nagradzaj psa przy boku za luźną smycz i spokojne łapy na ziemi"
+        ],
+        "note": "Zwiększasz tylko czas rozmowy, nie bliskość osoby. Jeśli pies napina się, zakończ rozmowę i odejdź.",
+        "criterion": "Pies spokojnie pozostaje po dalszej stronie z luźną smyczą podczas kilku sekund rozmowy opiekuna."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Speak to the person for a few seconds while rewarding a calm dog on the far side.",
+        "setup": [
+          "The helper does not touch the dog",
+          "The gap remains workable and the exit clear"
+        ],
+        "reps": [
+          "Begin a short conversation without approaching",
+          "For a few seconds reward at your side for a slack lead and calm paws on the ground"
+        ],
+        "note": "Only conversation time grows, not closeness. If the dog tenses, end the conversation and leave.",
+        "criterion": "The dog stays calm on the far side with a slack lead during a few seconds of the handler's conversation."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "greetingCalm",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przy odstępie wygodnym dla psa przywitaj się z osobą, pozostawiając psa po stronie dalszej na luźnej smyczy.",
+        "setup": [
+          "Dorosła osoba zgadza się na krótkie powitanie opiekuna",
+          "Pies po stronie dalszej, wolna droga odejścia"
+        ],
+        "reps": [
+          "Powiedz krótkie powitanie i przez chwilę porozmawiaj",
+          "Oznacz i nagródź spokojnego psa po dalszej stronie z luźną smyczą"
+        ],
+        "note": "To Ty witasz się z człowiekiem, nie pies. Jeśli pies chce odejść, zakończ rozmowę; aplikacja nie potwierdza zaliczenia kursu.",
+        "criterion": "Pies zachowuje się spokojnie, gdy opiekun wita inną osobę, po stronie dalszej od niej i na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "At a gap comfortable for the dog, greet the person while keeping the dog on the far side with a slack lead.",
+        "setup": [
+          "A consenting adult agrees to a brief handler greeting",
+          "Dog on far side, clear exit"
+        ],
+        "reps": [
+          "Say a brief greeting and speak for a moment",
+          "Mark and reward a calm dog on the far side with a slack lead"
+        ],
+        "note": "You greet the person, not the dog. If the dog wants to leave, end the conversation; the app does not confirm course completion.",
+        "criterion": "The dog remains calm while the handler greets another person, on the side away from them with a slack lead."
+      }
+    }
+  ]
+}

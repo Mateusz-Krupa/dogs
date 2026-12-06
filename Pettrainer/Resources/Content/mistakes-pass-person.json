@@ -1,0 +1,38 @@
+[
+  {
+    "pl": {
+      "symptom": "Pies napina smycz przy nadchodzącej osobie",
+      "why": "Może to oznaczać zbyt mały odstęp na spokojne przejście.",
+      "fix": "Zakończ próbę i odejdź bez szarpania. Następnym razem zwiększ odstęp; nie wymuszaj mijania."
+    },
+    "en": {
+      "symptom": "The dog tightens the lead as the person approaches",
+      "why": "The gap may be too small for a calm pass.",
+      "fix": "End the attempt and leave without jerking. Give the helper more space next time; never force a pass."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pies zastyga lub przestaje przyjmować nagrody",
+      "why": "Może być zbyt zestresowany na ten dystans; sama reakcja nie ustala przyczyny.",
+      "fix": "Przerwij ćwiczenie i odejdź. Przy bólu lub nagłej zmianie najpierw lekarz weterynarii, przy agresji z historią pogryzienia — certyfikowany behawiorysta."
+    },
+    "en": {
+      "symptom": "The dog freezes or stops taking rewards",
+      "why": "They may be too distressed for this distance; the response alone does not identify a cause.",
+      "fix": "Stop and leave. Pain or a sudden change starts with your veterinarian; aggression with a bite history needs a certified behaviour professional."
+    }
+  },
+  {
+    "pl": {
+      "symptom": "Pomagająca osoba nie może utrzymać umówionej trasy",
+      "why": "Być może ustawienie jest zbyt nieprzewidywalne dla psa.",
+      "fix": "Nie używaj przypadkowego przechodnia. Skończ próbę i umów prostszą, szerszą trasę z osobą, która się zgadza."
+    },
+    "en": {
+      "symptom": "The helper cannot keep to the agreed route",
+      "why": "The setup may be too unpredictable for the dog.",
+      "fix": "Do not use an unsuspecting passer-by. End the attempt and arrange an easier, wider route with a consenting helper. Repeated barking, lunging, growling or snapping means stop DIY attempts and consult a qualified behaviour professional."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "id": "side-switch",
+  "category": "advanced",
+  "sortOrder": 24,
+  "pose": "stand",
+  "requires": [
+    "leash"
+  ],
+  "gear": [
+    "treats",
+    "lead"
+  ],
+  "names": {
+    "pl": {
+      "name": "zmień stronę",
+      "description": "Pies dobrowolnie obchodzi nieruchomego opiekuna i przechodzi na drugą stronę ciała. Ćwiczymy obie strony osobno, bez pociągania smyczą."
+    },
+    "en": {
+      "name": "switch sides",
+      "description": "The dog voluntarily goes around a still handler to the other side of their body. Each direction is practised separately, without pulling on the lead."
+    }
+  },
+  "tagline": {
+    "pl": "Druga strona bez szarpania",
+    "en": "The other side without a pull"
+  },
+  "safety": {
+    "pl": "Ćwicz w przestronnym, spokojnym miejscu, z luźną smyczą i drogą za Tobą wolną dla psa; nie przeciskaj go między nogami ani nie ciągnij przez ulicę. Odsunięcie się, zamarcie albo wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból, kulawizna lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty; nie trenuj wtedy mijania bodźców samodzielnie. Ruch pokazany na diagramie jest drogą psa za opiekunem, nie pociągnięciem smyczą.",
+    "en": "Practise in a roomy quiet place with a slack lead and a clear route behind you; do not squeeze the dog between your legs or pull them across a road. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain, lameness or a sudden movement change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not practise passing triggers on your own in those cases. The diagram shows the dog's route behind the handler, never a pull on the lead."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "sideSwitchLR",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Gdy pies stoi po Twojej lewej stronie, poprowadź smakołyk szerokim łukiem za sobą na prawą stronę.",
+        "setup": [
+          "Spokojne miejsce z wolną przestrzenią za Tobą",
+          "Pies po Twojej lewej stronie, smycz luźna",
+          "Smakołyk blisko nosa w prawej dłoni"
+        ],
+        "reps": [
+          "Stań nieruchomo i pokaż smakołyk przy nosie psa",
+          "Powoli zatocz nim szeroki łuk za swoimi nogami",
+          "Gdy pies sam stanie po prawej stronie, oznacz i nagródź tam"
+        ],
+        "note": "Nie idź w psa i nie skracaj smyczy, żeby go przeprowadzić. Jeśli nie chce przejść, nagródź krótszy fragment łuku w następnej próbie. Przed próbą bez psa przećwicz szeroki ruch ręki; smycz trzymaj luźno drugą ręką i przełóż ją dopiero po nagrodzie.",
+        "criterion": "Pies dobrowolnie przechodzi z lewej na prawą stronę opiekuna za smakołykiem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "With the dog on your left, guide a treat in a wide arc behind you to your right side.",
+        "setup": [
+          "A calm place with space behind you",
+          "The dog on your left, lead slack",
+          "A treat near their nose in your right hand"
+        ],
+        "reps": [
+          "Stand still and show the treat at the dog's nose",
+          "Slowly trace a wide arc behind your legs",
+          "When the dog chooses to stand on your right, mark and reward there"
+        ],
+        "note": "Do not step into the dog or shorten the lead to move them. If they will not cross, pay a shorter part of the arc next time. Rehearse the wide hand movement without the dog first; keep the lead slack in the other hand and transfer it only after rewarding.",
+        "criterion": "The dog voluntarily moves from the handler's left to their right, following the treat."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "sideSwitchRL",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Z prawej strony poprowadź psa łukiem za sobą na lewą, nadal bez ruchu smyczą.",
+        "setup": [
+          "Ta sama wolna przestrzeń",
+          "Pies po prawej, smycz luźna",
+          "Smakołyk blisko nosa w lewej dłoni"
+        ],
+        "reps": [
+          "Pokaż smakołyk przy nosie",
+          "Zatocz szeroki łuk za swoimi nogami w lewo",
+          "Oznacz i nagródź, gdy pies sam stanie po lewej stronie"
+        ],
+        "note": "Drugi kierunek może wymagać krótszego łuku na początku; nie ustawiaj psa rękami. Każde powtórzenie dotyczy tylko jednej strony. Przećwicz ten sam ruch bez psa, a smycz przełóż do drugiej dłoni dopiero po nagrodzie.",
+        "criterion": "Pies dobrowolnie przechodzi z prawej na lewą stronę opiekuna za smakołykiem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "From the right, guide the dog in an arc behind you to the left, without moving the lead.",
+        "setup": [
+          "The same free space",
+          "The dog on your right, lead slack",
+          "A treat near their nose in your left hand"
+        ],
+        "reps": [
+          "Show the treat at the nose",
+          "Trace a wide arc behind your legs to the left",
+          "Mark and reward when the dog chooses to stand on your left"
+        ],
+        "note": "The second direction may need a shorter arc at first; do not position the dog by hand. Each repetition works one direction only. Rehearse the same movement without the dog and move the lead to the other hand only after rewarding.",
+        "criterion": "The dog voluntarily moves from the handler's right to their left, following the treat."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "sideSwitchLR",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przeprowadź psa z lewej na prawą stronę tym samym gestem pustej dłoni; nagródź z drugiej ręki.",
+        "setup": [
+          "Pies po lewej, smycz luźna",
+          "Dłoń prowadząca pusta, nagroda w drugiej ręce"
+        ],
+        "reps": [
+          "Pustą dłonią zatocz znany szeroki łuk za sobą",
+          "Poczekaj, aż pies sam przejdzie na prawą stronę",
+          "Oznacz i nagródź z drugiej ręki po prawej stronie"
+        ],
+        "note": "Nie pokazuj jedzenia w ręce prowadzącej. Jeśli pies się zatrzymuje, wróć na chwilę do łuku ze smakołykiem.",
+        "criterion": "Pies przechodzi z lewej na prawą stronę za pustym gestem; nagroda przychodzi z drugiej ręki."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Guide the dog from left to right with the same empty-hand movement; reward from the other hand.",
+        "setup": [
+          "The dog on your left, lead slack",
+          "The guiding hand empty, the reward in the other hand"
+        ],
+        "reps": [
+          "Trace the familiar wide arc behind you with an empty hand",
+          "Wait for the dog to choose to cross to your right",
+          "Mark and reward from the other hand on the right"
+        ],
+        "note": "Keep food out of the guiding hand. If the dog stops, return briefly to the arc with a treat.",
+        "criterion": "The dog moves left to right following an empty gesture, paid from the other hand."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "sideSwitchRL",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Powtórz pusty gest z prawej na lewą stronę, bez prowadzenia smyczą.",
+        "setup": [
+          "Pies po prawej, smycz luźna",
+          "Dłoń prowadząca pusta, nagroda w drugiej ręce"
+        ],
+        "reps": [
+          "Zatocz pustą dłonią łuk za sobą w lewo",
+          "Poczekaj na dobrowolne przejście psa",
+          "Oznacz i nagródź po lewej stronie"
+        ],
+        "note": "Wciąż stoisz w miejscu. Jeśli łuk jest za trudny, wróć do krótszego fragmentu zamiast popychać psa.",
+        "criterion": "Pies przechodzi z prawej na lewą stronę za pustym gestem."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Repeat the empty gesture from right to left, without steering with the lead.",
+        "setup": [
+          "The dog on your right, lead slack",
+          "The guiding hand empty, reward in the other hand"
+        ],
+        "reps": [
+          "Trace the arc left behind you with the empty hand",
+          "Wait for the dog's voluntary crossing",
+          "Mark and reward on the left"
+        ],
+        "note": "You still stand in place. If the arc is too hard, return to a shorter part instead of pushing the dog.",
+        "criterion": "The dog moves right to left following an empty gesture."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "sideSwitchLR",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Powiedz «zmień» raz, odczekaj chwilę i pokaż mały gest z lewej na prawą stronę.",
+        "setup": [
+          "Pies po lewej, luźna smycz",
+          "Mały gest pustej dłoni za Tobą"
+        ],
+        "reps": [
+          "Powiedz «zmień» raz przed gestem",
+          "Odczekaj chwilę i pokaż mały łuk dłonią za sobą",
+          "Oznacz przejście psa na prawą stronę i nagródź tam"
+        ],
+        "note": "Hasło jest sygnałem przed gestem; nie powtarzaj go w kółko. Gdy pies nie przechodzi, wróć do większego pustego gestu w następnej próbie.",
+        "criterion": "Jedno «zmień» i mały gest dają dobrowolne przejście z lewej na prawą stronę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Say “switch” once, pause, then show a small left-to-right gesture.",
+        "setup": [
+          "The dog on your left, lead slack",
+          "A small empty-hand gesture behind you"
+        ],
+        "reps": [
+          "Say “switch” once before the gesture",
+          "Pause briefly and show a small hand arc behind you",
+          "Mark the move to your right and reward there"
+        ],
+        "note": "The word is a cue before the gesture; do not repeat it over and over. If the dog does not cross, return to a larger empty gesture next time.",
+        "criterion": "One “switch” plus a small gesture produces a voluntary move from left to right."
+      }
+    },
+    {
+      "ordinal": 6,
+      "motion": "sideSwitchRL",
+      "sound": true,
+      "pl": {
+        "title": "",
+        "instruction": "Na hasło «zmień» i mały gest pies przechodzi z prawej na lewą stronę.",
+        "setup": [
+          "Pies po prawej, smycz luźna",
+          "Mały pusty gest w stronę lewej"
+        ],
+        "reps": [
+          "Powiedz «zmień» raz, zanim poruszysz ręką",
+          "Po chwili pokaż mały łuk dłonią za sobą w lewo",
+          "Oznacz dobrowolne przejście na lewą stronę i nagródź tam"
+        ],
+        "note": "Cel kantonalny dopuszcza najwyżej jedno powtórzenie sygnału, ale nie jest ono potrzebne, jeśli pies już reaguje. Sukces aplikacji nie jest podpisem instruktora.",
+        "criterion": "Jedno «zmień» i mały gest dają dobrowolne przejście z prawej na lewą stronę."
+      },
+      "en": {
+        "title": "",
+        "instruction": "On “switch” plus a small gesture, the dog moves from your right to your left.",
+        "setup": [
+          "The dog on your right, lead slack",
+          "A small empty gesture toward the left"
+        ],
+        "reps": [
+          "Say “switch” once before moving your hand",
+          "After a moment show a small hand arc behind you to the left",
+          "Mark the voluntary move to the left and reward there"
+        ],
+        "note": "The canton goal allows at most one cue repetition, but it is unnecessary when the dog already responds. Success in the app is not an instructor's signature.",
+        "criterion": "One “switch” plus a small gesture produces a voluntary move from right to left."
+      }
+    }
+  ]
+}

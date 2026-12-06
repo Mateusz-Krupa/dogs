@@ -1,0 +1,122 @@
+{
+  "source": {
+    "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/umwelt-tiere/tiere/veterinaeramt/hunde/rev--huv-2025/lernziele_praktische_hundeausbildung250321.pdf",
+    "publishedOn": "2024-11-25"
+  },
+  "goals": [
+    {
+      "code": "1.1.1",
+      "exerciseIds": [
+        "name",
+        "look"
+      ]
+    },
+    {
+      "code": "1.3.1",
+      "exerciseIds": [
+        "drop",
+        "play-end"
+      ]
+    },
+    {
+      "code": "3.1.1",
+      "exerciseIds": []
+    },
+    {
+      "code": "3.2.1",
+      "exerciseIds": [
+        "sit"
+      ]
+    },
+    {
+      "code": "3.2.2",
+      "exerciseIds": [
+        "down"
+      ]
+    },
+    {
+      "code": "3.2.3",
+      "exerciseIds": [
+        "stay",
+        "stay-60"
+      ]
+    },
+    {
+      "code": "3.2.4",
+      "exerciseIds": [
+        "name",
+        "look",
+        "u-turn"
+      ]
+    },
+    {
+      "code": "3.2.5",
+      "exerciseIds": [
+        "come",
+        "recall-15m"
+      ]
+    },
+    {
+      "code": "3.2.6",
+      "exerciseIds": [
+        "leash",
+        "u-turn",
+        "side-switch"
+      ]
+    },
+    {
+      "code": "3.3.1",
+      "exerciseIds": [
+        "leash",
+        "loose-lead-50m"
+      ]
+    },
+    {
+      "code": "4.2.1a",
+      "exerciseIds": [
+        "leash",
+        "u-turn",
+        "pass-person"
+      ]
+    },
+    {
+      "code": "4.2.1b",
+      "exerciseIds": [
+        "leash",
+        "u-turn",
+        "pass-seated-dog"
+      ]
+    },
+    {
+      "code": "4.2.1c",
+      "exerciseIds": [
+        "leash",
+        "u-turn",
+        "pass-jogger"
+      ]
+    },
+    {
+      "code": "4.2.1d",
+      "exerciseIds": [
+        "leash",
+        "wait",
+        "greeting-calm"
+      ]
+    },
+    {
+      "code": "4.2.1e",
+      "exerciseIds": [
+        "leash",
+        "u-turn",
+        "pass-moving-group"
+      ]
+    },
+    {
+      "code": "5.1.1",
+      "exerciseIds": [
+        "muzzle",
+        "muzzle-10s"
+      ]
+    }
+  ]
+}

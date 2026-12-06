@@ -2458,6 +2458,40 @@
           }
         }
       }
+    },
+    "zurich.exerciseMarker": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Course-goal practice"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cel kursu: przygotowanie"
+          }
+        }
+      }
+    },
+    "zurich.exerciseMarkerAccessibility": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice for a required Zurich course goal"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ćwiczenie przygotowujące do wymaganego celu kursu w Zurychu"
+          }
+        }
+      }
     }
   }
 }

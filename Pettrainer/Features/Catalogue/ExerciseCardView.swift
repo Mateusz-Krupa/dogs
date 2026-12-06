@@ -13,6 +13,7 @@ struct ExerciseCardView: View {
     let startedIds: Set<String>
     let prerequisiteNames: [String: String]
     let environmentLadder: [EnvironmentSeed]
+    let isZurichPreparation: Bool
 
     private var stepCount: Int { entry.steps.count }
 
@@ -53,6 +54,17 @@ struct ExerciseCardView: View {
                         .font(.system(size: 13))
                         .foregroundStyle(Theme.muted)
                         .lineLimit(1)
+                    if isZurichPreparation {
+                        HStack(spacing: 5) {
+                            Circle().fill(Theme.brick).frame(width: 7, height: 7)
+                                .accessibilityHidden(true)
+                            Text("zurich.exerciseMarker")
+                                .font(.system(size: 11, weight: .semibold))
+                                .foregroundStyle(Theme.brick)
+                        }
+                        .accessibilityElement(children: .combine)
+                        .accessibilityLabel(Text("zurich.exerciseMarkerAccessibility"))
+                    }
                 }
                 Spacer(minLength: 0)
                 badges

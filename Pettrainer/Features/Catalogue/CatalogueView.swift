@@ -72,6 +72,7 @@ struct CatalogueView: View {
     private var exerciseSection: some View {
         VStack(spacing: 10) {
             PuppyStartEntryRow()
+            let zurichExerciseIds = Set(model.content.zurichGoals?.goals.flatMap(\.exerciseIds) ?? [])
             ForEach(model.content.catalogue, id: \.id) { entry in
                 NavigationLink(value: Route.exercise(exerciseId: entry.id)) {
                     ExerciseCardView(
@@ -82,7 +83,8 @@ struct CatalogueView: View {
                         environmentNames: environmentNames,
                         startedIds: Set(model.positions.keys),
                         prerequisiteNames: prerequisiteNames(for: entry),
-                        environmentLadder: model.content.environments
+                        environmentLadder: model.content.environments,
+                        isZurichPreparation: zurichExerciseIds.contains(entry.id)
                     )
                 }
                 .buttonStyle(.plain)

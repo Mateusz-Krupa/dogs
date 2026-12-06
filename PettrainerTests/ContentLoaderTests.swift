@@ -25,6 +25,8 @@ final class ContentLoaderTests: XCTestCase {
             "wait", "leash", "drop", "handling", "touch", "u-turn", "back-up",
             "muzzle", "chin-rest",
             "spin", "weave", "tidy-toys", "paw-target",
+            "play-end", "stay-60", "recall-15m", "side-switch", "loose-lead-50m", "muzzle-10s",
+            "pass-person", "pass-seated-dog", "pass-jogger", "greeting-calm", "pass-moving-group",
         ])
     }
 
@@ -264,7 +266,7 @@ final class ContentLoaderTests: XCTestCase {
             + CatalogueManifest.behaviour + CatalogueManifest.care
             + CatalogueManifest.puppy
             + CatalogueManifest.mistakes.map(\.resource)
-            + [CatalogueManifest.environments]
+            + [CatalogueManifest.environments, CatalogueManifest.zurichGoals]
         // Every registered resource is checksummed and every checksum names a
         // registered resource, so a new family cannot be added to one list and
         // silently skipped by the other.

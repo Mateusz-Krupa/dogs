@@ -1,0 +1,208 @@
+{
+  "id": "loose-lead-50m",
+  "category": "advanced",
+  "sortOrder": 25,
+  "pose": "stand",
+  "requires": [
+    "leash"
+  ],
+  "gear": [
+    "lead",
+    "treats"
+  ],
+  "names": {
+    "pl": {
+      "name": "50 metrów na luźnej smyczy",
+      "description": "Pies idzie obok Ciebie coraz dłuższy odcinek z luźną smyczą. Dystans mierzy się w metrach, nie zgaduje z liczby kroków."
+    },
+    "en": {
+      "name": "50 metres on a slack lead",
+      "description": "The dog walks a longer stretch beside you with the lead slack. Distance is measured in metres, not guessed from a step count."
+    }
+  },
+  "tagline": {
+    "pl": "Dystans bez napięcia",
+    "en": "Distance without lead tension"
+  },
+  "safety": {
+    "pl": "Zacznij w spokojnym miejscu na wygodnych, nieuciskających szelkach lub obroży i zwykłej smyczy. Przerwij próbę, gdy pies się wycofuje, zastyga, wyraźnie się stresuje albo smycz się napina; stań spokojnie, nigdy nie szarp smyczą i nie ciągnij psa, aby ukończyć odcinek. Nie trzeba kończyć pięciu powtórzeń. Ból, kulawizna lub nagła zmiana chodu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty, nie samodzielnej ekspozycji przy przechodniach. Nie ćwicz w ruchu ulicznym tylko po to, by odmierzyć 50 metrów.",
+    "en": "Start in a quiet place with a comfortable non-tightening harness or collar and a regular lead. End the attempt if the dog withdraws, freezes, is clearly distressed or the lead tightens; stop calmly, never jerk the lead or pull the dog to finish the stretch. There is no need to complete five repetitions. Pain, lameness or a sudden gait change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo exposure near passers-by. Do not practise among traffic just to measure 50 metres."
+  },
+  "steps": [
+    {
+      "ordinal": 1,
+      "motion": "slackWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przejdź pięć odmierzonych metrów, nagradzając psa przy Twoim boku, gdy smycz jest luźna.",
+        "setup": [
+          "Spokojna, bezpieczna przestrzeń z odcinkiem 5 metrów",
+          "Wygodny sprzęt, zwykła luźna smycz, nagroda przy boku psa"
+        ],
+        "reps": [
+          "Stań z psem po wygodnej dla niego stronie",
+          "Idź 5 metrów, nagradzając przy boku za luźną smycz",
+          "Zatrzymaj się i oznacz po przejściu całego odcinka bez napięcia"
+        ],
+        "note": "Jeśli smycz się napnie przed końcem, zatrzymaj próbę bez korekty lub sygnału błędu. Następnym razem poproś o krótszy odcinek.",
+        "criterion": "Pies przechodzi ciągłe 5 metrów przy opiekunie z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Walk a measured five metres, rewarding the dog at your side while the lead stays slack.",
+        "setup": [
+          "A calm safe place with a measured five-metre stretch",
+          "Comfortable equipment, a regular slack lead and rewards at the dog's side"
+        ],
+        "reps": [
+          "Stand with the dog on a comfortable side",
+          "Walk five metres, rewarding beside you for a slack lead",
+          "Stop and mark after the whole stretch without tension"
+        ],
+        "note": "If the lead tightens before the end, stop the attempt without a correction or error signal. Ask for less distance next time.",
+        "criterion": "The dog walks a continuous five metres beside the handler with a slack lead."
+      }
+    },
+    {
+      "ordinal": 2,
+      "motion": "slackWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Wydłuż ten sam spokojny spacer do dziesięciu metrów bez napięcia smyczy.",
+        "setup": [
+          "Odmierzone 10 metrów bez nowych rozproszeń",
+          "Nagrody w zasięgu ręki przy stronie psa"
+        ],
+        "reps": [
+          "Rusz spokojnie z luźną smyczą",
+          "Przejdź 10 metrów, nagradzając przy boku za luz",
+          "Oznacz tylko ciągły odcinek z luźną smyczą"
+        ],
+        "note": "Nie wydłużaj jednocześnie odstępu między nagrodami i trasy. Jeśli pies chce węszyć, przerwij próbę i daj mu na to przestrzeń.",
+        "criterion": "Pies przechodzi ciągłe 10 metrów przy opiekunie z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Lengthen the same calm walk to ten metres without tension in the lead.",
+        "setup": [
+          "A measured ten metres with no new distractions",
+          "Rewards within reach on the dog's side"
+        ],
+        "reps": [
+          "Set off calmly with the lead slack",
+          "Walk ten metres, rewarding at your side for slack",
+          "Mark only a continuous stretch on a loose lead"
+        ],
+        "note": "Do not lengthen both the distance between rewards and the route at once. If the dog wants to sniff, end the attempt and give them room to do so.",
+        "criterion": "The dog walks a continuous ten metres beside the handler with a slack lead."
+      }
+    },
+    {
+      "ordinal": 3,
+      "motion": "slackWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przejdź 20 metrów, utrzymując smycz luźną i nagradzając obok psa.",
+        "setup": [
+          "Odmierzone 20 metrów w spokojnym miejscu",
+          "Smycz ma swobodny łuk, nie jest skrócona na sztywno"
+        ],
+        "reps": [
+          "Zacznij od psa obok Ciebie",
+          "Przejdź 20 metrów z nagrodami podawanymi przy jego boku",
+          "Oznacz ciągły odcinek bez napięcia"
+        ],
+        "note": "Dwadzieścia metrów to nie to samo co dwadzieścia kroków ze starszego ćwiczenia. Jeśli smycz się napina, spokojnie stań i zakończ tę próbę bez szarpnięcia.",
+        "criterion": "Pies przechodzi ciągłe 20 metrów przy opiekunie z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "Walk 20 metres with the lead slack and rewards delivered beside the dog.",
+        "setup": [
+          "A measured 20 metres in a quiet place",
+          "The lead has a loose curve rather than being held tight"
+        ],
+        "reps": [
+          "Start with the dog beside you",
+          "Walk 20 metres, delivering rewards at their side",
+          "Mark a continuous stretch without tension"
+        ],
+        "note": "Twenty metres is not the same as twenty steps in the earlier exercise. If the lead tightens, stop calmly and end this attempt without a jerk.",
+        "criterion": "The dog walks a continuous 20 metres beside the handler with a slack lead."
+      }
+    },
+    {
+      "ordinal": 4,
+      "motion": "slackWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Na tej samej trasie przejdź spokojnie 35 metrów bez napinania smyczy.",
+        "setup": [
+          "Odmierzone 35 metrów z możliwością odejścia",
+          "Brak nowych osób lub psów na trasie"
+        ],
+        "reps": [
+          "Rusz spokojnie, gdy pies jest gotów",
+          "Przejdź 35 metrów z nagrodami przy jego boku",
+          "Oznacz, jeśli cała trasa pozostała na luźnej smyczy"
+        ],
+        "note": "Jeśli potrzebna jest przerwa, zrób ją; niedokończony odcinek nie jest powodem do ciągnięcia psa dalej. Następnym razem skróć dystans.",
+        "criterion": "Pies przechodzi ciągłe 35 metrów przy opiekunie z luźną smyczą."
+      },
+      "en": {
+        "title": "",
+        "instruction": "On the same route, walk a calm 35 metres without tightening the lead.",
+        "setup": [
+          "A measured 35 metres with an exit",
+          "No new people or dogs along the route"
+        ],
+        "reps": [
+          "Start calmly when the dog is ready",
+          "Walk 35 metres with rewards at their side",
+          "Mark if the whole route stayed on a slack lead"
+        ],
+        "note": "If a break is needed, take it; an unfinished stretch is no reason to pull the dog onward. Shorten the distance next time.",
+        "criterion": "The dog walks a continuous 35 metres beside the handler with a slack lead."
+      }
+    },
+    {
+      "ordinal": 5,
+      "motion": "slackWalk",
+      "sound": false,
+      "pl": {
+        "title": "",
+        "instruction": "Przy niewielkim rozproszeniu przejdź odmierzony odcinek 50 metrów na luźnej smyczy.",
+        "setup": [
+          "Odmierzona, bezpieczna trasa 50 metrów przy niewielkim rozproszeniu",
+          "Wygodna smycz z luzem, nagroda przy boku psa"
+        ],
+        "reps": [
+          "Rozpocznij, gdy pies może iść przy Tobie bez napięcia",
+          "Przejdź ciągłe 50 metrów, nagradzając spokojny luz przy boku",
+          "Oznacz po zakończeniu trasy bez napięcia smyczy"
+        ],
+        "note": "Pięćdziesiąt metrów pochodzi z celów kantonu, nie ze źródła metody. Ukończenie tego ćwiczenia w aplikacji nie zastępuje potwierdzenia przez uprawnioną osobę prowadzącą.",
+        "criterion": "Pies przechodzi ciągłe 50 metrów przy niewielkim rozproszeniu na luźnej smyczy."
+      },
+      "en": {
+        "title": "",
+        "instruction": "With low distraction, walk a measured 50-metre stretch on a slack lead.",
+        "setup": [
+          "A measured safe 50-metre route with low distraction",
+          "Comfortable slack lead, reward at the dog's side"
+        ],
+        "reps": [
+          "Begin when the dog can move beside you without tension",
+          "Walk a continuous 50 metres, rewarding calm slack at their side",
+          "Mark after the route ends with no lead tension"
+        ],
+        "note": "Fifty metres comes from the canton objectives, not the teaching source. Completing this app exercise does not replace confirmation by an authorized instructor.",
+        "criterion": "The dog walks a continuous 50 metres with low distraction on a slack lead."
+      }
+    }
+  ]
+}

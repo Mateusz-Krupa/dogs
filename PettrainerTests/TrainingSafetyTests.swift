@@ -13,11 +13,14 @@ final class TrainingSafetyTests: XCTestCase {
 
     private func issue(_ id: String) -> BehaviourIssue { Self.content.behaviourIssue(id: id)! }
     private func routine(_ id: String) -> CareRoutine { Self.content.careRoutine(id: id)! }
-    /// Every exercise that is expected to warn the owner: the three risk exercises
-    /// this file was written for, plus the nine added ladders.
+    /// Every exercise that carries point-of-use risk or cooperation guidance:
+    /// the three original risk exercises plus all additive skill ladders.
     static let safetyCarrierIds = ["drop", "handling", "wait", "touch", "u-turn", "back-up",
-                                   "muzzle", "chin-rest", "spin", "weave", "tidy-toys",
-                                   "paw-target"]
+                                    "muzzle", "chin-rest", "spin", "weave", "tidy-toys",
+                                    "paw-target", "play-end", "stay-60", "recall-15m",
+                                    "side-switch", "loose-lead-50m", "muzzle-10s", "pass-person",
+                                    "pass-seated-dog", "pass-jogger", "greeting-calm",
+                                    "pass-moving-group"]
 
     private func exercise(_ id: String) -> CatalogueEntry { Self.content.exercise(id: id)! }
 
@@ -248,8 +251,7 @@ final class TrainingSafetyTests: XCTestCase {
     /// in play). Nothing else may load with one, and no carrier may hold a stub.
     func testSafetyTextIsCarriedByTheRiskExercisesAndTheAddedLadders() {
         let riskExercises: Set<String> = ["drop", "handling", "wait"]
-        let addedLadders: Set<String> = ["touch", "u-turn", "back-up", "muzzle", "chin-rest",
-                                          "spin", "weave", "tidy-toys", "paw-target"]
+        let addedLadders = Set(Self.safetyCarrierIds).subtracting(["drop", "handling", "wait"])
         let carriers = Set(Self.content.catalogue.compactMap { entry in
             entry.safety == nil ? nil : entry.id
         })
