@@ -20,6 +20,21 @@ final class StringsTableTests: XCTestCase {
                        "Podnieś poprzeczkę")
     }
 
+    func testExerciseOverviewAndSafetyDisclosureLabelsResolveInBothLocales() {
+        let expected: [String: (pl: String, en: String)] = [
+            "session.overviewTitle": ("Jak przebiega ćwiczenie?", "How this exercise works"),
+            "session.safetyDetails": ("Szczegóły bezpieczeństwa", "Safety details"),
+            "session.safetyDetailsCollapsed": ("Zwinięte", "Collapsed"),
+            "session.safetyDetailsExpanded": ("Rozwinięte", "Expanded"),
+            "safety.noticeCompact": ("Wskazówki edukacyjne, nie opieka weterynaryjna.",
+                                     "Educational guidance, not veterinary care."),
+        ]
+        for (key, value) in expected {
+            XCTAssertEqual(StringsTable.string(key, language: "pl"), value.pl, key)
+            XCTAssertEqual(StringsTable.string(key, language: "en"), value.en, key)
+        }
+    }
+
     func testFormatKeysCarryPositionalPlaceholders() {
         // The %@/%lld contract fmt() depends on for both languages.
         let rungs = StringsTable.string("session.rungs", language: "pl")

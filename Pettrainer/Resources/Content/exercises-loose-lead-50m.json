@@ -13,11 +13,11 @@
   "names": {
     "pl": {
       "name": "50 metrów na luźnej smyczy",
-      "description": "Pies idzie obok Ciebie coraz dłuższy odcinek z luźną smyczą. Dystans mierzy się w metrach, nie zgaduje z liczby kroków."
+      "description": "Zacznij od 5 m na cichej trasie poza ruchem, nagradzaj luźną smycz przy boku. Stopniowo wydłużaj ją; celem jest ciągłe 50 m, bez ciągnięcia."
     },
     "en": {
       "name": "50 metres on a slack lead",
-      "description": "The dog walks a longer stretch beside you with the lead slack. Distance is measured in metres, not guessed from a step count."
+      "description": "Start with 5 m on a quiet route away from traffic, rewarding a slack lead at your side. Gradually lengthen it; aim for 50 continuous metres without pulling."
     }
   },
   "tagline": {
@@ -27,6 +27,10 @@
   "safety": {
     "pl": "Zacznij w spokojnym miejscu na wygodnych, nieuciskających szelkach lub obroży i zwykłej smyczy. Przerwij próbę, gdy pies się wycofuje, zastyga, wyraźnie się stresuje albo smycz się napina; stań spokojnie, nigdy nie szarp smyczą i nie ciągnij psa, aby ukończyć odcinek. Nie trzeba kończyć pięciu powtórzeń. Ból, kulawizna lub nagła zmiana chodu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty, nie samodzielnej ekspozycji przy przechodniach. Nie ćwicz w ruchu ulicznym tylko po to, by odmierzyć 50 metrów.",
     "en": "Start in a quiet place with a comfortable non-tightening harness or collar and a regular lead. End the attempt if the dog withdraws, freezes, is clearly distressed or the lead tightens; stop calmly, never jerk the lead or pull the dog to finish the stretch. There is no need to complete five repetitions. Pain, lameness or a sudden gait change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo exposure near passers-by. Do not practise among traffic just to measure 50 metres."
+  },
+  "safetySummary": {
+    "pl": "Napięcie smyczy, wycofanie, zamarcie lub stres: zatrzymaj próbę bez szarpania; nie wymuszaj. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Lead tension, withdrawal, freezing or distress: stop without jerking; do not force reps. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

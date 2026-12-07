@@ -12,11 +12,11 @@
   "names": {
     "pl": {
       "name": "zostań przez minutę",
-      "description": "Pies sam wybiera wygodną pozycję — stoi, siedzi lub leży — i pozostaje w niej coraz dłużej. Opiekun stoi blisko; tutaj ćwiczymy czas, a nie oddalanie się."
+      "description": "Pies wybiera pozycję, Ty zostajesz blisko. Po jednym „zostań” wydłużaj czas, przeplatając krótsze próby. Celem jest 60 sekund, bez oddalania się."
     },
     "en": {
       "name": "stay for a minute",
-      "description": "The dog chooses a comfortable position — standing, sitting or lying down — and remains there for longer. The handler stays close; this exercise builds duration, not distance away from the dog."
+      "description": "Let the dog choose a position, you stay nearby. After one “stay”, build duration and mix in shorter attempts. Aim for 60 seconds without moving away."
     }
   },
   "tagline": {
@@ -26,6 +26,10 @@
   "safety": {
     "pl": "Przerwij próbę od razu, gdy pies się wycofuje, zastyga, jest wyraźnie zestresowany albo zmienia pozycję, bo jest mu niewygodnie; nie trzeba kończyć pięciu powtórzeń. Nie sadzaj ani nie przytrzymuj psa, żeby dotrwał do czasu. Ból, sztywnienie lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie mocniejszego nacisku. Obraz stojącego psa to tylko przykład — siedzenie i leżenie są tak samo dopuszczalne.",
     "en": "End the attempt immediately if the dog withdraws, freezes, is clearly distressed or changes position because they are uncomfortable; there is no need to finish five repetitions. Do not put the dog into a sit or hold them in place to run out the clock. Pain, stiffness or a sudden change in movement starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not more pressure. The standing dog in the picture is only an example — sitting and lying down count equally."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, dyskomfort lub sztywność: przerwij; nie przytrzymuj ani nie wymuszaj. Ból, nagła zmiana lub sztywność: najpierw weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, discomfort or stiffness: stop; never hold the dog or force the set. Pain, sudden change or stiffness: veterinarian first. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

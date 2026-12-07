@@ -13,11 +13,11 @@
   "names": {
     "pl": {
       "name": "przywołanie z 15 metrów",
-      "description": "Pies wraca bezpośrednio z coraz większej odległości i pozostaje przy opiekunie. Długa linka na szelkach zabezpiecza ćwiczenie, ale nigdy nie służy do przyciągania psa."
+      "description": "Zacznij od 5 m w ciszy, z dala od ruchu i psów, z linką luźno przypiętą do szelek. Zwiększaj dystans, nagradzając powrót i pozostanie obok; celem jest 15 m."
     },
     "en": {
       "name": "recall from 15 metres",
-      "description": "The dog returns directly from increasing distance and remains by the handler. A long line on a harness keeps practice safe but is never used to pull the dog in."
+      "description": "Start at 5 m in a quiet place away from traffic and dogs, with a slack line on a harness. Increase distance, rewarding return and staying beside you; the aim is 15 m."
     }
   },
   "tagline": {
@@ -27,6 +27,10 @@
   "safety": {
     "pl": "Ćwicz tylko w bezpiecznym, spokojnym miejscu z długą linką przypiętą do wygodnych szelek; nie wypuszczaj psa luzem ani nie pracuj przy ruchu ulicznym, innych psach lub splątanej lince, żeby uzyskać 15 metrów. Nie szarp ani nie przyciągaj psa linką. Odsunięcie się, zamarcie lub wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty; nie rozwiązuj ich samodzielnym przywoływaniem wśród ludzi lub psów.",
     "en": "Practise only in a safe quiet place with a long line attached to a comfortable harness; do not let the dog off lead or work near traffic, other dogs or a tangled line just to reach 15 metres. Never jerk or reel the dog in with the line. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not try to resolve it by solo recall practice among people or dogs."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie lub stres: przerwij; linka ma być luźna, nie przyciągaj psa ani nie wymuszaj. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing or distress: stop; keep the line slack, never reel the dog in or force the set. Pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

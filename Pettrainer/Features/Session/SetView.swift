@@ -125,13 +125,21 @@ private struct SetContentView: View {
                     if let placeChange = session.placeChange {
                         placeNote(placeChange)
                     }
+                    if session.entry.safetySummary != nil {
+                        exerciseOverview
+                    }
                     // Safety first: the exercise-owned warning from content JSON
                     // and the shared scope line sit above the instruction on
                     // every step, including a set resumed at any position.
                     if let safety = session.entry.safety {
-                        ExerciseSafetyCard(text: ContentLocale.value(safety))
+                        if let summary = session.entry.safetySummary {
+                            ExerciseSafetyCard(text: ContentLocale.value(summary),
+                                               details: ContentLocale.value(safety))
+                        } else {
+                            ExerciseSafetyCard(text: ContentLocale.value(safety))
+                        }
                     }
-                    SafetyNotice()
+                    SafetyNotice(compact: session.entry.safetySummary != nil)
                     card
                     // Test-only seam (task 6.3): an accessibility pass is worthless
                     // unless it can show the content size it asked for is the one the
@@ -194,6 +202,25 @@ private struct SetContentView: View {
         .padding(18)
         .frame(maxWidth: .infinity)
         .cardSurface()
+    }
+
+    private var exerciseOverview: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            Text("session.overviewTitle")
+                .font(.system(size: 10, weight: .bold))
+                .tracking(1.1)
+                .foregroundStyle(Theme.muted)
+                .textCase(.uppercase)
+            Text(ContentLocale.value(session.entry.names).description)
+                .font(.system(size: 14))
+                .foregroundStyle(Theme.ink)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardSurface()
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("exercise-overview")
     }
 
     private func placeNote(_ change: SetModel.PlaceChange) -> some View {
@@ -284,10 +311,12 @@ private struct SetContentView: View {
 
     private var disclosures: some View {
         VStack(alignment: .leading, spacing: 8) {
-            DisclosureRow(titleKey: "session.aboutTitle", expanded: $showAbout) {
-                Text(ContentLocale.value(session.entry.names).description)
-                    .font(.system(size: 14))
-                    .foregroundStyle(Theme.muted)
+            if session.entry.safetySummary == nil {
+                DisclosureRow(titleKey: "session.aboutTitle", expanded: $showAbout) {
+                    Text(ContentLocale.value(session.entry.names).description)
+                        .font(.system(size: 14))
+                        .foregroundStyle(Theme.muted)
+                }
             }
             if !mistakes.isEmpty {
                 Text("session.whenNotWorking")

@@ -15,11 +15,11 @@
   "names": {
     "pl": {
       "name": "spokojne przejście obok ruchomej grupy",
-      "description": "Pies na luźnej smyczy idzie z opiekunem szerokim, otwartym pasem wzdłuż luźno poruszającej się grupy najwyżej pięciu umówionych osób. Nie wchodź między ludzi ani w tłum."
+      "description": "Zacznij z jedną osobą w otwartej przestrzeni z wyjściem. Dodawaj grupę po jednej stronie; idź z psem otwartym pasem obok, pies po zewnętrznej stronie. Celem jest minięcie obok najwyżej pięciu, nie między nimi."
     },
     "en": {
       "name": "walk calmly alongside a moving group",
-      "description": "On a slack lead, the dog walks with the handler along a wide, open lane beside a loosely moving group of at most five consenting people. Do not enter between people or into a crowd."
+      "description": "Start with one helper in an open space with an exit. Add a group on one side; walk the adjacent open lane with the dog on the outer side. Aim for a pass beside at most five, never through them."
     }
   },
   "tagline": {
@@ -29,6 +29,10 @@
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie zabieraj psa w przypadkowy tłum, żeby wykonać to ćwiczenie. Potrzebujesz zgadzających się dorosłych pomocników, szeroko otwartej trasy i wyjścia, bez ciasnego korytarza; grupa porusza się wspólnie po jednej stronie szerokiej trasy, a opiekun z psem idą sąsiednim, otwartym pasem; pies jest po zewnętrznej stronie opiekuna, dalej od ludzi. Jeśli grupa zacieśnia przejście, pies się wycofuje, zastyga, napina smycz albo wyraźnie się stresuje, zakończ próbę i odejdź bez szarpania — nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnej ekspozycji w grupie. Jeśli nie da się zapewnić otwartej, bezpiecznej drogi, pomiń to ćwiczenie albo wybierz łatwiejszą wersję z mniejszą liczbą pomocników w otwartej przestrzeni.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not take the dog into an unsuspecting crowd to perform this exercise. Use consenting adult helpers, a wide open route and an exit, never a narrow corridor; the group moves together on one side of a broad route while handler and dog use the adjacent open lane; the dog walks on the handler’s outer side, farther from people. If the group closes the route, the dog withdraws, freezes, tightens the lead or is clearly distressed, end the attempt and leave without jerking — never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo group exposure. If no open safe route can be arranged, skip this exercise or practise an easier version with fewer helpers in a wide open space."
+  },
+  "safetySummary": {
+    "pl": "Zwężenie pasa, wycofanie, zamarcie, napięta smycz lub stres: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta.",
+    "en": "Lane narrowing, withdrawal, freezing, tight lead or distress: stop and leave; do not force a pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

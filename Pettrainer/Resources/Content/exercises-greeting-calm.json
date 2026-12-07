@@ -15,11 +15,11 @@
   "names": {
     "pl": {
       "name": "spokój, gdy witasz inną osobę",
-      "description": "To Ty witasz się z drugą osobą. Pies pozostaje po stronie dalszej od niej, na luźnej smyczy; nie musi podchodzić ani dawać się głaskać."
+      "description": "Umów dorosłego i wyjście; pies po dalszej stronie. Zacznij od „cześć”, potem dodaj kilka sekund rozmowy bez zmniejszania odstępu. Celem jest spokój, nie siad ani dotyk."
     },
     "en": {
       "name": "calm while you greet someone",
-      "description": "You greet the other person. The dog stays on the side away from them on a slack lead; they need not approach or be petted."
+      "description": "Arrange an adult and exit; the dog stays far-side. Begin with hello, then add a few seconds of conversation without closing the gap. Aim for calm, with no required sit or touch."
     }
   },
   "tagline": {
@@ -29,6 +29,10 @@
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Umawiaj się tylko z dorosłą osobą, która zgodziła się pomóc, w przestronnym miejscu z wolną drogą odejścia. Pies pozostaje po stronie dalszej na luźnej smyczy; nie zmuszaj go do siadu, kontaktu ani dotyku obcej osoby. Wycofanie, zamarcie, napięcie smyczy, skakanie ze stresu lub wyraźny niepokój kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego witania ludzi z psem u boku.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Arrange practice only with a consenting adult in a roomy place with a clear exit. The dog stays on the far side on a slack lead; do not force a sit, contact or touch from the other person. Withdrawal, freezing, lead tension, stress-related jumping or clear worry ends the attempt immediately — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice greeting people with the dog beside you."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, niepokój, napięcie smyczy lub skakanie ze stresu: zakończ powitanie i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, worry, lead tension or stress-jumping: end the greeting and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

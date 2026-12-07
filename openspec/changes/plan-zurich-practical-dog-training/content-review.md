@@ -3,6 +3,68 @@
 **Status: implemented in the ordinary catalogue.** This file records the official-code mapping and
 the reviewed PL/EN exercise copy. The user-facing UI is the exercise catalogue, not a course guide.
 Markers mean preparation only, never proof of an official goal.
+
+## D. Owner-approved session UX copy — copy review completed (2026-12-07)
+
+**Owner-approved scope; independent copy review completed with ZUX1–ZUX4 selected corrections applied.** Exact scope: the eleven IDs below only. Replace their `names.pl/en.description` with the paired arcs and add the exact D2 `safetySummary` pairs. Do not change names, steps, criteria, full `safety`, troubleshooting or methods. Existing B/C source mappings remain authoritative: Blue Cross play-ending guidance; Dogs Trust Stay, Recall, Walking skills, Walking nicely, Reactive dogs, Jumping up and Settle; Dogs Trust Ireland Muzzle. Durations/distances remain the already-reviewed product ladder/official endpoint distinctions, not new source claims. No new source or endorsement is claimed.
+
+### D1. Exact description replacements (start → practice → finish)
+
+| ID | `names.pl.description` | `names.en.description` |
+| --- | --- | --- |
+| `play-end` | Zacznij od krótkiej zabawy i nagradzaj spokojną przerwę. Dodaj dobrowolne puszczenie i sygnał „koniec”, także z zabawką w dłoni. Celem jest zakończenie na pierwszym haśle bez napierania. | Start with a short game and reward a calm pause. Add voluntary release and the “finished” cue, even while holding the toy. Aim to end on the first cue without crowding. |
+| `stay-60` | Pies wybiera pozycję, Ty zostajesz blisko. Po jednym „zostań” wydłużaj czas, przeplatając krótsze próby. Celem jest 60 sekund, bez oddalania się. | Let the dog choose a position, you stay nearby. After one “stay”, build duration and mix in shorter attempts. Aim for 60 seconds without moving away. |
+| `recall-15m` | Zacznij od 5 m w ciszy, z dala od ruchu i psów, z linką luźno przypiętą do szelek. Zwiększaj dystans, nagradzając powrót i pozostanie obok; celem jest 15 m. | Start at 5 m in a quiet place away from traffic and dogs, with a slack line on a harness. Increase distance, rewarding return and staying beside you; the aim is 15 m. |
+| `side-switch` | W spokojnym miejscu prowadź psa łukiem za Tobą; ćwicz obie strony, potem wygaszaj smakołyk i dodaj sygnał. Celem jest dobrowolna zmiana po jednym haśle i geście. | In a quiet place, guide the dog in an arc behind you; practise both sides, then fade the treat and add a cue. Aim for a voluntary side change on one cue and gesture. |
+| `loose-lead-50m` | Zacznij od 5 m na cichej trasie poza ruchem, nagradzaj luźną smycz przy boku. Stopniowo wydłużaj ją; celem jest ciągłe 50 m, bez ciągnięcia. | Start with 5 m on a quiet route away from traffic, rewarding a slack lead at your side. Gradually lengthen it; aim for 50 continuous metres without pulling. |
+| `muzzle-10s` | Pokaż pusty kosz z rozpiętymi paskami. Pies dobrowolnie wkłada pysk; stopniowo wydłużaj z 3 do 10 s, nagradzając z przodu. Celem jest 10 s bez unikania; pies może odejść. | Present an empty basket with straps undone. The dog chooses nose-in; gradually build from 3 to 10 seconds, rewarding at the front. Aim for 10 seconds without avoidance; the dog may leave. |
+| `pass-person` | Umów dorosłego pomocnika i szeroką trasę z wyjściem. Zacznij przy stojącej osobie, potem dodaj powolne podejście i minięcie; pies po dalszej stronie. Celem jest spokojne minięcie w wygodnym odstępie. | Arrange an adult helper, wide route and exit. Start beside a still person, then add a slow approach and pass with the dog far-side. Aim for a calm pass at a comfortable gap. |
+| `pass-seated-dog` | Umów spokojnego siedzącego psa, odstęp i wyjścia dla obu. Odległa obserwacja przechodzi w kroki równoległe i szerokie minięcie; Twój pies pozostaje po dalszej stronie, bez kontaktu. | Arrange a calm seated dog, ample gap and exits for both teams. Build from distant observation to parallel steps and a wide pass, keeping your dog far-side with no contact. |
+| `pass-jogger` | Zacznij w szerokim miejscu z wyjściem, z dala od ruchu, gdy pomocnik idzie z przeciwka. Poszerz odstęp przed krótkim truchtem, potem dodaj minięcie; pies po dalszej stronie. Celem jest spokój, nie prędkość. | Start in a wide place with an exit, away from traffic, while the helper walks oncoming. Widen the gap before a brief jog, then add a pass; the dog stays far-side. Aim for calm, not speed. |
+| `greeting-calm` | Umów dorosłego i wyjście; pies po dalszej stronie. Zacznij od „cześć”, potem dodaj kilka sekund rozmowy bez zmniejszania odstępu. Celem jest spokój, nie siad ani dotyk. | Arrange an adult and exit; the dog stays far-side. Begin with hello, then add a few seconds of conversation without closing the gap. Aim for calm, with no required sit or touch. |
+| `pass-moving-group` | Zacznij z jedną osobą w otwartej przestrzeni z wyjściem. Dodawaj grupę po jednej stronie; idź z psem otwartym pasem obok, pies po zewnętrznej stronie. Celem jest minięcie obok najwyżej pięciu, nie między nimi. | Start with one helper in an open space with an exit. Add a group on one side; walk the adjacent open lane with the dog on the outer side. Aim for a pass beside at most five, never through them. |
+
+### D2. Exact compact safety summaries and coverage
+
+The following PL/EN values are each the complete `safetySummary` string: there is no runtime common-sentence or ending concatenation. Each keeps its own stop trigger and required vet-first/professional routes within ≤240 characters. Helper/setup/exit details are in the visible overview; full safety paragraphs stay unchanged and are revealed in one tap. This is a short presentation summary, not a substitute for those details.
+
+| ID | Exact `safetySummary.pl` | Exact `safetySummary.en` | Coverage anchored to the unchanged full `safety` text |
+| --- | --- | --- | --- |
+| `play-end` | Sztywnienie, wycofanie lub stres: przerwij; nie kończ serii na siłę ani nie wyrywaj zabawki. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zabawki: certyfikowany behawiorysta. | Stiffening, withdrawal or distress: stop; do not force the set or snatch the toy. Pain/sudden change: veterinarian. Bite-history aggression/escalating toy guarding: certified behaviour professional. | `safety.*`: stiffening/withdrawal/distress, no forced mouth or five reps, vet-first, bite-history aggression/toy guarding. |
+| `stay-60` | Wycofanie, zamarcie, dyskomfort lub sztywność: przerwij; nie przytrzymuj ani nie wymuszaj. Ból, nagła zmiana lub sztywność: najpierw weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta. | Withdrawal, freezing, discomfort or stiffness: stop; never hold the dog or force the set. Pain, sudden change or stiffness: veterinarian first. Bite-history aggression/escalating guarding: certified behaviour professional. | `safety.*`: free posture, discomfort/freezing/stiffness, no restraint/five reps, vet-first, bite-history aggression/escalating guarding. |
+| `recall-15m` | Wycofanie, zamarcie lub stres: przerwij; linka ma być luźna, nie przyciągaj psa ani nie wymuszaj. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta. | Withdrawal, freezing or distress: stop; keep the line slack, never reel the dog in or force the set. Pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional. | `safety.*`: safe long-line/harness setting, no traffic/dogs/tangles/reeling, stop, vet-first, bite-history aggression/escalating guarding. |
+| `side-switch` | Wycofanie, zamarcie lub stres: przerwij; nie ciągnij smyczą ani przy jezdni. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta. | Withdrawal, freezing or distress: stop; never pull the dog or practise by roads. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional. | `safety.*`: clear rear route/slack lead, no squeezing or traffic, stop, lameness/pain/change vet-first, bite-history aggression/escalating guarding. |
+| `loose-lead-50m` | Napięcie smyczy, wycofanie, zamarcie lub stres: zatrzymaj próbę bez szarpania; nie wymuszaj. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta. | Lead tension, withdrawal, freezing or distress: stop without jerking; do not force reps. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional. | `safety.*`: comfortable equipment/quiet route, stop on lead tension, no jerk/pulling/five reps, lameness/pain/change vet-first, bite-history aggression/escalating guarding. |
+| `muzzle-10s` | Wycofanie, zamarcie, pocieranie lub stres: przerwij; nie przytrzymuj pyska ani nie wymuszaj prób. Otarcie/ból/nagła zmiana: weterynarz. Lęk dotyku pyska lub agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta. | Withdrawal, freezing, rubbing or distress: stop; never hold the muzzle or force reps. Chafing/pain/sudden change: veterinarian. Face-touch fear or bite-history aggression/escalating guarding: certified behaviour professional. | `safety.*`: fitted basket/pant/drink, free withdrawal, no force/fastening, rubbing/chafing/vet, face-touch fear and bite-history/guarding referral. |
+| `pass-person` | Wycofanie, zamarcie, stres lub napięcie smyczy: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta. | Withdrawal, freezing, distress or lead tension: stop and leave; no forced pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional. | `safety.*`: comfortable-dog scope, consenting adult/wide gap/exit/far-side, stop/no forced reps, vet-first, reactivity and aggression referrals. |
+| `pass-seated-dog` | Jeśli którykolwiek pies wstaje, warczy, napina się, zastyga lub chce odejść: przerwij i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta. | If either dog stands, growls, tenses, freezes or wants to leave: stop and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional. | `safety.*`: both consenting teams/ample exits/no nose contact, either-dog stand/tension/growl/leave stop, vet-first and behaviour referrals. |
+| `pass-jogger` | Pogoń, napięcie smyczy, wycofanie, zamarcie lub stres: stop i odejdź; nie wymuszaj. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta. | Chasing, lead tension, withdrawal, freezing or distress: stop and leave; do not force a pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional. | `safety.*`: consenting helper/no traffic or unsuspecting runners/wide gap/exit, chase/pull/freeze stop, vet-first and behaviour referrals. |
+| `greeting-calm` | Wycofanie, zamarcie, niepokój, napięcie smyczy lub skakanie ze stresu: zakończ powitanie i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta. | Withdrawal, freezing, worry, lead tension or stress-jumping: end the greeting and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional. | `safety.*`: consenting adult/space/exit/far side/no forced sit/contact, worry/stress stop, vet-first and behaviour referrals. |
+| `pass-moving-group` | Zwężenie pasa, wycofanie, zamarcie, napięta smycz lub stres: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta. | Lane narrowing, withdrawal, freezing, tight lead or distress: stop and leave; do not force a pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional. | `safety.*`: consenting adults/no crowd or corridor/open adjacent lane/exit, narrowing/withdrawal/freeze/tension stop, vet-first and behaviour referrals. |
+
+### D2a. Prior trigger coverage check (not copy to bundle)
+
+| ID | Specific PL | Specific EN | Coverage against existing full safety / arc source |
+| --- | --- | --- | --- |
+| `play-end` | Krótka zabawa i przerwy; nie wyrywaj zabawki, nie otwieraj pyska siłą ani nie karz pobudzenia. Sztywnienie kończy próbę. | Keep play brief with breaks; never snatch the toy, force the mouth open or punish excitement. Stiffening ends the attempt. | Full play safety: stiffening, voluntary release, guarding referral; common ending retains pain/bite/guarding routes. Blue Cross play source and five shipped rungs. |
+| `stay-60` | Pies wybiera pozycję; nie ustawiaj go ani nie przytrzymuj. Dyskomfort, zmiana pozycji z niewygody lub sztywność: przerwij; przy sztywności lub nagłej zmianie ruchu najpierw weterynarz. | The dog chooses their position; never place or restrain them. Discomfort, changing position from discomfort or stiffness: stop; stiffness or sudden movement change needs a veterinarian first. | Full stay safety: freedom of posture, discomfort/stiffness, no clock restraint; common ending covers other referrals. Dogs Trust Stay and 10→60 s rungs. |
+| `recall-15m` | Spokojne, bezpieczne miejsce, długa niezaplątana linka przy szelkach; bez ruchu ulicznego i innych psów. Nie spuszczaj psa ani nie szarp i nie przyciągaj linką dla uzyskania dystansu. | Use a quiet safe place and an untangled long line on a harness, away from traffic and other dogs. Never release the dog, jerk or reel them in to reach the distance. | Full recall safety: line/harness, traffic/dogs/tangles and no pulling; common ending retains referrals. Dogs Trust Recall and 5→15 m plus staying-by-handler ladder. |
+| `side-switch` | Dużo miejsca, luźna smycz, wolna trasa za Tobą; nie przeciskaj psa między nogami ani nie ciągnij przez jezdnię. Kulawizna lub nagła zmiana ruchu: najpierw weterynarz. | Use ample space, a slack lead and a clear route behind you; never squeeze the dog between your legs or pull across a road. Lameness or sudden movement change: veterinarian first. | Full side safety: route/road, voluntary arc, movement referral; common ending preserves bite/guarding boundary. Dogs Trust Walking skills and six mirrored/faded rungs. |
+| `loose-lead-50m` | Spokojna trasa poza ruchem ulicznym, wygodne niezaciskające szelki lub obroża i zwykła smycz. Napięcie smyczy: zatrzymaj próbę bez szarpania. Kulawizna lub nagła zmiana chodu: najpierw weterynarz. | Use a quiet route away from traffic, comfortable non-tightening harness or collar and a regular lead. Lead tension: stop the attempt without jerking. Lameness or sudden gait change: veterinarian first. | Full walking safety: equipment, traffic, tension stop and gait referral; common ending preserves other routes. Dogs Trust Walking nicely and 5→50 m rungs. |
+| `muzzle-10s` | Dopasowany kaganiec koszowy pozwala dyszeć, pić i brać nagrody; pasy rozpięte, głowa wolna. Pocieranie kończy próbę; otarcie: weterynarz. Lęk przed dotykiem pyska: certyfikowany behawiorysta przed samodzielnym treningiem. Kaganiec nie leczy lęku ani nie zastępuje dystansu. | A fitted basket muzzle allows panting, drinking and rewards; straps undone, head free. Rubbing ends the attempt; chafing needs a veterinarian. Fear of face touch: certified behaviour professional before solo training. A muzzle neither treats fear nor replaces distance. | Full muzzle safety: breathing/drinking/rewards, free withdrawal/no fastening, rubbing/chafing and face-touch fear route; common ending covers pain/other referrals. Dogs Trust Ireland Muzzle and voluntary 3→10 s rungs. |
+| `pass-person` | Tylko umówiony dorosły pomocnik, szeroka trasa, bezpieczny odstęp i wyjście; pies po dalszej stronie na luźnej smyczy. Napięcie smyczy: przerwij i odejdź bez szarpania. | Use only an agreed adult helper, a wide route, safe gap and exit; dog on the far side with a slack lead. Lead tension: stop and leave without jerking. | Full person safety: consent, far side, gap/exit and tension stop; common + encounter endings retain all referral triggers. Existing C method/source map and still→oncoming ladder. |
+| `pass-seated-dog` | Tylko umówiony opiekun ze spokojnym psem na smyczy, duży odstęp i wyjścia dla obu zespołów; Twój pies po dalszej stronie, bez kontaktu nos w nos. Jeśli którykolwiek pies wstaje, napina się, warczy lub chce odejść, przerwij bez szarpania. | Use only an agreed handler with a calm leashed dog, ample distance and exits for both teams; yours stays on the far side, no nose-to-nose contact. If either dog stands, tenses, growls or wants to leave, stop without jerking. | Full two-dog safety: both teams, seated dog/standing stop, no contact and exit; common + encounter endings retain all referrals. C's explicitly adapted distance-led ladder, not a verbatim source protocol. |
+| `pass-jogger` | Umów dorosłego pomocnika i przewidywalny ruch, daleko od ruchu ulicznego; duży odstęp, wyjście, pies po dalszej stronie na luźnej smyczy. Pogoń lub szarpanie: przerwij i odejdź spokojnie. | Agree predictable movement with an adult helper, away from traffic; ample gap, exit, dog on the far side with a slack lead. Chasing or pulling: stop and leave calmly. | Full jogger safety: no unsuspecting runners/traffic, gap/exit and chase stop; common + encounter endings retain referrals. C movement progression preserves wider walking gap before brief jog, not immediate oncoming pass. |
+| `greeting-calm` | Umów dorosłego pomocnika, dużo miejsca i wyjście; pies po dalszej stronie na luźnej smyczy, bez wymuszania siadu, kontaktu lub dotyku. Napięcie smyczy lub skakanie ze stresu: przerwij i odejdź bez szarpania. | Arrange an adult helper, ample space and exit; dog on the far side with a slack lead, no forced sit, contact or touch. Lead tension or stress-related jumping: stop and leave without jerking. | Full greeting safety: handler greets, no forced sit/touch, exit and stress-jump stop; common + encounter endings retain referrals. C Jumping up/Settle mapping and distant→brief conversation rungs. |
+| `pass-moving-group` | Tylko umówieni dorośli, nie tłum: grupa po jednej stronie, Ty i pies otwartym pasem obok, pies dalej od ludzi. Zwężenie przejścia lub napięcie smyczy: odejdź bez szarpania. Bez bezpiecznej otwartej drogi pomiń ćwiczenie. | Use agreed adults, not a crowd: group on one side, you and dog in the open lane beside it, dog away from people. A narrowing route or lead tension: leave without jerking. Without a safe open route, skip this exercise. | Full group safety: no crowd/corridor, outer side/open lane, narrowing/tension stop and skip option; common + encounter endings retain referrals. C's explicit alongside-group adaptation, not a through-group protocol or legal completion claim. |
+
+### D4. Copy review disposition and unchanged boundaries
+
+- Independent copy/welfare review returned ZUX1–ZUX4: restore lameness→vet in loose-lead EN; chafing→vet and face-touch-fear→professional in muzzle; explicitly stop on either seated dog's growl; and preserve worry as a greeting stop trigger. The owner selected **all four**, and the exact PL/EN summary pairs in D2 include them.
+- The longer initial D3 fragments below are a **trigger-coverage audit only**, not bundled copy. D2 contains the exact complete `safetySummary` pairs (≤240 characters); no runtime concatenation is needed. Full `safety` paragraphs stay verbatim.
+- The descriptions are orientation, not replacements for point-of-use steps, precise scoring criteria, conditional recall-repeat guidance or safe interruption. No requirement to finish a five-rep set through refusal/distress. The first muzzle rung still has the existing easier unscored fallback.
+- Keep the separate visible educational scope notice, old-entry full-warning fallback, offline history, dog×exercise×environment isolation and exact 5-rep semantics unchanged. No DB migration. One-tap details must preserve all full copy; summary assembly is an editorial convenience only.
+- The copy review does not verify bundled checksums, simulator rendering or deployment. App implementation and its tests are in tasks 8.3–8.6; the final scoped review is in task 8.7.
 `exerciseIds` contain only IDs already present in the catalogue; later batches may add newly
 approved IDs after their own copy gate. Codes are stable German legal identifiers, not translated.
 
@@ -252,11 +314,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "spokojny koniec zabawy",
-      "description": "Na jeden sygnał pies kończy wspólną zabawę i nie napiera na opiekuna, nawet gdy zabawka pozostaje w ręce. Oddanie przedmiotu to tylko część tej umiejętności."
+      "description": "Zacznij od krótkiej zabawy i nagradzaj spokojną przerwę. Dodaj dobrowolne puszczenie i sygnał „koniec”, także z zabawką w dłoni. Celem jest zakończenie na pierwszym haśle bez napierania."
     },
     "en": {
       "name": "end play calmly",
-      "description": "On one cue the dog ends a shared game and does not crowd the handler, even while the toy stays in their hand. Releasing an item is only part of this skill."
+      "description": "Start with a short game and reward a calm pause. Add voluntary release and the “finished” cue, even while holding the toy. Aim to end on the first cue without crowding."
     }
   },
   "tagline": {
@@ -266,6 +328,10 @@ The reviewer must check each motion/rung against actual content before vocabular
   "safety": {
     "pl": "Zakończ próbę od razu, jeśli pies się wycofuje, sztywnieje lub wyraźnie się stresuje; nie trzeba kończyć pięciu powtórzeń. Nie wyszarpuj zabawki, nie otwieraj pyska siłą i nie karz za pobudzenie. Podejrzenie bólu albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zabawki wymagają certyfikowanego behawiorysty, a nie dalszej samodzielnej zabawy treningowej. Krótkie przerwy i nagroda po zakończeniu zabawy są częścią ćwiczenia, nie odmową dalszej zabawy na zawsze.",
     "en": "End the attempt immediately if the dog withdraws, stiffens or is clearly distressed; you do not need to finish five repetitions. Never snatch the toy, force the mouth open or punish excitement. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating toy guarding needs a certified behaviour professional, not more solo play training. Brief breaks and a reward after play ends are part of this exercise, not a permanent ban on playing."
+  },
+  "safetySummary": {
+    "pl": "Sztywnienie, wycofanie lub stres: przerwij; nie kończ serii na siłę ani nie wyrywaj zabawki. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zabawki: certyfikowany behawiorysta.",
+    "en": "Stiffening, withdrawal or distress: stop; do not force the set or snatch the toy. Pain/sudden change: veterinarian. Bite-history aggression/escalating toy guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -507,11 +573,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "zostań przez minutę",
-      "description": "Pies sam wybiera wygodną pozycję — stoi, siedzi lub leży — i pozostaje w niej coraz dłużej. Opiekun stoi blisko; tutaj ćwiczymy czas, a nie oddalanie się."
+      "description": "Pies wybiera pozycję, Ty zostajesz blisko. Po jednym „zostań” wydłużaj czas, przeplatając krótsze próby. Celem jest 60 sekund, bez oddalania się."
     },
     "en": {
       "name": "stay for a minute",
-      "description": "The dog chooses a comfortable position — standing, sitting or lying down — and remains there for longer. The handler stays close; this exercise builds duration, not distance away from the dog."
+      "description": "Let the dog choose a position, you stay nearby. After one “stay”, build duration and mix in shorter attempts. Aim for 60 seconds without moving away."
     }
   },
   "tagline": {
@@ -521,6 +587,10 @@ The reviewer must check each motion/rung against actual content before vocabular
   "safety": {
     "pl": "Przerwij próbę od razu, gdy pies się wycofuje, zastyga, jest wyraźnie zestresowany albo zmienia pozycję, bo jest mu niewygodnie; nie trzeba kończyć pięciu powtórzeń. Nie sadzaj ani nie przytrzymuj psa, żeby dotrwał do czasu. Ból, sztywnienie lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie mocniejszego nacisku. Obraz stojącego psa to tylko przykład — siedzenie i leżenie są tak samo dopuszczalne.",
     "en": "End the attempt immediately if the dog withdraws, freezes, is clearly distressed or changes position because they are uncomfortable; there is no need to finish five repetitions. Do not put the dog into a sit or hold them in place to run out the clock. Pain, stiffness or a sudden change in movement starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not more pressure. The standing dog in the picture is only an example — sitting and lying down count equally."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, dyskomfort lub sztywność: przerwij; nie przytrzymuj ani nie wymuszaj. Ból, nagła zmiana lub sztywność: najpierw weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, discomfort or stiffness: stop; never hold the dog or force the set. Pain, sudden change or stiffness: veterinarian first. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -765,11 +835,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "przywołanie z 15 metrów",
-      "description": "Pies wraca bezpośrednio z coraz większej odległości i pozostaje przy opiekunie. Długa linka na szelkach zabezpiecza ćwiczenie, ale nigdy nie służy do przyciągania psa."
+      "description": "Zacznij od 5 m w ciszy, z dala od ruchu i psów, z linką luźno przypiętą do szelek. Zwiększaj dystans, nagradzając powrót i pozostanie obok; celem jest 15 m."
     },
     "en": {
       "name": "recall from 15 metres",
-      "description": "The dog returns directly from increasing distance and remains by the handler. A long line on a harness keeps practice safe but is never used to pull the dog in."
+      "description": "Start at 5 m in a quiet place away from traffic and dogs, with a slack line on a harness. Increase distance, rewarding return and staying beside you; the aim is 15 m."
     }
   },
   "tagline": {
@@ -779,6 +849,10 @@ The reviewer must check each motion/rung against actual content before vocabular
   "safety": {
     "pl": "Ćwicz tylko w bezpiecznym, spokojnym miejscu z długą linką przypiętą do wygodnych szelek; nie wypuszczaj psa luzem ani nie pracuj przy ruchu ulicznym, innych psach lub splątanej lince, żeby uzyskać 15 metrów. Nie szarp ani nie przyciągaj psa linką. Odsunięcie się, zamarcie lub wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty; nie rozwiązuj ich samodzielnym przywoływaniem wśród ludzi lub psów.",
     "en": "Practise only in a safe quiet place with a long line attached to a comfortable harness; do not let the dog off lead or work near traffic, other dogs or a tangled line just to reach 15 metres. Never jerk or reel the dog in with the line. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not try to resolve it by solo recall practice among people or dogs."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie lub stres: przerwij; linka ma być luźna, nie przyciągaj psa ani nie wymuszaj. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zasobów: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing or distress: stop; keep the line slack, never reel the dog in or force the set. Pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -1025,11 +1099,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "zmień stronę",
-      "description": "Pies dobrowolnie obchodzi nieruchomego opiekuna i przechodzi na drugą stronę ciała. Ćwiczymy obie strony osobno, bez pociągania smyczą."
+      "description": "W spokojnym miejscu prowadź psa łukiem za Tobą; ćwicz obie strony, potem wygaszaj smakołyk i dodaj sygnał. Celem jest dobrowolna zmiana po jednym haśle i geście."
     },
     "en": {
       "name": "switch sides",
-      "description": "The dog voluntarily goes around a still handler to the other side of their body. Each direction is practised separately, without pulling on the lead."
+      "description": "In a quiet place, guide the dog in an arc behind you; practise both sides, then fade the treat and add a cue. Aim for a voluntary side change on one cue and gesture."
     }
   },
   "tagline": {
@@ -1039,6 +1113,10 @@ The reviewer must check each motion/rung against actual content before vocabular
   "safety": {
     "pl": "Ćwicz w przestronnym, spokojnym miejscu, z luźną smyczą i drogą za Tobą wolną dla psa; nie przeciskaj go między nogami ani nie ciągnij przez ulicę. Odsunięcie się, zamarcie albo wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból, kulawizna lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty; nie trenuj wtedy mijania bodźców samodzielnie. Ruch pokazany na diagramie jest drogą psa za opiekunem, nie pociągnięciem smyczą.",
     "en": "Practise in a roomy quiet place with a slack lead and a clear route behind you; do not squeeze the dog between your legs or pull them across a road. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain, lameness or a sudden movement change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not practise passing triggers on your own in those cases. The diagram shows the dog's route behind the handler, never a pull on the lead."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie lub stres: przerwij; nie ciągnij smyczą ani przy jezdni. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing or distress: stop; never pull the dog or practise by roads. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -1320,11 +1398,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "50 metrów na luźnej smyczy",
-      "description": "Pies idzie obok Ciebie coraz dłuższy odcinek z luźną smyczą. Dystans mierzy się w metrach, nie zgaduje z liczby kroków."
+      "description": "Zacznij od 5 m na cichej trasie poza ruchem, nagradzaj luźną smycz przy boku. Stopniowo wydłużaj ją; celem jest ciągłe 50 m, bez ciągnięcia."
     },
     "en": {
       "name": "50 metres on a slack lead",
-      "description": "The dog walks a longer stretch beside you with the lead slack. Distance is measured in metres, not guessed from a step count."
+      "description": "Start with 5 m on a quiet route away from traffic, rewarding a slack lead at your side. Gradually lengthen it; aim for 50 continuous metres without pulling."
     }
   },
   "tagline": {
@@ -1334,6 +1412,10 @@ The reviewer must check each motion/rung against actual content before vocabular
   "safety": {
     "pl": "Zacznij w spokojnym miejscu na wygodnych, nieuciskających szelkach lub obroży i zwykłej smyczy. Przerwij próbę, gdy pies się wycofuje, zastyga, wyraźnie się stresuje albo smycz się napina; stań spokojnie, nigdy nie szarp smyczą i nie ciągnij psa, aby ukończyć odcinek. Nie trzeba kończyć pięciu powtórzeń. Ból, kulawizna lub nagła zmiana chodu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymagają certyfikowanego behawiorysty, nie samodzielnej ekspozycji przy przechodniach. Nie ćwicz w ruchu ulicznym tylko po to, by odmierzyć 50 metrów.",
     "en": "Start in a quiet place with a comfortable non-tightening harness or collar and a regular lead. End the attempt if the dog withdraws, freezes, is clearly distressed or the lead tightens; stop calmly, never jerk the lead or pull the dog to finish the stretch. There is no need to complete five repetitions. Pain, lameness or a sudden gait change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo exposure near passers-by. Do not practise among traffic just to measure 50 metres."
+  },
+  "safetySummary": {
+    "pl": "Napięcie smyczy, wycofanie, zamarcie lub stres: zatrzymaj próbę bez szarpania; nie wymuszaj. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Lead tension, withdrawal, freezing or distress: stop without jerking; do not force reps. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -1576,11 +1658,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   "names": {
     "pl": {
       "name": "pysk w kagańcu przez 10 sekund",
-      "description": "Pies sam wkłada pysk do nieruchomego, niezapiętego kagańca koszowego i zostaje w nim coraz dłużej. Czas dotyczy dobrowolnego włożenia pyska, nie zapięcia pasków."
+      "description": "Pokaż pusty kosz z rozpiętymi paskami. Pies dobrowolnie wkłada pysk; stopniowo wydłużaj z 3 do 10 s, nagradzając z przodu. Celem jest 10 s bez unikania; pies może odejść."
     },
     "en": {
       "name": "nose in the muzzle for 10 seconds",
-      "description": "The dog puts their snout into a still, unfastened basket muzzle on their own and stays longer each time. The duration concerns voluntary insertion, not fastening the straps."
+      "description": "Present an empty basket with straps undone. The dog chooses nose-in; gradually build from 3 to 10 seconds, rewarding at the front. Aim for 10 seconds without avoidance; the dog may leave."
     }
   },
   "tagline": {
@@ -1589,7 +1671,11 @@ The reviewer must check each motion/rung against actual content before vocabular
   },
   "safety": {
     "pl": "Kaganiec koszowy musi pozwalać psu dyszeć, pić i przyjmować nagrody, bez ucisku na pysk lub oczy. Pies zawsze może sam wycofać pysk: nie wciskaj go, nie trzymaj głowy ani nie zapinaj pasków, żeby odliczyć czas. Wycofanie, zamarcie, pocieranie kagańca lub wyraźny stres kończą próbę od razu — zdejmij kaganiec spokojnie, nie odliczaj dalej ani nie kończ na siłę pięciu powtórzeń. Ból, otarcie lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia, nasilająca się obrona zasobów lub lęk przy dotykaniu pyska wymagają certyfikowanego behawiorysty przed samodzielnym treningiem. Kaganiec nie leczy lęku i nie zastępuje bezpiecznego dystansu.",
-    "en": "The basket muzzle must allow panting, drinking and rewards, without pressure on the mouth or eyes. The dog may withdraw their nose at any time: never push it in, hold the head or fasten the straps to run out the clock. Withdrawal, freezing, rubbing the muzzle or clear distress ends the attempt right away — remove it calmly, do not keep counting or force five repetitions to finish. Pain, chafing or a sudden behaviour change starts with your veterinarian. Aggression with a bite history, escalating resource guarding or fear of face touch needs advice from a certified behaviour professional; consult your veterinarian first if pain is possible. A muzzle does not treat fear or replace safe distance."
+    "en": "The basket muzzle must allow panting, drinking and rewards, without pressure on the mouth or eyes. The dog may withdraw their nose at any time: never push it in, hold the head or fasten the straps to run out the clock. Withdrawal, freezing, rubbing the muzzle or clear distress ends the attempt right away — remove it calmly, do not keep counting or force five repetitions to finish. Pain, chafing or a sudden behaviour change starts with your veterinarian. Aggression with a bite history, escalating resource guarding or fear of face touch needs a certified behaviour professional before solo training. A muzzle does not treat fear or replace safe distance."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, pocieranie lub stres: przerwij; nie przytrzymuj pyska ani nie wymuszaj prób. Otarcie/ból/nagła zmiana: weterynarz. Lęk dotyku pyska lub agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, rubbing or distress: stop; never hold the muzzle or force reps. Chafing/pain/sudden change: veterinarian. Face-touch fear or bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -1913,11 +1999,11 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "names": {
     "pl": {
       "name": "minięcie przechodnia",
-      "description": "Pies na luźnej smyczy przechodzi po stronie dalszej od nadchodzącej osoby. Ćwiczycie tylko z kimś, kto zgodził się pomóc."
+      "description": "Umów dorosłego pomocnika i szeroką trasę z wyjściem. Zacznij przy stojącej osobie, potem dodaj powolne podejście i minięcie; pies po dalszej stronie. Celem jest spokojne minięcie w wygodnym odstępie."
     },
     "en": {
       "name": "pass an oncoming person",
-      "description": "The dog walks on a slack lead on the side away from an oncoming person. Practise only with someone who agreed to help."
+      "description": "Arrange an adult helper, wide route and exit. Start beside a still person, then add a slow approach and pass with the dog far-side. Aim for a calm pass at a comfortable gap."
     }
   },
   "tagline": {
@@ -1927,6 +2013,10 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj przypadkowych przechodniów jako pomocników. Wybierz zgadzającą się dorosłą osobę, szeroką przestrzeń, bezpieczny odstęp i wyjście; pies idzie po stronie dalszej od niej. Wycofanie, zamarcie, napięcie smyczy lub wyraźny stres kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania ludzi.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use unsuspecting passers-by as helpers. Choose a consenting adult, wide space, a safe gap and an exit; the dog walks on the far side. Withdrawal, freezing, lead tension or clear distress ends the attempt right away — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo passing practice."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, stres lub napięcie smyczy: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, distress or lead tension: stop and leave; no forced pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -2128,11 +2218,11 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "names": {
     "pl": {
       "name": "minięcie osoby z siedzącym psem",
-      "description": "Pies na luźnej smyczy mija drugiego opiekuna z siedzącym przy nim psem, pozostając po stronie dalszej. Oba zespoły muszą móc spokojnie odejść."
+      "description": "Umów spokojnego siedzącego psa, odstęp i wyjścia dla obu. Odległa obserwacja przechodzi w kroki równoległe i szerokie minięcie; Twój pies pozostaje po dalszej stronie, bez kontaktu."
     },
     "en": {
       "name": "pass a person with a seated dog",
-      "description": "On a slack lead, the dog passes another handler with a dog sitting beside them, staying on the far side. Both teams must be able to leave calmly."
+      "description": "Arrange a calm seated dog, ample gap and exits for both teams. Build from distant observation to parallel steps and a wide pass, keeping your dog far-side with no contact."
     }
   },
   "tagline": {
@@ -2142,6 +2232,10 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj nieznanego psa do próby. Ćwicz tylko z drugim opiekunem, który się zgodził, i z psem spokojnym na smyczy, w szerokiej przestrzeni z dużym odstępem oraz wyjściem. Twój pies jest po stronie dalszej; nigdy nie zbliżaj obu psów nos w nos. Jeśli którykolwiek pies wstaje, napina się, zastyga, warczy lub chce odejść, zakończ próbę bez szarpania i nie kończ na siłę pięciu powtórzeń. Podejrzenie bólu lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania psów.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use an unfamiliar dog as a test. Practise only with a consenting second handler and a calm leashed dog, in wide space with ample distance and an exit. Your dog stays on the far side; never bring the two dogs nose to nose. If either dog stands, tenses, freezes, growls or wants to leave, end the attempt without jerking and do not force five repetitions to finish. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice passing dogs."
+  },
+  "safetySummary": {
+    "pl": "Jeśli którykolwiek pies wstaje, warczy, napina się, zastyga lub chce odejść: przerwij i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta.",
+    "en": "If either dog stands, growls, tenses, freezes or wants to leave: stop and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -2343,11 +2437,11 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "names": {
     "pl": {
       "name": "minięcie nadbiegającej osoby",
-      "description": "Pies na luźnej smyczy mija osobę biegnącą z przeciwka po stronie dalszej od niej. Najpierw ćwicz z dorosłą osobą, która zgodziła się poruszać przewidywalnie."
+      "description": "Zacznij w szerokim miejscu z wyjściem, z dala od ruchu, gdy pomocnik idzie z przeciwka. Poszerz odstęp przed krótkim truchtem, potem dodaj minięcie; pies po dalszej stronie. Celem jest spokój, nie prędkość."
     },
     "en": {
       "name": "pass an oncoming jogger",
-      "description": "The leashed dog passes an oncoming jogger on the far side with the lead slack. First practise with a consenting adult who moves predictably."
+      "description": "Start in a wide place with an exit, away from traffic, while the helper walks oncoming. Widen the gap before a brief jog, then add a pass; the dog stays far-side. Aim for calm, not speed."
     }
   },
   "tagline": {
@@ -2357,6 +2451,10 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj nieznajomych biegaczy ani ruchu ulicznego do prób. Umów ruch dorosłej osoby pomagającej w szerokiej przestrzeni, z dużym odstępem i wyjściem; Twój pies jest po stronie dalszej na luźnej smyczy. Zastyganie, pogoń, szarpanie, wycofanie lub wyraźny stres kończą próbę od razu — odejdź spokojnie, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty zamiast samodzielnego mijania osób w ruchu.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not test with unsuspecting joggers or near traffic. Agree the adult helper's movement in a wide space with ample distance and an exit; your dog stays on the far side with a slack lead. Freezing, chasing, pulling, withdrawal or clear distress ends the attempt immediately — leave calmly and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional instead of solo passing practice around moving people."
+  },
+  "safetySummary": {
+    "pl": "Pogoń, napięcie smyczy, wycofanie, zamarcie lub stres: stop i odejdź; nie wymuszaj. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta.",
+    "en": "Chasing, lead tension, withdrawal, freezing or distress: stop and leave; do not force a pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -2558,11 +2656,11 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "names": {
     "pl": {
       "name": "spokój, gdy witasz inną osobę",
-      "description": "To Ty witasz się z drugą osobą. Pies pozostaje po stronie dalszej od niej, na luźnej smyczy; nie musi podchodzić ani dawać się głaskać."
+      "description": "Umów dorosłego i wyjście; pies po dalszej stronie. Zacznij od „cześć”, potem dodaj kilka sekund rozmowy bez zmniejszania odstępu. Celem jest spokój, nie siad ani dotyk."
     },
     "en": {
       "name": "calm while you greet someone",
-      "description": "You greet the other person. The dog stays on the side away from them on a slack lead; they need not approach or be petted."
+      "description": "Arrange an adult and exit; the dog stays far-side. Begin with hello, then add a few seconds of conversation without closing the gap. Aim for calm, with no required sit or touch."
     }
   },
   "tagline": {
@@ -2572,6 +2670,10 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Umawiaj się tylko z dorosłą osobą, która zgodziła się pomóc, w przestronnym miejscu z wolną drogą odejścia. Pies pozostaje po stronie dalszej na luźnej smyczy; nie zmuszaj go do siadu, kontaktu ani dotyku obcej osoby. Wycofanie, zamarcie, napięcie smyczy, skakanie ze stresu lub wyraźny niepokój kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego witania ludzi z psem u boku.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Arrange practice only with a consenting adult in a roomy place with a clear exit. The dog stays on the far side on a slack lead; do not force a sit, contact or touch from the other person. Withdrawal, freezing, lead tension, stress-related jumping or clear worry ends the attempt immediately — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice greeting people with the dog beside you."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, niepokój, napięcie smyczy lub skakanie ze stresu: zakończ powitanie i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, worry, lead tension or stress-jumping: end the greeting and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -2773,11 +2875,11 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "names": {
     "pl": {
       "name": "spokojne przejście obok ruchomej grupy",
-      "description": "Pies na luźnej smyczy idzie z opiekunem szerokim, otwartym pasem wzdłuż luźno poruszającej się grupy najwyżej pięciu umówionych osób. Nie wchodź między ludzi ani w tłum."
+      "description": "Zacznij z jedną osobą w otwartej przestrzeni z wyjściem. Dodawaj grupę po jednej stronie; idź z psem otwartym pasem obok, pies po zewnętrznej stronie. Celem jest minięcie obok najwyżej pięciu, nie między nimi."
     },
     "en": {
       "name": "walk calmly alongside a moving group",
-      "description": "On a slack lead, the dog walks with the handler along a wide, open lane beside a loosely moving group of at most five consenting people. Do not enter between people or into a crowd."
+      "description": "Start with one helper in an open space with an exit. Add a group on one side; walk the adjacent open lane with the dog on the outer side. Aim for a pass beside at most five, never through them."
     }
   },
   "tagline": {
@@ -2787,6 +2889,10 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie zabieraj psa w przypadkowy tłum, żeby wykonać to ćwiczenie. Potrzebujesz zgadzających się dorosłych pomocników, szeroko otwartej trasy i wyjścia, bez ciasnego korytarza; grupa porusza się wspólnie po jednej stronie szerokiej trasy, a opiekun z psem idą sąsiednim, otwartym pasem; pies jest po zewnętrznej stronie opiekuna, dalej od ludzi. Jeśli grupa zacieśnia przejście, pies się wycofuje, zastyga, napina smycz albo wyraźnie się stresuje, zakończ próbę i odejdź bez szarpania — nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnej ekspozycji w grupie. Jeśli nie da się zapewnić otwartej, bezpiecznej drogi, pomiń to ćwiczenie albo wybierz łatwiejszą wersję z mniejszą liczbą pomocników w otwartej przestrzeni.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not take the dog into an unsuspecting crowd to perform this exercise. Use consenting adult helpers, a wide open route and an exit, never a narrow corridor; the group moves together on one side of a broad route while handler and dog use the adjacent open lane; the dog walks on the handler’s outer side, farther from people. If the group closes the route, the dog withdraws, freezes, tightens the lead or is clearly distressed, end the attempt and leave without jerking — never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo group exposure. If no open safe route can be arranged, skip this exercise or practise an easier version with fewer helpers in a wide open space."
+  },
+  "safetySummary": {
+    "pl": "Zwężenie pasa, wycofanie, zamarcie, napięta smycz lub stres: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub obroną: certyfikowany behawiorysta.",
+    "en": "Lane narrowing, withdrawal, freezing, tight lead or distress: stop and leave; do not force a pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
@@ -2986,17 +3092,29 @@ it. Point-of-use PL/EN safety copy and troubleshooting are included with the res
 - A missed pass resets silently and next time lowers criteria; there is no five-attempt mandate,
   no forced closeness, lead jerk, error marker or claim that the app certifies a canton goal.
 
-## C5. Checksum ledger (reviewed copy, bundled)
+## C5. Checksum ledger (bundled copy)
 
 | Resource | Before | Bundled SHA-256 |
 | --- | --- | --- |
-| `exercises/pass-person.json` | new | `637d69a22c719d4018e91c46afdff11f23cf8e35f83255d6bfde1696f42b711d` |
+| `exercises/play-end.json` | new | `8ffb814743d0815b46470ba0738611d29e1143e3bd3605e61bdd96e2f7e01d6e` |
+| `mistakes/play-end.json` | new | `9495def3cb5de88f7d203065567898cd2a496f8786c99dec3ecca794592f18d6` |
+| `exercises/stay-60.json` | new | `f48b826191ee5efc73336bd5b1b59b83662a00b9d64dc0d38d6b354722dc89cb` |
+| `mistakes/stay-60.json` | new | `2f17e101577a1d49d63e5ffc4a8a8a0ba22163fa1c4669408e0c413eefa4ff06` |
+| `exercises/recall-15m.json` | new | `3b7fb101afc90086e6e419c23d20a21c13ada803f6974fc8f668559ce5fd2fcf` |
+| `mistakes/recall-15m.json` | new | `9fea6e0075f87819abea629641b8512226e2f7d6019a3c215cfbca3e6b895180` |
+| `exercises/side-switch.json` | new | `186d4dc10b29a437ee5be0cdfbc666268af0a4970d97051262d3fae42a9e4134` |
+| `mistakes/side-switch.json` | new | `d1ce3c036d7be28bd31128e0587e97db348b5fd577b2221c5c65d31483ec4bb8` |
+| `exercises/loose-lead-50m.json` | new | `49eb10c5909e14f28d2a980748f3a92bbcf93d84e0c01100472180730f16d6d2` |
+| `mistakes/loose-lead-50m.json` | new | `d75a43db3a38ac31b628bc6ad5615705a21d4f729ee66c1f73505a2ab7309763` |
+| `exercises/muzzle-10s.json` | new | `0ace40ef3ab675e1ed742c4bc0f7baa54e8bcb5d787fb4c0ec623b532382e033` |
+| `mistakes/muzzle-10s.json` | new | `b4ed3717b375fcc304483d9ae9dcb353d8d943dd97454b721c4e5e0ef3a584f7` |
+| `exercises/pass-person.json` | new | `cfd96ee26bb5c746483fbcba2f740a5338af3fadb0a5763ab8ea21d979d81fc2` |
 | `mistakes/pass-person.json` | new | `9ea2d45cbdb52d1da29dbbf7f5a0bd0906710be25f810c8a3ea26310ddc4235c` |
-| `exercises/pass-seated-dog.json` | new | `aa61d94c1efc6b9ee5b0c1830f6501a2f428edcf6b6bd0d7cda03b0f25bd6b3e` |
+| `exercises/pass-seated-dog.json` | new | `49f4e033d6455eebe2ad6a653cf05153789b1a4dedfe4fbfa063a9d79c7da494` |
 | `mistakes/pass-seated-dog.json` | new | `b2e0aa6401ac85ee5f2a2ed779d8630eafd55f59d229743f2839fe8c1cd85601` |
-| `exercises/pass-jogger.json` | new | `c91c097b47f75edd64bff11d36e78b3b3035f857472d3496e52e9f3148e6b434` |
+| `exercises/pass-jogger.json` | new | `df62b33dfe4705df09df75d000a3416936fa28b28702cffca0bbbe797b7a3198` |
 | `mistakes/pass-jogger.json` | new | `090c659353fc828cc0d8812f328c6aeeaf711353d5182675459658aca2ebde14` |
-| `exercises/greeting-calm.json` | new | `d9e3791e9f88002181e25141b9fabf5ba9f7662bbd0fcdc43d9953661d8d8fa4` |
+| `exercises/greeting-calm.json` | new | `33b37f68b8963fdf7dfd740078f6b3225a7e4436fb2c3b50a82629d1d53f6d14` |
 | `mistakes/greeting-calm.json` | new | `107c22fde893d5cf098d9728fccbccbb47b723e75b4ce5239e41ca2359adf26a` |
-| `exercises/pass-moving-group.json` | new | `9f0bfa2315f3c58293015ba89c4e0f02c7b5f37cbbfe703c7f0fe20161dca010` |
+| `exercises/pass-moving-group.json` | new | `ccfd2976e604f766ebfd75ba4da2c1157729423d498a5191279e9b234689274a` |
 | `mistakes/pass-moving-group.json` | new | `742f1cc370c05de202853c2ae777256613904f54a418662c55d711bf57f1a6d0` |

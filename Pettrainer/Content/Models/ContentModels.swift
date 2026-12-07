@@ -58,6 +58,9 @@ struct CatalogueEntry {
     /// written before this field loads and renders exactly as before. A present
     /// value must be complete in both languages (ExerciseValidator).
     var safety: Localized<String>? = nil
+    /// Concise visible stop/referral summary. When present, `safety` remains the
+    /// full detail shown by the one-tap disclosure. Old entries omit this field.
+    var safetySummary: Localized<String>? = nil
 }
 
 struct CueNames {

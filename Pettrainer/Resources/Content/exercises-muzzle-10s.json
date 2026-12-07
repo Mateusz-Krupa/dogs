@@ -13,11 +13,11 @@
   "names": {
     "pl": {
       "name": "pysk w kagańcu przez 10 sekund",
-      "description": "Pies sam wkłada pysk do nieruchomego, niezapiętego kagańca koszowego i zostaje w nim coraz dłużej. Czas dotyczy dobrowolnego włożenia pyska, nie zapięcia pasków."
+      "description": "Pokaż pusty kosz z rozpiętymi paskami. Pies dobrowolnie wkłada pysk; stopniowo wydłużaj z 3 do 10 s, nagradzając z przodu. Celem jest 10 s bez unikania; pies może odejść."
     },
     "en": {
       "name": "nose in the muzzle for 10 seconds",
-      "description": "The dog puts their snout into a still, unfastened basket muzzle on their own and stays longer each time. The duration concerns voluntary insertion, not fastening the straps."
+      "description": "Present an empty basket with straps undone. The dog chooses nose-in; gradually build from 3 to 10 seconds, rewarding at the front. Aim for 10 seconds without avoidance; the dog may leave."
     }
   },
   "tagline": {
@@ -27,6 +27,10 @@
   "safety": {
     "pl": "Kaganiec koszowy musi pozwalać psu dyszeć, pić i przyjmować nagrody, bez ucisku na pysk lub oczy. Pies zawsze może sam wycofać pysk: nie wciskaj go, nie trzymaj głowy ani nie zapinaj pasków, żeby odliczyć czas. Wycofanie, zamarcie, pocieranie kagańca lub wyraźny stres kończą próbę od razu — zdejmij kaganiec spokojnie, nie odliczaj dalej ani nie kończ na siłę pięciu powtórzeń. Ból, otarcie lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia, nasilająca się obrona zasobów lub lęk przy dotykaniu pyska wymagają certyfikowanego behawiorysty przed samodzielnym treningiem. Kaganiec nie leczy lęku i nie zastępuje bezpiecznego dystansu.",
     "en": "The basket muzzle must allow panting, drinking and rewards, without pressure on the mouth or eyes. The dog may withdraw their nose at any time: never push it in, hold the head or fasten the straps to run out the clock. Withdrawal, freezing, rubbing the muzzle or clear distress ends the attempt right away — remove it calmly, do not keep counting or force five repetitions to finish. Pain, chafing or a sudden behaviour change starts with your veterinarian. Aggression with a bite history, escalating resource guarding or fear of face touch needs a certified behaviour professional before solo training. A muzzle does not treat fear or replace safe distance."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, pocieranie lub stres: przerwij; nie przytrzymuj pyska ani nie wymuszaj prób. Otarcie/ból/nagła zmiana: weterynarz. Lęk dotyku pyska lub agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, rubbing or distress: stop; never hold the muzzle or force reps. Chafing/pain/sudden change: veterinarian. Face-touch fear or bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

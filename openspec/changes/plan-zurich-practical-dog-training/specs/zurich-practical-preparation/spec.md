@@ -67,8 +67,32 @@ The linked exercises SHALL retain the existing five-rep domain policy: only 5/5 
 - **THEN** the existing domain rule derives `stick`, never `push`, for that dog, exercise and environment only.
 
 ### Requirement: Offline additive upgrade without legal-progress storage
+The follow-up overview and safety disclosure SHALL preserve the same offline, raw-history and isolation guarantees below, without a DB migration.
+
 The compact marker mapping and all training SHALL work offline without authentication. Resolving a catalogue marker SHALL be write-free; opening a new exercise SHALL use existing lazy initialization. Adding content SHALL preserve existing IDs, raw reps, partial/pending-choice sessions, historic progression and old migrations. No persisted legal checklist, pass boolean or external synchronisation SHALL be introduced.
 
 #### Scenario: Reopen after an update
 - **WHEN** an existing two-dog file-backed database with old completed history, a partial set and a completed pending-choice set is opened with the added practice content, reopened and seeded again
 - **THEN** its old raw training rows and IDs remain unchanged; new exercise/step rows are additive and idempotent, and no goal map read writes a training row.
+
+### Requirement: Visible start-to-finish exercise arc
+All eleven new exercises SHALL show a compact aligned PL/EN overview above current-step content on the ordinary session screen: easy initial setup → what handler and dog do as practice progresses → voluntary ending/final aim. It SHALL reuse enriched `names.description`, not merely relocate the existing short description, and SHALL NOT require a disclosure, extra screen or Start tap or change step instructions/criteria.
+
+#### Scenario: Open every exercise in both languages
+- **WHEN** the owner opens each of the eleven new IDs in PL and EN
+- **THEN** the visible overview explains its full setup-to-final-outcome arc accurately against the reviewed ladder, without promising compulsory completion or replacing current-step instructions.
+
+### Requirement: Compact safety with visible stop and referral routes
+All eleven exercises SHALL show an immediate concise exercise-specific safety summary before rep controls, including stop triggers and every applicable existing professional route. Their visible overview SHALL include essential setup/exit constraints. Full reviewed `safety` text SHALL remain verbatim behind a one-tap accessible disclosure. The separate educational/not-professional-care scope boundary SHALL remain compactly visible on session screens. Optional paired localized `safetySummary` content SHALL fall back to the full visible warning for older entries without it. Content SHALL never be locked and no referral SHALL be weakened or hidden only in details.
+
+#### Scenario: Help needed while details are collapsed
+- **WHEN** the dog refuses, withdraws, freezes or shows distress, or an applicable pain/sudden-change, bite-history aggression, escalating guarding or other existing professional-referral trigger occurs
+- **THEN** visible copy already says to stop and gives the relevant vet-first/certified-behaviour-professional route rather than DIY exposure or a demand to finish five reps.
+
+#### Scenario: Accessible safety in PL and EN at phone size
+- **WHEN** the owner uses either locale at normal size or `UICTContentSizeCategoryAccessibilityL` and activates the details control by touch or VoiceOver
+- **THEN** its localized accessible name and expanded/collapsed state are exposed, the target is at least 44pt, one activation reveals the full reviewed warning, and overview, scope, current instructions and rep controls remain scroll-reachable without clipping.
+
+#### Scenario: Offline old-entry fallback and interrupted-set re-entry
+- **WHEN** an old entry lacks a summary, or the owner re-enters a new exercise's two-rep set offline and toggles its safety details
+- **THEN** the old full warning remains visible, all new overview/safety content is bundled, no toggle records reps or changes dog×exercise×environment progress, the two raw reps remain and the incomplete set has no completed verdict under unchanged five-rep semantics.

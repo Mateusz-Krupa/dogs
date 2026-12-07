@@ -1632,6 +1632,23 @@
         }
       }
     },
+    "safety.noticeCompact": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Educational guidance, not veterinary care."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wskazówki edukacyjne, nie opieka weterynaryjna."
+          }
+        }
+      }
+    },
     "safety.noticeTitle": {
       "extractionState": "manual",
       "localizations": {
@@ -2087,6 +2104,74 @@
           "stringUnit": {
             "state": "translated",
             "value": "Miejsce %1$lld z %2$lld"
+          }
+        }
+      }
+    },
+    "session.overviewTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How this exercise works"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jak przebiega ćwiczenie?"
+          }
+        }
+      }
+    },
+    "session.safetyDetails": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safety details"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Szczegóły bezpieczeństwa"
+          }
+        }
+      }
+    },
+    "session.safetyDetailsCollapsed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collapsed"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zwinięte"
+          }
+        }
+      }
+    },
+    "session.safetyDetailsExpanded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expanded"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rozwinięte"
           }
         }
       }

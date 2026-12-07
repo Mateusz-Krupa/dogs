@@ -15,11 +15,11 @@
   "names": {
     "pl": {
       "name": "minięcie osoby z siedzącym psem",
-      "description": "Pies na luźnej smyczy mija drugiego opiekuna z siedzącym przy nim psem, pozostając po stronie dalszej. Oba zespoły muszą móc spokojnie odejść."
+      "description": "Umów spokojnego siedzącego psa, odstęp i wyjścia dla obu. Odległa obserwacja przechodzi w kroki równoległe i szerokie minięcie; Twój pies pozostaje po dalszej stronie, bez kontaktu."
     },
     "en": {
       "name": "pass a person with a seated dog",
-      "description": "On a slack lead, the dog passes another handler with a dog sitting beside them, staying on the far side. Both teams must be able to leave calmly."
+      "description": "Arrange a calm seated dog, ample gap and exits for both teams. Build from distant observation to parallel steps and a wide pass, keeping your dog far-side with no contact."
     }
   },
   "tagline": {
@@ -29,6 +29,10 @@
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj nieznanego psa do próby. Ćwicz tylko z drugim opiekunem, który się zgodził, i z psem spokojnym na smyczy, w szerokiej przestrzeni z dużym odstępem oraz wyjściem. Twój pies jest po stronie dalszej; nigdy nie zbliżaj obu psów nos w nos. Jeśli którykolwiek pies wstaje, napina się, zastyga, warczy lub chce odejść, zakończ próbę bez szarpania i nie kończ na siłę pięciu powtórzeń. Podejrzenie bólu lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania psów.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use an unfamiliar dog as a test. Practise only with a consenting second handler and a calm leashed dog, in wide space with ample distance and an exit. Your dog stays on the far side; never bring the two dogs nose to nose. If either dog stands, tenses, freezes, growls or wants to leave, end the attempt without jerking and do not force five repetitions to finish. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo practice passing dogs."
+  },
+  "safetySummary": {
+    "pl": "Jeśli którykolwiek pies wstaje, warczy, napina się, zastyga lub chce odejść: przerwij i odejdź. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta.",
+    "en": "If either dog stands, growls, tenses, freezes or wants to leave: stop and leave. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

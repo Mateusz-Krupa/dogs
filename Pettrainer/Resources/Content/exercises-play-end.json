@@ -13,11 +13,11 @@
   "names": {
     "pl": {
       "name": "spokojny koniec zabawy",
-      "description": "Na jeden sygnał pies kończy wspólną zabawę i nie napiera na opiekuna, nawet gdy zabawka pozostaje w ręce. Oddanie przedmiotu to tylko część tej umiejętności."
+      "description": "Zacznij od krótkiej zabawy i nagradzaj spokojną przerwę. Dodaj dobrowolne puszczenie i sygnał „koniec”, także z zabawką w dłoni. Celem jest zakończenie na pierwszym haśle bez napierania."
     },
     "en": {
       "name": "end play calmly",
-      "description": "On one cue the dog ends a shared game and does not crowd the handler, even while the toy stays in their hand. Releasing an item is only part of this skill."
+      "description": "Start with a short game and reward a calm pause. Add voluntary release and the “finished” cue, even while holding the toy. Aim to end on the first cue without crowding."
     }
   },
   "tagline": {
@@ -27,6 +27,10 @@
   "safety": {
     "pl": "Zakończ próbę od razu, jeśli pies się wycofuje, sztywnieje lub wyraźnie się stresuje; nie trzeba kończyć pięciu powtórzeń. Nie wyszarpuj zabawki, nie otwieraj pyska siłą i nie karz za pobudzenie. Podejrzenie bólu albo nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zabawki wymagają certyfikowanego behawiorysty, a nie dalszej samodzielnej zabawy treningowej. Krótkie przerwy i nagroda po zakończeniu zabawy są częścią ćwiczenia, nie odmową dalszej zabawy na zawsze.",
     "en": "End the attempt immediately if the dog withdraws, stiffens or is clearly distressed; you do not need to finish five repetitions. Never snatch the toy, force the mouth open or punish excitement. Suspected pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating toy guarding needs a certified behaviour professional, not more solo play training. Brief breaks and a reward after play ends are part of this exercise, not a permanent ban on playing."
+  },
+  "safetySummary": {
+    "pl": "Sztywnienie, wycofanie lub stres: przerwij; nie kończ serii na siłę ani nie wyrywaj zabawki. Ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona zabawki: certyfikowany behawiorysta.",
+    "en": "Stiffening, withdrawal or distress: stop; do not force the set or snatch the toy. Pain/sudden change: veterinarian. Bite-history aggression/escalating toy guarding: certified behaviour professional."
   },
   "steps": [
     {

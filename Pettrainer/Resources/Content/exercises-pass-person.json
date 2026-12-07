@@ -15,11 +15,11 @@
   "names": {
     "pl": {
       "name": "minięcie przechodnia",
-      "description": "Pies na luźnej smyczy przechodzi po stronie dalszej od nadchodzącej osoby. Ćwiczycie tylko z kimś, kto zgodził się pomóc."
+      "description": "Umów dorosłego pomocnika i szeroką trasę z wyjściem. Zacznij przy stojącej osobie, potem dodaj powolne podejście i minięcie; pies po dalszej stronie. Celem jest spokojne minięcie w wygodnym odstępie."
     },
     "en": {
       "name": "pass an oncoming person",
-      "description": "The dog walks on a slack lead on the side away from an oncoming person. Practise only with someone who agreed to help."
+      "description": "Arrange an adult helper, wide route and exit. Start beside a still person, then add a slow approach and pass with the dog far-side. Aim for a calm pass at a comfortable gap."
     }
   },
   "tagline": {
@@ -29,6 +29,10 @@
   "safety": {
     "pl": "To ćwiczenie jest dla psa, który już czuje się swobodnie w takim widoku lub ruchu; nie służy do leczenia lęku ani reaktywności. Powtarzające się szczekanie, rzucanie się, warczenie, kłapanie zębami lub nasilająca się reakcja oznaczają koniec samodzielnych prób z bodźcem i potrzebę konsultacji z wykwalifikowanym behawiorystą. Przy bólu lub nagłej zmianie zachowania najpierw skontaktuj się z lekarzem weterynarii. Nie używaj przypadkowych przechodniów jako pomocników. Wybierz zgadzającą się dorosłą osobę, szeroką przestrzeń, bezpieczny odstęp i wyjście; pies idzie po stronie dalszej od niej. Wycofanie, zamarcie, napięcie smyczy lub wyraźny stres kończą próbę od razu — odejdź bez szarpania, nie kończ na siłę pięciu powtórzeń. Ból lub nagła zmiana zachowania to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty, nie samodzielnego mijania ludzi.",
     "en": "This exercise is for a dog already comfortable with this sight or movement; it is not treatment for fear or reactivity. Repeated barking, lunging, growling, snapping or escalating reactions mean stop DIY trigger practice and seek a qualified behaviour professional. Consult a veterinarian first for pain or a sudden behaviour change. Do not use unsuspecting passers-by as helpers. Choose a consenting adult, wide space, a safe gap and an exit; the dog walks on the far side. Withdrawal, freezing, lead tension or clear distress ends the attempt right away — leave without jerking and never force five repetitions to finish. Pain or a sudden behaviour change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional, not solo passing practice."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie, stres lub napięcie smyczy: przerwij i odejdź, bez wymuszania. Ból/nagła zmiana: weterynarz. Reaktywność/agresja z pogryzieniem lub nasilającą się obroną: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing, distress or lead tension: stop and leave; no forced pass. Pain/sudden change: veterinarian. Reactivity, bite-history aggression or escalating guarding: certified behaviour professional."
   },
   "steps": [
     {

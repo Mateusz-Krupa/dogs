@@ -58,6 +58,58 @@ final class ZurichSkillContentTests: XCTestCase {
         XCTAssertTrue(muzzleSafety.en.contains("never push it in, hold the head or fasten the straps"))
     }
 
+    func testWholeExerciseOverviewAndCompactSafetyAreBilingualAndBounded() throws {
+        for id in ids + encounterIds {
+            let entry = try XCTUnwrap(Self.content.exercise(id: id))
+            let overview = entry.names
+            let summary = try XCTUnwrap(entry.safetySummary, "\(id) must have a visible concise summary")
+            let fullSafety = try XCTUnwrap(entry.safety, "\(id) must preserve full details")
+
+            XCTAssertFalse(overview.pl.description.isEmpty, "\(id) PL overview")
+            XCTAssertFalse(overview.en.description.isEmpty, "\(id) EN overview")
+            XCTAssertLessThanOrEqual(overview.pl.description.count, 240, "\(id) PL overview too long")
+            XCTAssertLessThanOrEqual(overview.en.description.count, 240, "\(id) EN overview too long")
+            XCTAssertLessThanOrEqual(summary.pl.count, 240, "\(id) PL safety summary too long")
+            XCTAssertLessThanOrEqual(summary.en.count, 240, "\(id) EN safety summary too long")
+            XCTAssertGreaterThan(fullSafety.pl.count, summary.pl.count, "\(id) PL full text must remain available")
+            XCTAssertGreaterThan(fullSafety.en.count, summary.en.count, "\(id) EN full text must remain available")
+            let stopPL = summary.pl.lowercased()
+            let stopEN = summary.en.lowercased()
+            XCTAssertTrue(["przerwij", "zatrzymaj", "zakończ", "stop"].contains {
+                stopPL.contains($0)
+            }, "\(id) PL immediate stop")
+            XCTAssertTrue(stopEN.contains("stop") || stopEN.contains("end"),
+                          "\(id) EN immediate stop")
+            XCTAssertTrue(summary.pl.lowercased().contains("weterynarz"), "\(id) PL vet route")
+            XCTAssertTrue(summary.en.lowercased().contains("weterynarz")
+                || summary.en.lowercased().contains("veterinarian"), "\(id) EN vet route")
+            XCTAssertTrue(summary.pl.lowercased().contains("behawiorysta"), "\(id) PL professional route")
+            XCTAssertTrue(summary.en.lowercased().contains("behaviour professional"),
+                          "\(id) EN professional route")
+        }
+
+        let stay = try XCTUnwrap(Self.content.exercise(id: "stay-60")?.safetySummary)
+        XCTAssertTrue(stay.pl.contains("sztywność: najpierw weterynarz"))
+        XCTAssertTrue(stay.en.contains("stiffness: veterinarian first"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "pass-seated-dog")?.safetySummary)
+            .pl.contains("warczy"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "pass-seated-dog")?.safetySummary)
+            .en.contains("growls"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "greeting-calm")?.safetySummary)
+            .pl.contains("niepokój"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "greeting-calm")?.safetySummary)
+            .en.contains("worry"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "muzzle-10s")?.safetySummary)
+            .pl.lowercased().contains("otarcie"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "muzzle-10s")?.safetySummary)
+            .en.lowercased().contains("chafing"))
+        XCTAssertTrue(try XCTUnwrap(Self.content.exercise(id: "loose-lead-50m")?.safetySummary)
+            .en.lowercased().contains("lameness"))
+
+        let legacy = try XCTUnwrap(Self.content.exercise(id: "wait"))
+        XCTAssertNil(legacy.safetySummary, "older exercise keeps full-warning fallback")
+    }
+
     func testPlayAndSideSwitchVisualsMatchSpokenCuesAndFoodFade() throws {
         let play = try XCTUnwrap(Self.content.exercise(id: "play-end"))
         XCTAssertEqual(play.steps.map(\.motion), [

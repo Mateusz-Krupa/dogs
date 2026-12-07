@@ -12,10 +12,14 @@ final class ZurichSkillUITests: XCTestCase {
         ("muzzle-10s", 4, "pysk w kagańcu przez 10 sekund", "nose in the muzzle for 10 seconds"),
     ]
 
-    private func launch(_ lang: String, db: String) -> XCUIApplication {
+    private func launch(_ lang: String, db: String, largeText: Bool = false) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchEnvironment = ["PETTRAINER_DB_NAME": db]
-        app.launchArguments = ["-app.language", "system", "-AppleLanguages", "(\(lang))"]
+        app.launchArguments = ["-app.language", lang]
+        if largeText {
+            app.launchArguments += ["-UIPreferredContentSizeCategoryName",
+                                   "UICTContentSizeCategoryAccessibilityL"]
+        }
         app.launch()
         return app
     }
@@ -45,8 +49,8 @@ final class ZurichSkillUITests: XCTestCase {
                 // The shared scope notice also names a veterinarian: the
                 // referral must belong to this exercise's own safety card.
                 let safety = app.descendants(matching: .any).matching(NSPredicate(
-                    format: "identifier == 'exercise-safety' AND label CONTAINS[cd] %@",
-                    lang == "pl" ? "weterynari" : "veterinarian")).firstMatch
+                    format: "identifier == 'exercise-safety-summary' AND label CONTAINS[cd] %@",
+                    lang == "pl" ? "weterynarz" : "veterinarian")).firstMatch
                 XCTAssertTrue(safety.waitForExistence(timeout: 5),
                               "\(lang) \(row.id) missing its own veterinary referral")
                 XCTAssertTrue(labelled(lang == "pl" ? "Powtórzenie 0 z 5" : "Rep 0 of 5", in: app)
@@ -80,12 +84,90 @@ final class ZurichSkillUITests: XCTestCase {
         again.tap()
         XCTAssertTrue(labelled("Rep 2 of 5", in: app).waitForExistence(timeout: 8))
         let safety = app.descendants(matching: .any).matching(NSPredicate(
-            format: "identifier == 'exercise-safety' AND label CONTAINS[cd] %@",
+            format: "identifier == 'exercise-safety-summary' AND label CONTAINS[cd] %@",
             "veterinarian")).firstMatch
         XCTAssertTrue(safety.exists)
         let hit = app.buttons.matching(NSPredicate(format: "label CONTAINS[cd] %@", "Got it"))
             .firstMatch
         XCTAssertTrue(hit.exists, "two reps must still show the active set controls")
+        app.terminate()
+    }
+
+    func testOverviewAndSafetyDetailsWorkInPolishAndEnglish() {
+        let cases: [(language: String, overview: String, detail: String, collapsed: String,
+                     expanded: String)] = [
+            ("pl", "Zacznij z jedną osobą w otwartej przestrzeni", "przypadkowy tłum", "Zwinięte", "Rozwinięte"),
+            ("en", "Start with one helper in an open space", "unsuspecting crowd", "Collapsed", "Expanded"),
+        ]
+        for item in cases {
+            let app = launch(item.language,
+                             db: "uitest-zurich-overview-\(item.language)-\(UUID().uuidString).sqlite")
+            let link = app.buttons["exercise-link-pass-moving-group"]
+            XCTAssertTrue(link.waitForExistence(timeout: 30), "\(item.language): group exercise missing")
+            XCTAssertTrue(UITestScroll.fullyVisible(link, in: app),
+                          "\(item.language): group exercise cannot be reached")
+            link.tap()
+
+            let overview = app.descendants(matching: .any).matching(NSPredicate(
+                format: "identifier == 'exercise-overview' AND label CONTAINS[cd] %@",
+                item.overview)).firstMatch
+            XCTAssertTrue(overview.waitForExistence(timeout: 10),
+                          "\(item.language): full-exercise overview missing")
+            let summary = app.descendants(matching: .any).matching(NSPredicate(
+                format: "identifier == 'exercise-safety-summary' AND label CONTAINS[cd] %@",
+                item.language == "pl" ? "weterynarz" : "veterinarian")).firstMatch
+            XCTAssertTrue(summary.waitForExistence(timeout: 8),
+                          "\(item.language): visible vet-first summary missing")
+
+            let details = app.buttons[item.language == "pl" ? "Szczegóły bezpieczeństwa" : "Safety details"]
+            XCTAssertTrue(details.waitForExistence(timeout: 8))
+            XCTAssertGreaterThanOrEqual(details.frame.height, 44,
+                                        "safety-details touch target must be at least 44pt")
+            XCTAssertTrue((details.value as? String)?.contains(item.collapsed) == true,
+                          "\(item.language): disclosure state not exposed")
+            screenshot("zurich-overview-safety-collapsed-\(item.language)", in: app)
+            details.tap()
+            XCTAssertTrue((details.value as? String)?.contains(item.expanded) == true,
+                          "\(item.language): expanded state not exposed")
+            let fullText = app.descendants(matching: .any).matching(NSPredicate(
+                format: "identifier == 'exercise-safety-details' AND label CONTAINS[cd] %@",
+                item.detail)).firstMatch
+            XCTAssertTrue(fullText.waitForExistence(timeout: 5),
+                          "\(item.language): full safety detail not available in one tap")
+            XCTAssertTrue(labelled(item.language == "pl" ? "Powtórzenie 0 z 5" : "Rep 0 of 5", in: app)
+                .exists, "opening safety details must not record a rep")
+            screenshot("zurich-overview-safety-\(item.language)", in: app)
+            app.terminate()
+        }
+    }
+
+    func testOverviewAndFullSafetyRemainReachableAtAccessibilityLargeText() {
+        let app = launch("en", db: "uitest-zurich-overview-large-\(UUID().uuidString).sqlite",
+                         largeText: true)
+        let link = app.buttons["exercise-link-pass-moving-group"]
+        XCTAssertTrue(link.waitForExistence(timeout: 30))
+        XCTAssertTrue(UITestScroll.fullyVisible(link, in: app))
+        link.tap()
+        let overview = app.descendants(matching: .any).matching(NSPredicate(
+            format: "identifier == 'exercise-overview' AND label CONTAINS[cd] %@",
+            "Start with one helper in an open space")).firstMatch
+        XCTAssertTrue(overview.waitForExistence(timeout: 10))
+        XCTAssertTrue(UITestScroll.fullyVisible(overview, in: app))
+        let summary = app.descendants(matching: .any).matching(NSPredicate(
+            format: "label CONTAINS[cd] %@", "lane narrowing")).firstMatch
+        XCTAssertTrue(summary.waitForExistence(timeout: 8))
+        XCTAssertTrue(UITestScroll.fullyVisible(summary, in: app))
+        let details = app.buttons["Safety details"]
+        XCTAssertTrue(details.waitForExistence(timeout: 8))
+        XCTAssertTrue(UITestScroll.fullyVisible(details, in: app))
+        details.tap()
+        let fullText = app.descendants(matching: .any).matching(NSPredicate(
+            format: "identifier == 'exercise-safety-details' AND label CONTAINS[cd] %@",
+            "unsuspecting crowd")).firstMatch
+        XCTAssertTrue(fullText.waitForExistence(timeout: 5))
+        XCTAssertTrue(UITestScroll.fullyVisible(fullText, in: app))
+        XCTAssertTrue(labelled("Rep 0 of 5", in: app).exists)
+        screenshot("zurich-overview-safety-en-accessibility-L", in: app)
         app.terminate()
     }
 }

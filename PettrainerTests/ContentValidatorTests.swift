@@ -101,6 +101,7 @@ final class ContentValidatorTests: XCTestCase {
         let entry = try ExerciseValidator.parseCatalogueEntry(
             entryWith(""), source: "exercises/x.json")
         XCTAssertNil(entry.safety)
+        XCTAssertNil(entry.safetySummary)
     }
 
     func testCompleteSafetyPairParses() throws {
@@ -108,6 +109,40 @@ final class ContentValidatorTests: XCTestCase {
             entryWith(#","safety":{"pl":"Uwaga","en":"Watch out"}"#), source: "exercises/x.json")
         XCTAssertEqual(entry.safety?.pl, "Uwaga")
         XCTAssertEqual(entry.safety?.en, "Watch out")
+        XCTAssertNil(entry.safetySummary)
+    }
+
+    func testCompactSafetySummaryRequiresFullDetailsAndKeepsPairedLocales() throws {
+        let tail = #", "safety":{"pl":"Pełny tekst","en":"Full text"},"safetySummary":{"pl":"Przerwij","en":"Stop"}"#
+        let entry = try ExerciseValidator.parseCatalogueEntry(
+            entryWith(tail), source: "exercises/x.json")
+        XCTAssertEqual(entry.safetySummary?.pl, "Przerwij")
+        XCTAssertEqual(entry.safetySummary?.en, "Stop")
+        XCTAssertEqual(entry.safety?.pl, "Pełny tekst")
+        XCTAssertEqual(entry.safety?.en, "Full text")
+
+        XCTAssertThrowsError(try ExerciseValidator.parseCatalogueEntry(
+            entryWith(#", "safetySummary":{"pl":"Przerwij","en":"Stop"}"#),
+            source: "exercises/x.json")) { error in
+                XCTAssertTrue("\(error)".contains("safetySummary requires full safety detail"))
+            }
+    }
+
+    func testCompactSafetySummaryRejectsIncompleteOrOverlongLocale() {
+        let cases: [(String, String)] = [
+            (#", "safety":{"pl":"full","en":"full"},"safetySummary":{"pl":"stop"}"#,
+             "safetySummary.en must be a string"),
+            (#", "safety":{"pl":"full","en":"full"},"safetySummary":{"pl":"","en":"stop"}"#,
+             "safetySummary.pl must be a non-empty string"),
+            (",\"safety\":{\"pl\":\"full\",\"en\":\"full\"},\"safetySummary\":{\"pl\":\"\(String(repeating: "x", count: 241))\",\"en\":\"stop\"}",
+             "safetySummary.pl must be at most 240 characters")
+        ]
+        for (tail, expected) in cases {
+            XCTAssertThrowsError(try ExerciseValidator.parseCatalogueEntry(
+                entryWith(tail), source: "exercises/x.json"), tail) { error in
+                    XCTAssertTrue("\(error)".contains(expected), "\(error)")
+                }
+        }
     }
 
     func testMalformedSafetyFailsRatherThanDroppingTheWarning() {

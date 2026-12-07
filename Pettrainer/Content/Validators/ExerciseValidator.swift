@@ -104,9 +104,35 @@ enum ExerciseValidator {
         return try parseTagline(value, source: source, path: path)
     }
 
+    /// Optional visible summary for entries whose full safety detail is
+    /// disclosed separately. Keep it compact and paired; never derive a summary
+    /// by truncating the full warning at runtime.
+    static func parseSafetySummary(
+        _ value: JSONValue?, source: String, path: String
+    ) throws -> Localized<String>? {
+        guard let value else { return nil }
+        let summary = try parseTagline(value, source: source, path: path)
+        guard summary.pl.count <= 240 else {
+            throw Checks.contentError(source: source, path: Checks.fieldPath(path, "pl"),
+                                      "must be at most 240 characters")
+        }
+        guard summary.en.count <= 240 else {
+            throw Checks.contentError(source: source, path: Checks.fieldPath(path, "en"),
+                                      "must be at most 240 characters")
+        }
+        return summary
+    }
+
     /// The full catalogue entry (teaching content + display fields).
     static func parseCatalogueEntry(_ value: JSONValue, source: String) throws -> CatalogueEntry {
         let record = try Checks.expectRecord(value, source: source, path: "")
+        let safety = try parseSafety(record["safety"], source: source, path: "safety")
+        let safetySummary = try parseSafetySummary(
+            record["safetySummary"], source: source, path: "safetySummary")
+        if safetySummary != nil && safety == nil {
+            throw Checks.contentError(source: source, path: "safetySummary",
+                                      "requires full safety detail")
+        }
         return CatalogueEntry(
             id: try Checks.expectString(record["id"], source: source, path: "id"),
             category: try Checks.expectOneOf(
@@ -120,7 +146,8 @@ enum ExerciseValidator {
             pose: try Checks.expectOneOf(record["pose"], Pose.self, source: source, path: "pose"),
             tagline: try parseTagline(record["tagline"], source: source, path: "tagline"),
             gear: try Checks.expectGearList(record["gear"], source: source, path: "gear"),
-            safety: try parseSafety(record["safety"], source: source, path: "safety")
+            safety: safety,
+            safetySummary: safetySummary
         )
     }
 }

@@ -13,11 +13,11 @@
   "names": {
     "pl": {
       "name": "zmień stronę",
-      "description": "Pies dobrowolnie obchodzi nieruchomego opiekuna i przechodzi na drugą stronę ciała. Ćwiczymy obie strony osobno, bez pociągania smyczą."
+      "description": "W spokojnym miejscu prowadź psa łukiem za Tobą; ćwicz obie strony, potem wygaszaj smakołyk i dodaj sygnał. Celem jest dobrowolna zmiana po jednym haśle i geście."
     },
     "en": {
       "name": "switch sides",
-      "description": "The dog voluntarily goes around a still handler to the other side of their body. Each direction is practised separately, without pulling on the lead."
+      "description": "In a quiet place, guide the dog in an arc behind you; practise both sides, then fade the treat and add a cue. Aim for a voluntary side change on one cue and gesture."
     }
   },
   "tagline": {
@@ -27,6 +27,10 @@
   "safety": {
     "pl": "Ćwicz w przestronnym, spokojnym miejscu, z luźną smyczą i drogą za Tobą wolną dla psa; nie przeciskaj go między nogami ani nie ciągnij przez ulicę. Odsunięcie się, zamarcie albo wyraźny stres kończą próbę od razu, bez obowiązku kończenia pięciu powtórzeń. Ból, kulawizna lub nagła zmiana ruchu to najpierw lekarz weterynarii. Agresja z historią pogryzienia albo nasilająca się obrona zasobów wymaga certyfikowanego behawiorysty; nie trenuj wtedy mijania bodźców samodzielnie. Ruch pokazany na diagramie jest drogą psa za opiekunem, nie pociągnięciem smyczą.",
     "en": "Practise in a roomy quiet place with a slack lead and a clear route behind you; do not squeeze the dog between your legs or pull them across a road. Moving away, freezing or clear distress ends the attempt immediately, with no obligation to finish five repetitions. Pain, lameness or a sudden movement change starts with your veterinarian. Aggression with a bite history or escalating resource guarding needs a certified behaviour professional; do not practise passing triggers on your own in those cases. The diagram shows the dog's route behind the handler, never a pull on the lead."
+  },
+  "safetySummary": {
+    "pl": "Wycofanie, zamarcie lub stres: przerwij; nie ciągnij smyczą ani przy jezdni. Kulawizna/ból/nagła zmiana: weterynarz. Agresja z pogryzieniem/nasilająca się obrona: certyfikowany behawiorysta.",
+    "en": "Withdrawal, freezing or distress: stop; never pull the dog or practise by roads. Lameness/pain/sudden change: veterinarian. Bite-history aggression/escalating guarding: certified behaviour professional."
   },
   "steps": [
     {
